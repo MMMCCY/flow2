@@ -1,0 +1,875 @@
+{
+  "completed_at": "2026-11-11T12:54:21.812847+00:00",
+  "evaluation_assets": {
+    "domains": {
+      "E_holdout": {
+        "classes": [
+          0,
+          1,
+          3,
+          5,
+          9
+        ],
+        "mask": {
+          "file_sha256": "45f4e8bd785ec806e28cae6dc50756922939cc4c6fa349ba43ef0fb51f26fbe3",
+          "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v1/evaluation/E_holdout.pt",
+          "tensor_sha256": "0cc135725f503886d2e57f1d0d4402f2e9b4455090cfe77810b094154c2e58b7"
+        }
+      },
+      "E_original_free": {
+        "classes": [
+          0,
+          1,
+          3,
+          5,
+          9
+        ],
+        "mask": {
+          "file_sha256": "95f41b9e0a2b6930311c8206f8cca6dd62e095efd7660010e7634ec2a3173865",
+          "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v1/evaluation/E_original_free.pt",
+          "tensor_sha256": "2c77a30f4c73af14647569cf48f3e5ab43df77e6cb6a8e54f06df373990785ae"
+        }
+      }
+    },
+    "geometry": {
+      "axes": "XYZ, increasing Z upward",
+      "bounds": [
+        [
+          -1920,
+          1920
+        ],
+        [
+          -1920,
+          1920
+        ],
+        [
+          -1920,
+          1920
+        ]
+      ],
+      "cap_base_z_index": 28,
+      "cap_diameter_m": 1340.952380952381,
+      "cap_diameter_voxels": 22,
+      "cap_evaluation_box_indices": {
+        "x": [
+          24,
+          46
+        ],
+        "y": [
+          15,
+          37
+        ],
+        "z": [
+          28,
+          36
+        ]
+      },
+      "cap_height_voxels": 8,
+      "center_xy_indices": [
+        35,
+        26
+      ],
+      "events": [
+        {
+          "base_m": -1188.5714111328125,
+          "type": "Bedrock",
+          "value": 0
+        },
+        {
+          "base_m": -1188.5714111328125,
+          "thicknesses_m": [
+            487.6190476190476,
+            365.71428571428567,
+            2133.333333333333
+          ],
+          "type": "Sedimentation",
+          "values": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "native_components": [
+            "PushHemisphere",
+            "DikeHemisphere",
+            "DikeColumn"
+          ],
+          "type": "Laccolith"
+        },
+        {
+          "base_m": 1249.5238037109375,
+          "type": "UnconformityBase",
+          "value": "NaN/air"
+        }
+      ],
+      "geological_seed_search": false,
+      "grid": "np.linspace includes both endpoints; cell indices reference sample locations",
+      "height_m": 487.6190476190476,
+      "minor_axis_scale": 1.0,
+      "nominal_top_z_index": 36,
+      "normalization": false,
+      "origin_m": [
+        213.3333282470703,
+        -335.23809814453125,
+        -213.3333282470703
+      ],
+      "raw_target": 9,
+      "rotation": 0.0,
+      "section": {
+        "axis": "Y",
+        "index": 26
+      },
+      "seed": 20261019,
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "spacing_m": [
+        60.95238095238095,
+        60.95238095238095,
+        60.95238095238095
+      ],
+      "stem_depth": "native np.inf, extends to bottom of grid",
+      "stem_diameter_m": 268.1904761904762,
+      "stem_diameter_voxels": 4.4,
+      "surface_z_index": 52,
+      "technical_geometry_revisions": 0
+    },
+    "role": "observation generation and retrospective evaluation only",
+    "truth": {
+      "file_sha256": "2aa15cb16d8a104058eaa31fc708f45adf079d3f57aae6608d520363b88b8442",
+      "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v1/truth/labels.pt",
+      "tensor_sha256": "ac8dd63f6f2c973d9e17bc6a0e117bbc49cb5c5bc271d0a58673c4068cb14195"
+    }
+  },
+  "evaluation_started": "2026-11-11T12:54:19.062118+00:00",
+  "matched_overlap_fraction": 0.9469817876815796,
+  "metrics": [
+    {
+      "arm": "A",
+      "coverage": 0.23072943610967409,
+      "domain": "U",
+      "evaluation_voxels": 186368,
+      "fn": 1487,
+      "fp": 2149,
+      "iou": 0.10926016658500735,
+      "precision": 0.17186897880539498,
+      "reference_target": 1933,
+      "tp": 446,
+      "volume_ratio": 1.3424728401448525
+    },
+    {
+      "arm": "A",
+      "coverage": 0.2556390977443609,
+      "domain": "holdout",
+      "evaluation_voxels": 13312,
+      "fn": 99,
+      "fp": 152,
+      "iou": 0.11929824561403508,
+      "precision": 0.1827956989247312,
+      "reference_target": 133,
+      "tp": 34,
+      "volume_ratio": 1.3984962406015038
+    },
+    {
+      "arm": "A",
+      "coverage": 0.1365353480841878,
+      "domain": "cap",
+      "evaluation_voxels": 4761,
+      "fn": 1600,
+      "fp": 69,
+      "iou": 0.13163371488033299,
+      "precision": 0.7857142857142857,
+      "reference_target": 1853,
+      "tp": 253,
+      "volume_ratio": 0.1737722611980572
+    },
+    {
+      "arm": "A",
+      "coverage": 0.2371559633027523,
+      "domain": "original_free",
+      "evaluation_voxels": 212524,
+      "fn": 1663,
+      "fp": 2479,
+      "iou": 0.11096801888817343,
+      "precision": 0.17256341789052068,
+      "reference_target": 2180,
+      "tp": 517,
+      "volume_ratio": 1.3743119266055046
+    },
+    {
+      "arm": "A",
+      "coverage": 0.10236220472440945,
+      "domain": "released_wells",
+      "evaluation_voxels": 4239,
+      "fn": 114,
+      "fp": 215,
+      "iou": 0.038011695906432746,
+      "precision": 0.05701754385964912,
+      "reference_target": 127,
+      "tp": 13,
+      "volume_ratio": 1.795275590551181
+    },
+    {
+      "arm": "A",
+      "coverage": 0.2498872350022553,
+      "domain": "FULL",
+      "evaluation_voxels": 262144,
+      "fn": 1663,
+      "fp": 2479,
+      "iou": 0.11797274275979557,
+      "precision": 0.18265743488295416,
+      "reference_target": 2217,
+      "tp": 554,
+      "volume_ratio": 1.368064952638701
+    },
+    {
+      "arm": "D0",
+      "coverage": 0.2710812209001552,
+      "domain": "U",
+      "evaluation_voxels": 186368,
+      "fn": 1409,
+      "fp": 3092,
+      "iou": 0.10427860696517413,
+      "precision": 0.14491150442477876,
+      "reference_target": 1933,
+      "tp": 524,
+      "volume_ratio": 1.8706673564407656
+    },
+    {
+      "arm": "D0",
+      "coverage": 0.2932330827067669,
+      "domain": "holdout",
+      "evaluation_voxels": 13312,
+      "fn": 94,
+      "fp": 220,
+      "iou": 0.11048158640226628,
+      "precision": 0.15057915057915058,
+      "reference_target": 133,
+      "tp": 39,
+      "volume_ratio": 1.9473684210526316
+    },
+    {
+      "arm": "D0",
+      "coverage": 0.1770102536427415,
+      "domain": "cap",
+      "evaluation_voxels": 4761,
+      "fn": 1525,
+      "fp": 111,
+      "iou": 0.1670061099796334,
+      "precision": 0.7471526195899773,
+      "reference_target": 1853,
+      "tp": 328,
+      "volume_ratio": 0.23691311386940098
+    },
+    {
+      "arm": "D0",
+      "coverage": 0.27293577981651373,
+      "domain": "original_free",
+      "evaluation_voxels": 212524,
+      "fn": 1585,
+      "fp": 3422,
+      "iou": 0.10621206711888612,
+      "precision": 0.14812048792631316,
+      "reference_target": 2180,
+      "tp": 595,
+      "volume_ratio": 1.8426605504587157
+    },
+    {
+      "arm": "D0",
+      "coverage": 0.10236220472440945,
+      "domain": "released_wells",
+      "evaluation_voxels": 4239,
+      "fn": 114,
+      "fp": 215,
+      "iou": 0.038011695906432746,
+      "precision": 0.05701754385964912,
+      "reference_target": 127,
+      "tp": 13,
+      "volume_ratio": 1.795275590551181
+    },
+    {
+      "arm": "D0",
+      "coverage": 0.28506991429860173,
+      "domain": "FULL",
+      "evaluation_voxels": 262144,
+      "fn": 1585,
+      "fp": 3422,
+      "iou": 0.11207660932789501,
+      "precision": 0.15589541193882586,
+      "reference_target": 2217,
+      "tp": 632,
+      "volume_ratio": 1.828597203428056
+    },
+    {
+      "arm": "D",
+      "coverage": 0.09881013967925505,
+      "domain": "U",
+      "evaluation_voxels": 186368,
+      "fn": 1742,
+      "fp": 965,
+      "iou": 0.06590752242926155,
+      "precision": 0.1652249134948097,
+      "reference_target": 1933,
+      "tp": 191,
+      "volume_ratio": 0.5980341438178997
+    },
+    {
+      "arm": "D",
+      "coverage": 0.12781954887218044,
+      "domain": "holdout",
+      "evaluation_voxels": 13312,
+      "fn": 116,
+      "fp": 78,
+      "iou": 0.08056872037914692,
+      "precision": 0.17894736842105263,
+      "reference_target": 133,
+      "tp": 17,
+      "volume_ratio": 0.7142857142857143
+    },
+    {
+      "arm": "D",
+      "coverage": 0.03076092822450081,
+      "domain": "cap",
+      "evaluation_voxels": 4761,
+      "fn": 1796,
+      "fp": 19,
+      "iou": 0.030448717948717948,
+      "precision": 0.75,
+      "reference_target": 1853,
+      "tp": 57,
+      "volume_ratio": 0.04101457096600108
+    },
+    {
+      "arm": "D",
+      "coverage": 0.11467889908256881,
+      "domain": "original_free",
+      "evaluation_voxels": 212524,
+      "fn": 1930,
+      "fp": 1100,
+      "iou": 0.07621951219512195,
+      "precision": 0.18518518518518517,
+      "reference_target": 2180,
+      "tp": 250,
+      "volume_ratio": 0.6192660550458715
+    },
+    {
+      "arm": "D",
+      "coverage": 0.007874015748031496,
+      "domain": "released_wells",
+      "evaluation_voxels": 4239,
+      "fn": 126,
+      "fp": 29,
+      "iou": 0.00641025641025641,
+      "precision": 0.03333333333333333,
+      "reference_target": 127,
+      "tp": 1,
+      "volume_ratio": 0.23622047244094488
+    },
+    {
+      "arm": "D",
+      "coverage": 0.12945421741091565,
+      "domain": "FULL",
+      "evaluation_voxels": 262144,
+      "fn": 1930,
+      "fp": 1100,
+      "iou": 0.08652396744045825,
+      "precision": 0.2069214131218457,
+      "reference_target": 2217,
+      "tp": 287,
+      "volume_ratio": 0.6256202074875958
+    },
+    {
+      "arm": "Selected",
+      "coverage": 0.25193998965338854,
+      "domain": "U",
+      "evaluation_voxels": 186368,
+      "fn": 1446,
+      "fp": 1940,
+      "iou": 0.1257423186160599,
+      "precision": 0.20065925010300784,
+      "reference_target": 1933,
+      "tp": 487,
+      "volume_ratio": 1.255561303673047
+    },
+    {
+      "arm": "Selected",
+      "coverage": 0.3007518796992481,
+      "domain": "holdout",
+      "evaluation_voxels": 13312,
+      "fn": 93,
+      "fp": 138,
+      "iou": 0.14760147601476015,
+      "precision": 0.2247191011235955,
+      "reference_target": 133,
+      "tp": 40,
+      "volume_ratio": 1.3383458646616542
+    },
+    {
+      "arm": "Selected",
+      "coverage": 0.15758229897463572,
+      "domain": "cap",
+      "evaluation_voxels": 4761,
+      "fn": 1561,
+      "fp": 67,
+      "iou": 0.15208333333333332,
+      "precision": 0.8133704735376045,
+      "reference_target": 1853,
+      "tp": 292,
+      "volume_ratio": 0.19373988127361036
+    },
+    {
+      "arm": "Selected",
+      "coverage": 0.25504587155963304,
+      "domain": "original_free",
+      "evaluation_voxels": 212524,
+      "fn": 1624,
+      "fp": 2213,
+      "iou": 0.12656498975643068,
+      "precision": 0.20079451065366558,
+      "reference_target": 2180,
+      "tp": 556,
+      "volume_ratio": 1.2701834862385322
+    },
+    {
+      "arm": "Selected",
+      "coverage": 0.08661417322834646,
+      "domain": "released_wells",
+      "evaluation_voxels": 4239,
+      "fn": 116,
+      "fp": 167,
+      "iou": 0.03741496598639456,
+      "precision": 0.06179775280898876,
+      "reference_target": 127,
+      "tp": 11,
+      "volume_ratio": 1.4015748031496063
+    },
+    {
+      "arm": "Selected",
+      "coverage": 0.2674785746504285,
+      "domain": "FULL",
+      "evaluation_voxels": 262144,
+      "fn": 1624,
+      "fp": 2213,
+      "iou": 0.13386004514672686,
+      "precision": 0.21133285816108338,
+      "reference_target": 2217,
+      "tp": 593,
+      "volume_ratio": 1.2656743346865134
+    },
+    {
+      "arm": "Prior-same-mask",
+      "coverage": 0.2928091050181066,
+      "domain": "U",
+      "evaluation_voxels": 186368,
+      "fn": 1367,
+      "fp": 2097,
+      "iou": 0.14044665012406948,
+      "precision": 0.21254224558768306,
+      "reference_target": 1933,
+      "tp": 566,
+      "volume_ratio": 1.3776513191929642
+    },
+    {
+      "arm": "Prior-same-mask",
+      "coverage": 0.3533834586466165,
+      "domain": "holdout",
+      "evaluation_voxels": 13312,
+      "fn": 86,
+      "fp": 139,
+      "iou": 0.17279411764705882,
+      "precision": 0.25268817204301075,
+      "reference_target": 133,
+      "tp": 47,
+      "volume_ratio": 1.3984962406015038
+    },
+    {
+      "arm": "Prior-same-mask",
+      "coverage": 0.19805720453318942,
+      "domain": "cap",
+      "evaluation_voxels": 4761,
+      "fn": 1486,
+      "fp": 107,
+      "iou": 0.18724489795918367,
+      "precision": 0.7742616033755274,
+      "reference_target": 1853,
+      "tp": 367,
+      "volume_ratio": 0.2558014031300594
+    },
+    {
+      "arm": "Prior-same-mask",
+      "coverage": 0.29357798165137616,
+      "domain": "original_free",
+      "evaluation_voxels": 212524,
+      "fn": 1540,
+      "fp": 2398,
+      "iou": 0.1397990388816077,
+      "precision": 0.21066491112574062,
+      "reference_target": 2180,
+      "tp": 640,
+      "volume_ratio": 1.3935779816513763
+    },
+    {
+      "arm": "Prior-same-mask",
+      "coverage": 0.12598425196850394,
+      "domain": "released_wells",
+      "evaluation_voxels": 4239,
+      "fn": 111,
+      "fp": 186,
+      "iou": 0.051118210862619806,
+      "precision": 0.07920792079207921,
+      "reference_target": 127,
+      "tp": 16,
+      "volume_ratio": 1.5905511811023623
+    },
+    {
+      "arm": "Prior-same-mask",
+      "coverage": 0.3053676138926477,
+      "domain": "FULL",
+      "evaluation_voxels": 262144,
+      "fn": 1540,
+      "fp": 2398,
+      "iou": 0.1466955579631636,
+      "precision": 0.22016260162601625,
+      "reference_target": 2217,
+      "tp": 677,
+      "volume_ratio": 1.3870094722598105
+    },
+    {
+      "arm": "Matched-thinning",
+      "coverage": 0.21365752715985514,
+      "domain": "U",
+      "evaluation_voxels": 186368,
+      "fn": 1520,
+      "fp": 1874,
+      "iou": 0.10848437089571841,
+      "precision": 0.18058592041976387,
+      "reference_target": 1933,
+      "tp": 413,
+      "volume_ratio": 1.1831350232798759
+    },
+    {
+      "arm": "Matched-thinning",
+      "coverage": 0.24060150375939848,
+      "domain": "holdout",
+      "evaluation_voxels": 13312,
+      "fn": 101,
+      "fp": 134,
+      "iou": 0.1198501872659176,
+      "precision": 0.1927710843373494,
+      "reference_target": 133,
+      "tp": 32,
+      "volume_ratio": 1.2481203007518797
+    },
+    {
+      "arm": "Matched-thinning",
+      "coverage": 0.10739341608202914,
+      "domain": "cap",
+      "evaluation_voxels": 4761,
+      "fn": 1654,
+      "fp": 56,
+      "iou": 0.10424305919329492,
+      "precision": 0.7803921568627451,
+      "reference_target": 1853,
+      "tp": 199,
+      "volume_ratio": 0.13761467889908258
+    },
+    {
+      "arm": "Matched-thinning",
+      "coverage": 0.21697247706422018,
+      "domain": "original_free",
+      "evaluation_voxels": 212524,
+      "fn": 1707,
+      "fp": 2129,
+      "iou": 0.10977024831747505,
+      "precision": 0.18178324365872406,
+      "reference_target": 2180,
+      "tp": 473,
+      "volume_ratio": 1.193577981651376
+    },
+    {
+      "arm": "Matched-thinning",
+      "coverage": 0.031496062992125984,
+      "domain": "released_wells",
+      "evaluation_voxels": 4239,
+      "fn": 123,
+      "fp": 142,
+      "iou": 0.01486988847583643,
+      "precision": 0.0273972602739726,
+      "reference_target": 127,
+      "tp": 4,
+      "volume_ratio": 1.1496062992125984
+    },
+    {
+      "arm": "Matched-thinning",
+      "coverage": 0.23004059539918809,
+      "domain": "FULL",
+      "evaluation_voxels": 262144,
+      "fn": 1707,
+      "fp": 2129,
+      "iou": 0.11734928670041417,
+      "precision": 0.19325502084122773,
+      "reference_target": 2217,
+      "tp": 510,
+      "volume_ratio": 1.1903473161930538
+    }
+  ],
+  "new_predictions": 3,
+  "physics": [
+    {
+      "arm": "A",
+      "relative_l2": 1.849282374533587,
+      "samples": 1638400,
+      "velocity_policy": "hard labels mapped to codebook impedance and slowness"
+    },
+    {
+      "arm": "D0",
+      "relative_l2": 1.902213707035231,
+      "samples": 1638400,
+      "velocity_policy": "hard labels mapped to codebook impedance and slowness"
+    },
+    {
+      "arm": "D",
+      "relative_l2": 4.006693880764445,
+      "samples": 1638400,
+      "velocity_policy": "hard labels mapped to codebook impedance and slowness"
+    },
+    {
+      "arm": "Selected",
+      "relative_l2": 3.0979344149948,
+      "samples": 1638400,
+      "velocity_policy": "hard labels mapped to codebook impedance and slowness"
+    },
+    {
+      "arm": "Prior-same-mask",
+      "relative_l2": 1.7774486814603745,
+      "samples": 1638400,
+      "velocity_policy": "hard labels mapped to codebook impedance and slowness"
+    },
+    {
+      "arm": "Matched-thinning",
+      "relative_l2": 2.784278131417102,
+      "samples": 1638400,
+      "velocity_policy": "hard labels mapped to codebook impedance and slowness"
+    }
+  ],
+  "prediction_assets": {
+    "A": {
+      "file_sha256": "bba58a70e45e07a80f65cffeb3d36905e478cd5afdc9cf323fa939b77ddccafd",
+      "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/arms/A/predictions/seed42/decoded_geology.pt",
+      "tensor_sha256": "172460fe12d0a2ab07e760941cdb149b0e253460fcf7e26a554b3bb8cf4f7200"
+    },
+    "D": {
+      "file_sha256": "518639e947f211411802f178a2f37e77d623e3d392c26a1e8fefa45d77256886",
+      "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/arms/D/predictions/seed42/decoded_geology.pt",
+      "tensor_sha256": "20b3b8036e3afc0c4d131f3b8af610d11bb9e82c01c4178d4f288ef33491aaf0"
+    },
+    "D0": {
+      "file_sha256": "4215a6eb0211d37769904c0bd48953bdeecba3c5024ca98a32e87fc7797b2bc9",
+      "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/arms/D0/predictions/seed42/decoded_geology.pt",
+      "tensor_sha256": "61d9cb31b93acadcc5101dc248b7ef8c106f1ce8a2ecae6641dfa3ae2b666727"
+    },
+    "Matched-thinning": {
+      "file_sha256": "336b0515256f87ce81e0d9e338ad706c0e333195cfddbeddd8c9504150106029",
+      "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/predictions/Matched-thinning/prediction.pt",
+      "tensor_sha256": "8f798ba8b099a8d2fdf90711f902c771c4eea23f3babe6bedd39988305b95cf3"
+    },
+    "Prior-same-mask": {
+      "file_sha256": "d77397363282d54d8ecbf54e84db179df5238f977004d02ea11de3d801b1a23a",
+      "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/predictions/Prior-same-mask/prediction.pt",
+      "tensor_sha256": "6d0243c1330209d1dc1dc7a244d0adba7743c2c59d0136596d73aca9bf57637c"
+    },
+    "Selected": {
+      "file_sha256": "c7cbe8ae075d82f747c489f700ec701585ff83868ec86fb3e55a80f9bbc2a1ec",
+      "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/predictions/Selected/prediction.pt",
+      "tensor_sha256": "457adc2894e0c18c37a22a941bec43080e06b8dbe94d6ff600b0bbbb4a215161"
+    }
+  },
+  "quality": [
+    {
+      "accuracy": 0.7997782535555895,
+      "background_correct": 20860,
+      "background_wrong": 5049,
+      "candidates": 26156,
+      "correct": 20919,
+      "effective_target_recall": 0.2388663967611336,
+      "fixed_target": 247,
+      "method": "D",
+      "retained": 26156,
+      "retention": 1.0,
+      "target_abstained": 0,
+      "target_correct": 59,
+      "target_label_false_positives": 135,
+      "target_wrong": 188,
+      "wrong": 5237
+    },
+    {
+      "accuracy": 0.9102134973765152,
+      "background_correct": 20065,
+      "background_wrong": 1913,
+      "candidates": 26156,
+      "correct": 20123,
+      "effective_target_recall": 0.23481781376518218,
+      "fixed_target": 247,
+      "method": "Stable-Z only",
+      "retained": 22108,
+      "retention": 0.8452362746597339,
+      "target_abstained": 117,
+      "target_correct": 58,
+      "target_label_false_positives": 107,
+      "target_wrong": 72,
+      "wrong": 1985
+    },
+    {
+      "accuracy": 0.9175069580690788,
+      "background_correct": 20051,
+      "background_wrong": 1746,
+      "candidates": 26156,
+      "correct": 20109,
+      "effective_target_recall": 0.23481781376518218,
+      "fixed_target": 247,
+      "method": "Selected",
+      "retained": 21917,
+      "retention": 0.837933934852424,
+      "target_abstained": 127,
+      "target_correct": 58,
+      "target_label_false_positives": 106,
+      "target_wrong": 62,
+      "wrong": 1808
+    },
+    {
+      "accuracy": 0.9052333804809052,
+      "background_correct": 19787,
+      "background_wrong": 1984,
+      "candidates": 26156,
+      "correct": 19840,
+      "effective_target_recall": 0.2145748987854251,
+      "fixed_target": 247,
+      "method": "Matched-thinning",
+      "retained": 21917,
+      "retention": 0.837933934852424,
+      "target_abstained": 101,
+      "target_correct": 53,
+      "target_label_false_positives": 111,
+      "target_wrong": 93,
+      "wrong": 2077
+    },
+    {
+      "accuracy": 0.939818405803714,
+      "background_correct": 20540,
+      "background_wrong": 1257,
+      "candidates": 26156,
+      "correct": 20598,
+      "effective_target_recall": 0.23481781376518218,
+      "fixed_target": 247,
+      "method": "Prior-same-mask",
+      "retained": 21917,
+      "retention": 0.837933934852424,
+      "target_abstained": 127,
+      "target_correct": 58,
+      "target_label_false_positives": 115,
+      "target_wrong": 62,
+      "wrong": 1319
+    }
+  ],
+  "segments": {
+    "columns": 503,
+    "columns_with_selected": 503,
+    "length_quantiles": [
+      1.0,
+      1.0,
+      5.0,
+      16.0,
+      52.0
+    ],
+    "points_per_column_quantiles": [
+      28.0,
+      41.0,
+      44.0,
+      47.0,
+      52.0
+    ],
+    "segments": 2279,
+    "singletons": 609
+  },
+  "shape": [
+    {
+      "arm": "A",
+      "assd_m": 517.6089464459882,
+      "largest_component": 2342,
+      "original_condition_violations": 0,
+      "predicted_voxels": 3033,
+      "pseudo_condition_violations": 0,
+      "target_components": 15,
+      "truth_voxels": 2217,
+      "underground_air": 0
+    },
+    {
+      "arm": "D0",
+      "assd_m": 616.7283284984342,
+      "largest_component": 3108,
+      "original_condition_violations": 0,
+      "predicted_voxels": 4054,
+      "pseudo_condition_violations": 0,
+      "target_components": 17,
+      "truth_voxels": 2217,
+      "underground_air": 0
+    },
+    {
+      "arm": "D",
+      "assd_m": 545.5568797242842,
+      "largest_component": 917,
+      "original_condition_violations": 0,
+      "predicted_voxels": 1387,
+      "pseudo_condition_violations": 0,
+      "target_components": 26,
+      "truth_voxels": 2217,
+      "underground_air": 2246
+    },
+    {
+      "arm": "Selected",
+      "assd_m": 533.1109298894936,
+      "largest_component": 2149,
+      "original_condition_violations": 0,
+      "predicted_voxels": 2806,
+      "pseudo_condition_violations": 0,
+      "target_components": 18,
+      "truth_voxels": 2217,
+      "underground_air": 1328
+    },
+    {
+      "arm": "Prior-same-mask",
+      "assd_m": 446.0572659980554,
+      "largest_component": 2549,
+      "original_condition_violations": 0,
+      "predicted_voxels": 3075,
+      "pseudo_condition_violations": 0,
+      "target_components": 11,
+      "truth_voxels": 2217,
+      "underground_air": 0
+    },
+    {
+      "arm": "Matched-thinning",
+      "assd_m": 523.5496834184124,
+      "largest_component": 2005,
+      "original_condition_violations": 0,
+      "predicted_voxels": 2639,
+      "pseudo_condition_violations": 0,
+      "target_components": 15,
+      "truth_voxels": 2217,
+      "underground_air": 965
+    }
+  ],
+  "transitions": {
+    "changed": 1006,
+    "right_to_wrong": 511,
+    "spatial_removed_correct": 14,
+    "spatial_removed_wrong": 177,
+    "unchanged": 20911,
+    "wrong_to_right": 22,
+    "wrong_to_wrong": 473
+  },
+  "velocity_evaluations": 96
+}

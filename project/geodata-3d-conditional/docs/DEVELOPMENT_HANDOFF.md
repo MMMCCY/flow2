@@ -2392,3 +2392,24 @@ conditions, original-free includes new wells; holdout has no new direct
 condition writes but its properties enter global proxy, not independent TEST.
 Single seed/reused cases/artificial proxy/known blur/no added noise limits
 remain. Historical experiments/source snapshots/approved3D outputs untouched.
+
+## 2026-11-11 — Selective Stage28 pseudo-wells and saved structure figures
+
+On LabRS, main at 366a8e28597ea32f350ebee7a3c6b70df858b334. Implemented
+and ran scripts/stage28_selective_pseudo_wells/run.py and evaluate.py on
+the immutable Stage26 seismic assets. See
+experiments/stage28_selective_pseudo_wells/run_20261111_v1/REPORT.md.
+Two CPU regularization perturbations, three new seed42 frozen Flow outputs,
+96 forwards. The selective condition reduced wrong labels from 5,237 to
+1,808, with 58/247 candidate target voxels correctly retained. The same-mask
+prior was more accurate and recovered 566/1,933 common-domain targets vs
+487/1,933 for Selected, 413/1,933 for equal-count thinning, 446/1,933 for
+original A, and 191/1,933 for full Stage26 D. No training or modification of
+the frozen model. The updated labels do not establish incremental structural
+evidence over the same-mask prior in this single-case test.
+
+Rendered and verified two saved-array reports with
+scripts/reports/build_saved_structure_comparison.py. See
+reports/saved_structure_comparison_20261111_v2/ for the Stage23 fixed Y=32
+and Stage25 fixed Y=26 sections, standard 3D renders and audited counts.
+Both are synthetic property-proxy examples. Drawing used no model calls.

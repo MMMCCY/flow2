@@ -1,0 +1,48 @@
+[
+  {
+    "asset": {
+      "file_sha256": "54134e4cf4d7ca85bb9f4534d168ed095ba225e153a57f04e76f685eb334d752",
+      "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/preprocessing/updated_x0.5.pt",
+      "tensor_sha256": "5964b32bd7189bd532381b2aa7e78f5c210f58d83408e54a0ed5018627c4be89"
+    },
+    "config": {
+      "config_id": "stage25_single_member_fixed_operating_point",
+      "prior_relative_weight": 0.0005,
+      "vertical_smoothness_relative_weight": 0.005
+    },
+    "diagnostics": {
+      "correction_abs_max_depth": 0.9719031050935372,
+      "correction_abs_max_time": 0.9848558660657224,
+      "correction_rms_depth_subsurface": 0.0707585470088426,
+      "correction_rms_time": 0.048930245785023536,
+      "normal_diagonal_mean": 0.5870917912634651,
+      "prior_lambda": 0.00029354589563173255,
+      "smoothness_lambda": 0.002935458956317326
+    },
+    "elapsed_seconds": 0.22160199307836592,
+    "factor": 0.5
+  },
+  {
+    "asset": {
+      "file_sha256": "f0457cf2114ff0dca07fb6c5b017f91563321c6aec6257185d1ea0cdf8367d51",
+      "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/preprocessing/updated_x2.0.pt",
+      "tensor_sha256": "43618810fff1fa191b047104211cfc7454107c1e5379fd18fdc005429be778f6"
+    },
+    "config": {
+      "config_id": "stage25_single_member_fixed_operating_point",
+      "prior_relative_weight": 0.002,
+      "vertical_smoothness_relative_weight": 0.02
+    },
+    "diagnostics": {
+      "correction_abs_max_depth": 0.8742703270638018,
+      "correction_abs_max_time": 0.9011687132378539,
+      "correction_rms_depth_subsurface": 0.06003170410584603,
+      "correction_rms_time": 0.0415980458201244,
+      "normal_diagonal_mean": 0.5870917912634651,
+      "prior_lambda": 0.0011741835825269302,
+      "smoothness_lambda": 0.011741835825269303
+    },
+    "elapsed_seconds": 0.16714378097094595,
+    "factor": 2.0
+  }
+]
