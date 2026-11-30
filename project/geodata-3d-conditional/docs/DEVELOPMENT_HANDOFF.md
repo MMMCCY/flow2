@@ -2413,3 +2413,30 @@ scripts/reports/build_saved_structure_comparison.py. See
 reports/saved_structure_comparison_20261111_v2/ for the Stage23 fixed Y=32
 and Stage25 fixed Y=26 sections, standard 3D renders and audited counts.
 Both are synthetic property-proxy examples. Drawing used no model calls.
+
+## 2026-11-30 — Depth-domain geophysical front end v1
+
+LabRS main at `512c0aa48a14b54fb496d368db86394e577a873c`. New execution,
+mapping and sealed-input evaluation live under `scripts/geophysical_frontend/`.
+The result under `experiments/geophysical_frontend_depth_v1/run_20261130_v1/`
+reuses the Stage25 synthetic observation, Stage26 prior/baselines and
+the fixed 512-column layout. One float64 CPU L-BFGS-B inversion saved its
+last feasible iteration at the 60-iteration limit. Exact original conditions
+and fixed A slowness were retained. Holdout added conditions were zero.
+
+Relative seismic L2 was 1.84928 / 1.13964 / 0.65692 (A / Stage26 / v1).
+Original-unknown log-impedance MAE was 0.05383 / 0.05215 / 0.18541;
+holdout MAE was 0.05439 / 0.05261 / 0.18917. HMM on v1 reduced candidate
+errors from 18,088 to 17,987 compared with nearest codebook. The selective
+HMM retained 17,135 of 26,156 candidates, with 10,008 errors among those
+retained and 54 correct, 76 wrong, and 117 blank at true raw-9 positions.
+All four true single-cell-layer candidates were blank. The case provides
+evidence of improved seismic fit and worse off-well impedance recovery.
+
+Use `visualization_standards/geophysical_inversion_v1` directly for later
+front-end runs and revisions. Supply saved arrays and coordinates in the
+manifest and reuse the frozen color limits when comparing versions. The
+existing approved 3D geology package remains the 3D rendering standard.
+The run contains the execution and redraw commands, source and asset
+hashes, PNG/PDF plates and panels, and metrics. Twenty-six targeted tests
+passed.

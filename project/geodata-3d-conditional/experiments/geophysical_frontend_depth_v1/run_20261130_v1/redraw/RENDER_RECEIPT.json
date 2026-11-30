@@ -1,0 +1,64 @@
+{
+  "manifest": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/MANIFEST.json",
+  "color_limits": {
+    "density": [
+      2200.0,
+      3000.0
+    ],
+    "velocity": [
+      2500.0,
+      6500.0
+    ],
+    "impedance": [
+      5.5,
+      19.5
+    ],
+    "amplitude": [
+      -0.6117121884154126,
+      0.6117121884154126
+    ],
+    "residual": [
+      -0.2271177050135068,
+      0.2271177050135068
+    ],
+    "impedance_error": [
+      -14.0,
+      14.0
+    ]
+  },
+  "rendered": [
+    "fig01_rock_physics_observation",
+    "fig02_time_domain",
+    "fig03_depth_domain",
+    "fig04_lithology_pseudo_wells",
+    "panels/truth",
+    "panels/truth_density",
+    "panels/truth_vp",
+    "panels/truth_impedance",
+    "panels/observed",
+    "panels/prior_seismic",
+    "panels/updated_seismic",
+    "panels/new_seismic",
+    "panels/updated_seismic_residual",
+    "panels/new_seismic_residual",
+    "panels/prior_exact",
+    "panels/updated",
+    "panels/updated_depth",
+    "panels/updated_error",
+    "panels/updated_depth_error",
+    "panels/classification_D",
+    "panels/new_nearest",
+    "panels/new_hmm",
+    "panels/ordinary_wells",
+    "panels/selective_wells",
+    "panels/observed_waveform",
+    "panels/impedance_profile"
+  ],
+  "missing": [],
+  "y_index": 26,
+  "column_x_index": 31,
+  "figure_config": "../../../visualization_standards/geophysical_inversion_v1/figure_config.json",
+  "clipped_scales": [],
+  "matplotlib": "3.8.4",
+  "renderer_sha256": "5566a4bbcdea8874ed3840bab5d222935d2161d1f7e9a372efa133705f8e9544"
+}

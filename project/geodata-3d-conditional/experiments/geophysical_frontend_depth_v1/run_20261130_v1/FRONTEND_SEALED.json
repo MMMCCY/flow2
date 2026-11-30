@@ -1,0 +1,156 @@
+{
+  "assets": {
+    "candidate": {
+      "file_sha256": "40cb8b17bc25d9de76d9d3d7607c99484375fa3281db409974cec712a82e41a0",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/candidate.pt",
+      "tensor_sha256": "14c037f8f3ba50663a2444395439ef8b52de987e136c35be18658de91aff1332"
+    },
+    "candidate_accept": {
+      "file_sha256": "2e7fef8616b69a5c40c72e12ac89ad71a40207491040efb5f2a41695920e7467",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/candidate_accept.pt",
+      "tensor_sha256": "eb4ec4536b514d7a7af849da2ccfdd751ff005aca8e783951e2551376bcb326e"
+    },
+    "candidate_reject": {
+      "file_sha256": "f4b1bb6279eed014db33d4f66677e9152ce9fd2bc2533eb752fec948f54424d0",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/candidate_reject.pt",
+      "tensor_sha256": "08043b8d154c0b02c996007e8108479d6d0060a10fcf40e4ebe188138e866bf5"
+    },
+    "classification_D": {
+      "file_sha256": "4c2185472af1e813422131742097c65f93c27bc20b8b335d3e01ac803593e533",
+      "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/classification_D.pt",
+      "tensor_sha256": "d84a53ed9c47d7e0aa43cab3fb43940f3e753d90af18a15d7366c10748dc582b"
+    },
+    "hmm_accept": {
+      "file_sha256": "802c46ae8d3832f8bff1d92555a757f9c08bce46ecdfce6c20bd9907ae9b1b17",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/hmm_accept.pt",
+      "tensor_sha256": "231e8228cfe2e7b85aa930c22096917596b47c3c8dcb430e78ab2449db806ead"
+    },
+    "hmm_support": {
+      "file_sha256": "f0a5580b8fad999fff34b3f345750158d6ff077934a770096f47ff20d9442531",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/hmm_support.pt",
+      "tensor_sha256": "39f93284ee673810d2a51b1725bc54cf5b7815ab54084b972ef7fec88c7afccc"
+    },
+    "holdout": {
+      "file_sha256": "134ae642699c750af302cb59e2bc4acc8a651e014cde7d80984fd1ec2ca1a10f",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/holdout.pt",
+      "tensor_sha256": "823e39a8ce6a1d08cb5e3fcf3734815d9358113a36cc954e481576562abec9dc"
+    },
+    "new_hmm": {
+      "file_sha256": "17da693cc086cf453c88bef2cf01bf61d9ded12e20bc79c8f655b9799929d976",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/new_hmm.pt",
+      "tensor_sha256": "37daef285126c743b9771405bf2df8681122d6c4eb862f4e26741d4670cbb4b7"
+    },
+    "new_nearest": {
+      "file_sha256": "f8206ba50f6d734cd84f05d2075eca78bdbad18269e88137004fd7b2b444520f",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/new_nearest.pt",
+      "tensor_sha256": "fd30c2b98cbf12526ac5b47623d309ba21794ca79e25498325e8623dc5c70de1"
+    },
+    "new_seismic": {
+      "file_sha256": "80ad884c07c661a9fe533f1e5849babd49df409efcf3071df0f2a594767d422f",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/new_seismic.pt",
+      "tensor_sha256": "7b8b1c024fe1cfedc94caf4b28349740b3fb73499d87a6caff5172cd1c4ea6d7"
+    },
+    "observed": {
+      "file_sha256": "d36eafeefb706076895daace4df80b59f16ff449cc86b282be9b4f6141a39188",
+      "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/physics/observations/seismic.pt",
+      "tensor_sha256": "ff01890cc2929c822eab266305f3568e6b3be336080382e0bf2201ed9eb00ff5"
+    },
+    "original_mask": {
+      "file_sha256": "26c93a40c9960afa0e931684cb6e53fa7f59e2c6023dac5c3e4be42bc591e3c6",
+      "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/arms/A/conditions/original_mask.pt",
+      "tensor_sha256": "7061d03a63ebf11c3983d9cfb83335ec0f43ab169e826ee39e32283733caa4c4"
+    },
+    "original_values": {
+      "file_sha256": "2d414ee67da8faa7cdf7712077eda6d54d866ea26c879bc288b84c5dd02daaa4",
+      "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/arms/A/conditions/original_values.pt",
+      "tensor_sha256": "d42f3e39ebe8de9bad1af3a8baef2e4c1f577a7e93119ffca93622a97ca6c0cd"
+    },
+    "prior_exact": {
+      "file_sha256": "654e0cc051d31b999ecba9dcc5b17a5ea702553ac056161936a811318831dd72",
+      "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/prior_exact.pt",
+      "tensor_sha256": "626c509c8ac18317f294c9386a68eeeac27b6e4110b0748f7ce2fed98b8313ba"
+    },
+    "prior_seismic": {
+      "file_sha256": "cb0b6905de4fb3aa362e9a4509178f3b85a3bd12f763aff4e306a082d3edc18c",
+      "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/prior_seismic.pt",
+      "tensor_sha256": "4a50ecf0877b1d39bfe561c6c5195d154b33e6df71af92e8422f5a0cf57e0a51"
+    },
+    "subsurface": {
+      "file_sha256": "fdd18a627a87e26f030e73a2c00b4b5ac5e647a3974ae85e6d655c7105504d0f",
+      "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/physics/conditions/subsurface.pt",
+      "tensor_sha256": "0fa08d6b3b6b64abcf981f8ef14cdd7830223b5e81714ae74f8d5abff566ef43"
+    },
+    "updated": {
+      "file_sha256": "395f8c53f7e9139e84ad5e55f08cc01534970e521da665bdcd97a5d8c90adc5f",
+      "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/updated.pt",
+      "tensor_sha256": "32788d9e28904feb81824a8c89e8f6c234d3fdc5162392f25df374ea8436aa71"
+    },
+    "updated_depth": {
+      "file_sha256": "c7f05b2e35671f235383dcff0e64e4b4b5d022014b0880b1ebac6e95d90d2cb4",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/updated_depth.pt",
+      "tensor_sha256": "678f2e6efa9773f643dca6ceec4e45d9b3affbca8b951918f9d6f1e43414c712"
+    },
+    "updated_seismic": {
+      "file_sha256": "08fd86f533b033164d77cf27eec39a9e78db67686c5fb02fcecf6a7d136a360e",
+      "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/updated_seismic.pt",
+      "tensor_sha256": "9847d846679377be7b7926b2fa4929f96af35bb0e737fc562afdc71649a11157"
+    },
+    "well512": {
+      "file_sha256": "00f7a349136e0855228bf680d67d69bbb0f65687db591e35a2bae8a944609249",
+      "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/arrays/well512.pt",
+      "tensor_sha256": "e0f391a7b5f48f83e683b94e5d1d101dd42175e5ac8fc3d6b0783a30f4ae7783"
+    }
+  },
+  "candidate_count": 26156,
+  "conditions": {
+    "ordinary": {
+      "mask": {
+        "file_sha256": "02054778752198bcf1cdc244319e14d8c6fda58e6339103c9932ef958f3f06ef",
+        "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/conditions/ordinary/mask.pt",
+        "tensor_sha256": "4e773f4bf4b473b31c67351de342fbc7f448dcb3f4faccb6ced78713aa9aaea2"
+      },
+      "original_mask": {
+        "file_sha256": "26c93a40c9960afa0e931684cb6e53fa7f59e2c6023dac5c3e4be42bc591e3c6",
+        "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/arms/A/conditions/original_mask.pt",
+        "tensor_sha256": "7061d03a63ebf11c3983d9cfb83335ec0f43ab169e826ee39e32283733caa4c4"
+      },
+      "original_values": {
+        "file_sha256": "2d414ee67da8faa7cdf7712077eda6d54d866ea26c879bc288b84c5dd02daaa4",
+        "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/arms/A/conditions/original_values.pt",
+        "tensor_sha256": "d42f3e39ebe8de9bad1af3a8baef2e4c1f577a7e93119ffca93622a97ca6c0cd"
+      },
+      "values": {
+        "file_sha256": "15db7f18d380e96aa6c01881b00c1c6ac3c0e599e35e157b354fe5f64be67e1b",
+        "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/conditions/ordinary/values.pt",
+        "tensor_sha256": "f5c33fc4cd4d965a3cc1ad0fbaffa0b2c83d0df6a53c4464549639c9f0d0ba78"
+      }
+    },
+    "selective": {
+      "mask": {
+        "file_sha256": "ce774569309ab9ae32ba48c7aa1e6fbfaf8d7ba4364d5932e0504f8ec63ca69c",
+        "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/conditions/selective/mask.pt",
+        "tensor_sha256": "b55674914d0df721c9ce1e04585e54e4f4b0a9f2fae5280725a771ca51b19cf5"
+      },
+      "original_mask": {
+        "file_sha256": "26c93a40c9960afa0e931684cb6e53fa7f59e2c6023dac5c3e4be42bc591e3c6",
+        "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/arms/A/conditions/original_mask.pt",
+        "tensor_sha256": "7061d03a63ebf11c3983d9cfb83335ec0f43ab169e826ee39e32283733caa4c4"
+      },
+      "original_values": {
+        "file_sha256": "2d414ee67da8faa7cdf7712077eda6d54d866ea26c879bc288b84c5dd02daaa4",
+        "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/arms/A/conditions/original_values.pt",
+        "tensor_sha256": "d42f3e39ebe8de9bad1af3a8baef2e4c1f577a7e93119ffca93622a97ca6c0cd"
+      },
+      "values": {
+        "file_sha256": "1c0b028b3a2010ed4cc99eb3a62037939bf6f3d40056b1ec469ebc3a5408ed47",
+        "path": "project/geodata-3d-conditional/experiments/geophysical_frontend_depth_v1/run_20261130_v1/conditions/selective/values.pt",
+        "tensor_sha256": "58f96c2319030a5691f1d54608b4e32ce09ee1624b3e366b334417cc8d68a014"
+      }
+    }
+  },
+  "holdout_added": 0,
+  "missing": [],
+  "retained_count": 17135,
+  "sealed_at_utc": "2026-11-29T23:49:51.854551+00:00",
+  "truth_access": false
+}
