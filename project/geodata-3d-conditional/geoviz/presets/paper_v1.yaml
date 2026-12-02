@@ -1,0 +1,23 @@
+id: paper_v1
+dpi: 600
+single_width_mm: 85
+double_width_mm: 180
+font_candidates: [Arial, Liberation Sans, DejaVu Sans]
+font_pt: 8
+label_pt: 9
+line_width_pt: 0.95
+continuous_cmap: viridis
+difference_cmap: RdBu_r
+# Positive wiggles/shading are dark.
+amplitude_cmap: gray_r
+well_color: '#12807c'
+methods:
+  'True': ['#242b35', '-']
+  Observed: ['#242b35', '-']
+  Initial: ['#73808e', '--']
+  FWI: ['#b75d28', '-.']
+  Flow-only: ['#3a719b', '--']
+  Guided: ['#168476', '-']
+  Coarse: ['#3a719b', '-']
+  Fine: ['#168476', '--']
+  Noise: ['#a36371', ':']

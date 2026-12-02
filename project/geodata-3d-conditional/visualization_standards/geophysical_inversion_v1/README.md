@@ -19,3 +19,6 @@ separation of observed data and background/true model in [IntraSeismic Fig. 4](h
 `fig03` aligns the reference, background and inversion traces.
 `fig04` shows lithology in a separate plate, following [Ravasi and Birnie Figs. 7–8](https://arxiv.org/html/2102.03860).
 The renderer reads saved arrays directly and records missing panels in its receipt.
+
+For array-based 3D geology, receiver-line gathers, and physical depth-domain
+comparisons in new experiments, see [GeoViz](../../geoviz/README.md).

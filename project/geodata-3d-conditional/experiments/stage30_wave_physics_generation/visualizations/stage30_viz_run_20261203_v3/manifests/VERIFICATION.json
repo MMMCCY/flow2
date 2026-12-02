@@ -1,0 +1,36 @@
+{
+  "verified_files": 422,
+  "png_dpi_verified": true,
+  "pdf_files_opened": true,
+  "archive_unchanged_after_render": true,
+  "new_wave_model_or_optimizer_calls": 0,
+  "status": "COMPLETED",
+  "plates": 66,
+  "panel_count": 271,
+  "human_group_visual_review": "PASS",
+  "group_png_images_opened": 66,
+  "pdf_pages_rasterized": 66,
+  "visual_inspection_sha256": "cd2b683f776e6f80cfc5fba078e6f965db66b0668780c4a45eb0d8e0718db815",
+  "figure_review_receipt_sha256": "c6c4f3539168edb311d437c3c3ba6d4e28efc328b395d46b1fff25d20fa7e08c",
+  "independent_redraw_same_frozen_style_and_input": true,
+  "independent_redraw_plates": 5,
+  "independent_redraw_max_mean_png_delta_255": 0.0,
+  "verified_lossless_npz_shards": 16,
+  "largest_npz_bytes": 44006685,
+  "verified_vtk_roundtrips": 15,
+  "actual_vtk_renderers": [
+    "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)"
+  ],
+  "pdf_embedded_font_typical": "ArialMT via pdffonts (P06_Y)",
+  "pdf_3d_raster_ppi_typical": [
+    699,
+    699
+  ],
+  "unit_tests": {
+    "passed": 5,
+    "dependency_warnings": 13,
+    "command": "../../.venv/bin/python -m pytest -q tests/test_geoviz_contracts.py"
+  },
+  "independent_api_example": "PASS",
+  "git_diff_check": "PASS"
+}

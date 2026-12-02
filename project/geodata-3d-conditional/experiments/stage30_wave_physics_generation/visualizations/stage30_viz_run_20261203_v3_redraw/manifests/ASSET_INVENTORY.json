@@ -1,0 +1,1974 @@
+{
+  "run_path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2",
+  "axis_order": "XYZ, Z up",
+  "units": {
+    "coordinate": "m",
+    "Vp": "m/s",
+    "scalar": "code units"
+  },
+  "support": "nodes",
+  "bounds_m": [
+    -1920.0,
+    1920.0,
+    -1920.0,
+    1920.0,
+    -1920.0,
+    1920.0
+  ],
+  "files": {
+    "VERIFICATION.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/VERIFICATION.json",
+      "bytes": 2845,
+      "sha256": "d391e953334b8aff28007d40ab8222db179c759d37ce374178e3db57ca6beb83",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "primary_status": {
+          "type": "str"
+        },
+        "geometry_accepted": {
+          "type": "bool"
+        },
+        "waves_compiled_cuda": {
+          "type": "bool"
+        },
+        "model_state_verified": {
+          "type": "bool"
+        },
+        "conditions_verified": {
+          "type": "bool"
+        },
+        "git_diff_check_passed": {
+          "type": "bool"
+        },
+        "figure_readability_checked": {
+          "type": "int"
+        },
+        "verified_artifacts": {
+          "type": "dict"
+        }
+      }
+    },
+    "manifests/INPUTS_PUBLIC.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/manifests/INPUTS_PUBLIC.json",
+      "bytes": 357,
+      "sha256": "a714c395ac4272b7b18cf9ec9eaad0109b702525d0f9b99bf1fee275fed20ae4",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "conditions.npz": {
+          "type": "str"
+        },
+        "velocity_background.npz": {
+          "type": "str"
+        },
+        "survey.npz": {
+          "type": "str"
+        },
+        "survey.json": {
+          "type": "str"
+        }
+      }
+    },
+    "manifests/OBSERVATIONS_SEALED.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/manifests/OBSERVATIONS_SEALED.json",
+      "bytes": 303,
+      "sha256": "3e53fc1dc74cc0153fc2812cb741ee9915a19c877935d7132d380e02710a9abf",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "observations/train.npz": {
+          "type": "str"
+        },
+        "observations/heldout/heldout.npz": {
+          "type": "str"
+        },
+        "private/observations.npz": {
+          "type": "str"
+        }
+      }
+    },
+    "manifests/PRIVATE_GEOMETRY_INVENTORY.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/manifests/PRIVATE_GEOMETRY_INVENTORY.json",
+      "bytes": 481,
+      "sha256": "bbdd8698d4112ad94cb1efe8bcda0cb06298773e39e4f8f0906dc92cd2051c6c",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "verified_after_core_evaluation": {
+          "type": "bool"
+        },
+        "artifacts": {
+          "type": "dict"
+        }
+      }
+    },
+    "optional_seed142/SEALED.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/SEALED.json",
+      "bytes": 375,
+      "sha256": "f7c6a6b3009cd5a771f8aaa3f64821f53cd6960f942054413d800382a5e536b5",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "seed": {
+          "type": "int"
+        },
+        "status": {
+          "type": "str"
+        },
+        "artifacts": {
+          "type": "dict"
+        }
+      }
+    },
+    "baseline/BASELINE_SEALED.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/baseline/BASELINE_SEALED.json",
+      "bytes": 96657,
+      "sha256": "bf521b47e45741305a69db298b99ba622b9a262c87a97d71b9dba26161a1c1e9",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "asset_sha256": {
+          "type": "str"
+        },
+        "source": {
+          "type": "dict"
+        },
+        "integrator": {
+          "type": "dict"
+        },
+        "model": {
+          "type": "dict"
+        },
+        "seconds": {
+          "type": "float"
+        },
+        "peak_cuda_allocated_bytes": {
+          "type": "int"
+        },
+        "peak_cuda_reserved_bytes": {
+          "type": "int"
+        },
+        "raw_air_corrections_in_S": {
+          "type": "int"
+        }
+      }
+    },
+    "GENERATION_SEALED.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/GENERATION_SEALED.json",
+      "bytes": 125762,
+      "sha256": "5d86c3e4cd1c3a1905176e7a9f908dbf3d512cf5d9f3369c7505701c8fd4723e",
+      "status": "AVAILABLE",
+      "sealed_sha256": "5d86c3e4cd1c3a1905176e7a9f908dbf3d512cf5d9f3369c7505701c8fd4723e",
+      "fields": {
+        "chosen": {
+          "type": "dict"
+        },
+        "asset": {
+          "type": "str"
+        },
+        "sha256": {
+          "type": "str"
+        },
+        "baseline_fallback": {
+          "type": "bool"
+        },
+        "candidates": {
+          "type": "list"
+        },
+        "updates": {
+          "type": "dict"
+        },
+        "resource_partial": {
+          "type": "bool"
+        },
+        "trace": {
+          "type": "list"
+        },
+        "model": {
+          "type": "dict"
+        },
+        "new_shot_forward_calls": {
+          "type": "int"
+        },
+        "elapsed_s": {
+          "type": "float"
+        }
+      }
+    },
+    "INVERSION_SEALED.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/INVERSION_SEALED.json",
+      "bytes": 6812,
+      "sha256": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+      "status": "AVAILABLE",
+      "sealed_sha256": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+      "fields": {
+        "status": {
+          "type": "str"
+        },
+        "chosen": {
+          "type": "str"
+        },
+        "path": {
+          "type": "str"
+        },
+        "sha256": {
+          "type": "str"
+        },
+        "candidates": {
+          "type": "list"
+        },
+        "trace": {
+          "type": "list"
+        },
+        "new_shot_forward_calls": {
+          "type": "int"
+        },
+        "elapsed_s": {
+          "type": "float"
+        }
+      }
+    },
+    "optional_seed142/baseline/BASELINE_SEALED.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/baseline/BASELINE_SEALED.json",
+      "bytes": 96476,
+      "sha256": "14237e53c4bbd369d90951c663ee8676ef4851b1602331be8b29ffbaa3fe7c8b",
+      "status": "AVAILABLE",
+      "sealed_sha256": "14237e53c4bbd369d90951c663ee8676ef4851b1602331be8b29ffbaa3fe7c8b",
+      "fields": {
+        "asset_sha256": {
+          "type": "str"
+        },
+        "source": {
+          "type": "dict"
+        },
+        "integrator": {
+          "type": "dict"
+        },
+        "model": {
+          "type": "dict"
+        },
+        "seconds": {
+          "type": "float"
+        },
+        "peak_cuda_allocated_bytes": {
+          "type": "int"
+        },
+        "peak_cuda_reserved_bytes": {
+          "type": "int"
+        },
+        "raw_air_corrections_in_S": {
+          "type": "int"
+        }
+      }
+    },
+    "optional_seed142/GENERATION_SEALED.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/GENERATION_SEALED.json",
+      "bytes": 125729,
+      "sha256": "9c55ff2ddf3047fb694627faf5cff556cb1ccc41cde8ca408ea549ce8702f8e9",
+      "status": "AVAILABLE",
+      "sealed_sha256": "9c55ff2ddf3047fb694627faf5cff556cb1ccc41cde8ca408ea549ce8702f8e9",
+      "fields": {
+        "chosen": {
+          "type": "dict"
+        },
+        "asset": {
+          "type": "str"
+        },
+        "sha256": {
+          "type": "str"
+        },
+        "baseline_fallback": {
+          "type": "bool"
+        },
+        "candidates": {
+          "type": "list"
+        },
+        "updates": {
+          "type": "dict"
+        },
+        "resource_partial": {
+          "type": "bool"
+        },
+        "trace": {
+          "type": "list"
+        },
+        "model": {
+          "type": "dict"
+        },
+        "new_shot_forward_calls": {
+          "type": "int"
+        },
+        "elapsed_s": {
+          "type": "float"
+        }
+      }
+    },
+    "optional_seed142/INVERSION_SEALED.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/INVERSION_SEALED.json",
+      "bytes": 6812,
+      "sha256": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "status": {
+          "type": "str"
+        },
+        "chosen": {
+          "type": "str"
+        },
+        "path": {
+          "type": "str"
+        },
+        "sha256": {
+          "type": "str"
+        },
+        "candidates": {
+          "type": "list"
+        },
+        "trace": {
+          "type": "list"
+        },
+        "new_shot_forward_calls": {
+          "type": "int"
+        },
+        "elapsed_s": {
+          "type": "float"
+        }
+      }
+    },
+    "optional_fine_grid/SEALED.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_fine_grid/SEALED.json",
+      "bytes": 1481,
+      "sha256": "a1b419afe56fd3a8f3c1b1fb4793ba3626a3632725aa18023c2e572ca09dc95f",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "status": {
+          "type": "str"
+        },
+        "shot": {
+          "type": "int"
+        },
+        "forward_calls": {
+          "type": "int"
+        },
+        "elapsed_s": {
+          "type": "float"
+        },
+        "internal_steps_ratio": {
+          "type": "int"
+        },
+        "shape_depth_y_x": {
+          "type": "list"
+        },
+        "spacing_depth_y_x_m": {
+          "type": "list"
+        },
+        "solver_dt_s": {
+          "type": "float"
+        },
+        "pml_width_cells": {
+          "type": "int"
+        },
+        "peak_cuda_allocated_bytes": {
+          "type": "int"
+        },
+        "peak_cuda_reserved_bytes": {
+          "type": "int"
+        },
+        "source_amplitude_multiplier": {
+          "type": "float"
+        },
+        "coarse_source_resample_max_abs_error": {
+          "type": "float"
+        },
+        "units_reference": {
+          "type": "str"
+        },
+        "discretisation_reference": {
+          "type": "str"
+        },
+        "source_convention": {
+          "type": "str"
+        },
+        "interface_convention": {
+          "type": "str"
+        },
+        "full_band_relative_l2": {
+          "type": "float"
+        },
+        "reflection_sensitive_relative_l2": {
+          "type": "float"
+        },
+        "noise_relative_discrepancy": {
+          "type": "float"
+        },
+        "full_band_rms_amplitude_ratio": {
+          "type": "float"
+        },
+        "full_band_cross_spectral_phase_rms_rad": {
+          "type": "float"
+        },
+        "energies": {
+          "type": "dict"
+        },
+        "data_sha256": {
+          "type": "str"
+        }
+      }
+    },
+    "PROTOCOL.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/PROTOCOL.json",
+      "bytes": 20714,
+      "sha256": "a56e7f517b026ed164b7dea46382f0c19eef984a60520509be8208307db445cf",
+      "status": "AVAILABLE",
+      "sealed_sha256": "a56e7f517b026ed164b7dea46382f0c19eef984a60520509be8208307db445cf",
+      "fields": {
+        "stage": {
+          "type": "str"
+        },
+        "profile": {
+          "type": "str"
+        },
+        "record_type": {
+          "type": "str"
+        },
+        "decisions_confirmed_on": {
+          "type": "str"
+        },
+        "files": {
+          "type": "dict"
+        },
+        "phase_order": {
+          "type": "list"
+        },
+        "final_evaluation": {
+          "type": "dict"
+        },
+        "confirmed_decisions": {
+          "type": "dict"
+        },
+        "resolved_at_runtime": {
+          "type": "list"
+        },
+        "run_id": {
+          "type": "str"
+        },
+        "run_config": {
+          "type": "dict"
+        },
+        "run_config_sha256": {
+          "type": "str"
+        },
+        "run_decisions_sha256": {
+          "type": "str"
+        }
+      }
+    },
+    "public/conditions.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/conditions.npz",
+      "bytes": 5470,
+      "sha256": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+      "status": "AVAILABLE",
+      "sealed_sha256": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+      "fields": {
+        "S": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "M0": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "surface_mask": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "values": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int8"
+        },
+        "surface_z": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float64"
+        },
+        "boreholes": {
+          "shape": [
+            8,
+            2
+          ],
+          "dtype": "int64"
+        },
+        "origin_xyz": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64"
+        },
+        "xyz_to_m": {
+          "shape": [
+            4,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "spacing_xyz": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64"
+        },
+        "vp_codebook": {
+          "shape": [
+            14
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    "RUN_CONFIG.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/RUN_CONFIG.json",
+      "bytes": 11999,
+      "sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+      "status": "AVAILABLE",
+      "sealed_sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+      "fields": {
+        "stage": {
+          "type": "str"
+        },
+        "profile": {
+          "type": "str"
+        },
+        "task_specification": {
+          "type": "str"
+        },
+        "geology": {
+          "type": "dict"
+        },
+        "petrophysics": {
+          "type": "dict"
+        },
+        "wave": {
+          "type": "dict"
+        },
+        "survey": {
+          "type": "dict"
+        },
+        "misfit": {
+          "type": "dict"
+        },
+        "fwi": {
+          "type": "dict"
+        },
+        "flow": {
+          "type": "dict"
+        },
+        "acceptance": {
+          "type": "dict"
+        },
+        "evaluation": {
+          "type": "dict"
+        },
+        "resources": {
+          "type": "dict"
+        },
+        "confirmed_decisions": {
+          "type": "dict"
+        }
+      }
+    },
+    "public/velocity_background.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/velocity_background.npz",
+      "bytes": 5691,
+      "sha256": "fe6bdbaaa37b23974a8e240709305e157b5628a5e459ef63c9bced23a96c152c",
+      "status": "AVAILABLE",
+      "sealed_sha256": "fe6bdbaaa37b23974a8e240709305e157b5628a5e459ef63c9bced23a96c152c",
+      "fields": {
+        "vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "raw_log_trend": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64"
+        },
+        "smoothed_log_trend": {
+          "shape": [
+            64
+          ],
+          "dtype": "float64"
+        },
+        "well_counts": {
+          "shape": [
+            64
+          ],
+          "dtype": "int64"
+        }
+      }
+    },
+    "private/truth.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/private/truth.npz",
+      "bytes": 13122,
+      "sha256": "418bc10456b93e0c3b1c39baebfc26c10a99373bfc9538a8db28242473c38aaf",
+      "status": "AVAILABLE",
+      "sealed_sha256": "418bc10456b93e0c3b1c39baebfc26c10a99373bfc9538a8db28242473c38aaf",
+      "fields": {
+        "raw": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int8"
+        },
+        "vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "target_raw_id": {
+          "shape": [],
+          "dtype": "int64"
+        },
+        "target_roi": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        }
+      }
+    },
+    "inversion/candidate_F.pt": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/inversion/candidate_F.pt",
+      "bytes": 22239589,
+      "sha256": "43567488e4ef00b5516baf298281233cd6ed5d1a636f70a40241c6fd245783f5",
+      "status": "AVAILABLE",
+      "sealed_sha256": "43567488e4ef00b5516baf298281233cd6ed5d1a636f70a40241c6fd245783f5",
+      "fields": {
+        "vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "train_predictions": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "score": {
+          "type": "dict"
+        }
+      }
+    },
+    "inversion/candidate_L.pt": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/inversion/candidate_L.pt",
+      "bytes": 22239589,
+      "sha256": "a68294e9177c258c2f3712f515d206f788e323146640b15e3647e1f1b5c6e76d",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "train_predictions": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "score": {
+          "type": "dict"
+        }
+      }
+    },
+    "public/survey.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/survey.npz",
+      "bytes": 596483,
+      "sha256": "4362f2ea82a203b732ba1c3672d623272bcaf99a60e272d0a268205ad9f8957c",
+      "status": "AVAILABLE",
+      "sealed_sha256": "4362f2ea82a203b732ba1c3672d623272bcaf99a60e272d0a268205ad9f8957c",
+      "fields": {
+        "sources_depth_y_x": {
+          "shape": [
+            16,
+            3
+          ],
+          "dtype": "int64"
+        },
+        "receivers_depth_y_x": {
+          "shape": [
+            441,
+            3
+          ],
+          "dtype": "int64"
+        },
+        "source_xy_indices": {
+          "shape": [
+            16,
+            2
+          ],
+          "dtype": "int64"
+        },
+        "receiver_xy_indices": {
+          "shape": [
+            441,
+            2
+          ],
+          "dtype": "int64"
+        },
+        "receiver_mask": {
+          "shape": [
+            16,
+            441
+          ],
+          "dtype": "bool"
+        },
+        "source_amplitudes": {
+          "shape": [
+            3001
+          ],
+          "dtype": "float32"
+        },
+        "solver_time_s": {
+          "shape": [
+            3001
+          ],
+          "dtype": "float64"
+        },
+        "frequencies_hz": {
+          "shape": [
+            32769
+          ],
+          "dtype": "float64"
+        },
+        "amplitude_spectrum": {
+          "shape": [
+            32769
+          ],
+          "dtype": "float64"
+        },
+        "energy_spectrum": {
+          "shape": [
+            32769
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    "public/survey.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/survey.json",
+      "bytes": 1216,
+      "sha256": "7234d0b411870229a7c759a93afc5d2896b46a95455a891b6e6f294af52134fe",
+      "status": "AVAILABLE",
+      "sealed_sha256": "7234d0b411870229a7c759a93afc5d2896b46a95455a891b6e6f294af52134fe",
+      "fields": {
+        "fft_n": {
+          "type": "int"
+        },
+        "duration_s": {
+          "type": "int"
+        },
+        "solver_dt_s": {
+          "type": "float"
+        },
+        "nt_solver": {
+          "type": "int"
+        },
+        "delay_s": {
+          "type": "int"
+        },
+        "end_taper_s": {
+          "type": "float"
+        },
+        "peak_amplitude": {
+          "type": "float"
+        },
+        "significant_frequency_hz": {
+          "type": "float"
+        },
+        "frequency_0p1_percent_hz": {
+          "type": "float"
+        },
+        "grid_frequency_limit_hz": {
+          "type": "float"
+        },
+        "points_per_wavelength": {
+          "type": "float"
+        },
+        "energy_fraction_above_grid_limit": {
+          "type": "float"
+        },
+        "accepted": {
+          "type": "bool"
+        },
+        "record_dt_s": {
+          "type": "float"
+        },
+        "stride": {
+          "type": "int"
+        },
+        "cfl_limit_s": {
+          "type": "float"
+        },
+        "internal_step_ratio": {
+          "type": "int"
+        },
+        "train_shots": {
+          "type": "list"
+        },
+        "train_groups": {
+          "type": "list"
+        },
+        "top_cover": {
+          "type": "int"
+        },
+        "edge_padding": {
+          "type": "int"
+        },
+        "bottom_padding": {
+          "type": "int"
+        },
+        "plane_z_m": {
+          "type": "float"
+        },
+        "plane_depth_index": {
+          "type": "int"
+        },
+        "expected_conservative_travel_plus_delay_s": {
+          "type": "float"
+        },
+        "origin_xyz": {
+          "type": "list"
+        },
+        "spacing_xyz": {
+          "type": "list"
+        },
+        "pml_width_cells": {
+          "type": "int"
+        },
+        "record_count": {
+          "type": "int"
+        }
+      }
+    },
+    "observations/train.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/observations/train.npz",
+      "bytes": 40212293,
+      "sha256": "bc375939e6edd6bd6556aa695e8c478a3eb980f9865064646a6867f92a691d25",
+      "status": "AVAILABLE",
+      "sealed_sha256": "bc375939e6edd6bd6556aa695e8c478a3eb980f9865064646a6867f92a691d25",
+      "fields": {
+        "shots": {
+          "shape": [
+            12
+          ],
+          "dtype": "int64"
+        },
+        "noisy": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "bg": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "denominator": {
+          "shape": [
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    "observations/heldout/heldout.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/observations/heldout/heldout.npz",
+      "bytes": 13402381,
+      "sha256": "63ce6da1c6f903b62e2d5ef6c2faf03694a1d31f9ac57d78bee3b158e67d9d4f",
+      "status": "AVAILABLE",
+      "sealed_sha256": "63ce6da1c6f903b62e2d5ef6c2faf03694a1d31f9ac57d78bee3b158e67d9d4f",
+      "fields": {
+        "shots": {
+          "shape": [
+            4
+          ],
+          "dtype": "int64"
+        },
+        "noisy": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "bg": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    "private/geometry/HOLDOUT.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/private/geometry/HOLDOUT.json",
+      "bytes": 57,
+      "sha256": "93ee1f3efc947540573c1e0490b69a2e5ce87f18934800a93b04ed9dcf1b72f6",
+      "status": "AVAILABLE",
+      "sealed_sha256": "93ee1f3efc947540573c1e0490b69a2e5ce87f18934800a93b04ed9dcf1b72f6",
+      "fields": {
+        "heldout_shots": {
+          "type": "list"
+        }
+      }
+    },
+    "baseline/A.pt": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/baseline/A.pt",
+      "bytes": 36702617,
+      "sha256": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+      "status": "AVAILABLE",
+      "sealed_sha256": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+      "fields": {
+        "source": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "endpoint": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "raw": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "effective": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    "guided/candidates/G-H_step04.pt": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/guided/candidates/G-H_step04.pt",
+      "bytes": 80130381,
+      "sha256": "b2e30bfec1e7cc14f399b58b1c0e995cbae9028853e1017ebc8d13e8b0728dd3",
+      "status": "AVAILABLE",
+      "sealed_sha256": "b2e30bfec1e7cc14f399b58b1c0e995cbae9028853e1017ebc8d13e8b0728dd3",
+      "fields": {
+        "source": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "endpoint": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "raw": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "effective": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "soft_vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "train_predictions": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_soft_predictions": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "score": {
+          "type": "dict"
+        }
+      }
+    },
+    "evaluation/predictions.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/evaluation/predictions.npz",
+      "bytes": 133525181,
+      "sha256": "57cdf76361f5212eb9d4fab63877b91b5066fb4892f70c97eab7363cd46a4583",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "train_background": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_FWI": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_A": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_B": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_noisy": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_shots": {
+          "shape": [
+            12
+          ],
+          "dtype": "int64"
+        },
+        "heldout_background": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "heldout_FWI": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "heldout_A": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "heldout_B": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "heldout_noisy": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "heldout_shots": {
+          "shape": [
+            4
+          ],
+          "dtype": "int64"
+        }
+      }
+    },
+    "evaluation/heldout_hard_predictions.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/evaluation/heldout_hard_predictions.npz",
+      "bytes": 19976669,
+      "sha256": "5fa2a7d634808365cd5ab13c9df1cd0f769bf9bd491da7e8cb83f3ed854569e4",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "A": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "B": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "FWI": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    "guided/candidates/A.pt": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/guided/candidates/A.pt",
+      "bytes": 80130317,
+      "sha256": "4b04c8547471cff67f7097690f67b83b5d2667d03dda849f3cbefcb383630d07",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "source": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "endpoint": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "raw": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "effective": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "soft_vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "train_predictions": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_soft_predictions": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "score": {
+          "type": "dict"
+        }
+      }
+    },
+    "evaluation/interface_scores_effective.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/evaluation/interface_scores_effective.npz",
+      "bytes": 27590,
+      "sha256": "73375e1ce7efc93b371ff179222100f800763290a078df0df1fb1a3116cb0257",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "S": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "M0": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "xyz_to_m": {
+          "shape": [
+            4,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "metadata_json": {
+          "shape": [],
+          "dtype": "<U821"
+        },
+        "truth_interface_mask": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "flow_only_interface_mask": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "physics_guided_interface_mask": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        }
+      }
+    },
+    "evaluation/EVALUATION.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/evaluation/EVALUATION.json",
+      "bytes": 8692,
+      "sha256": "e1ee58a9b9326ba0c607f5cf118445b96ff1ba76d7b60ac92ebb2d20056efd29",
+      "status": "AVAILABLE",
+      "sealed_sha256": "e1ee58a9b9326ba0c607f5cf118445b96ff1ba76d7b60ac92ebb2d20056efd29",
+      "fields": {
+        "status": {
+          "type": "str"
+        },
+        "positive_checks": {
+          "type": "dict"
+        },
+        "meaningful_improvement": {
+          "type": "dict"
+        },
+        "geology_gains": {
+          "type": "dict"
+        },
+        "heldout_relative_gain": {
+          "type": "float"
+        },
+        "train_r_difference": {
+          "type": "float"
+        },
+        "ceiling": {
+          "type": "bool"
+        },
+        "seed": {
+          "type": "int"
+        },
+        "chosen": {
+          "type": "dict"
+        },
+        "baseline_fallback": {
+          "type": "bool"
+        },
+        "geology": {
+          "type": "dict"
+        },
+        "physical": {
+          "type": "list"
+        },
+        "class_union": {
+          "type": "list"
+        },
+        "target_raw_id": {
+          "type": "int"
+        },
+        "fwi_velocity_errors": {
+          "type": "dict"
+        },
+        "fwi_status": {
+          "type": "str"
+        },
+        "new_heldout_wave_calls": {
+          "type": "int"
+        },
+        "elapsed_s": {
+          "type": "float"
+        }
+      }
+    },
+    "optional_seed142/baseline/A.pt": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/baseline/A.pt",
+      "bytes": 36702617,
+      "sha256": "dedbcf92c9018d5b410e1c6b6e149e8b54c6acd957aab448b5fdcedd140e2fd3",
+      "status": "AVAILABLE",
+      "sealed_sha256": "dedbcf92c9018d5b410e1c6b6e149e8b54c6acd957aab448b5fdcedd140e2fd3",
+      "fields": {
+        "source": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "endpoint": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "raw": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "effective": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    "optional_seed142/guided/candidates/G-H_step04.pt": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/guided/candidates/G-H_step04.pt",
+      "bytes": 80130381,
+      "sha256": "96966a1429b63cb5e5c5b1d34fe8639df645d699ec6ee5741cbaabee5d3c1700",
+      "status": "AVAILABLE",
+      "sealed_sha256": "96966a1429b63cb5e5c5b1d34fe8639df645d699ec6ee5741cbaabee5d3c1700",
+      "fields": {
+        "source": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "endpoint": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "raw": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "effective": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "soft_vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "train_predictions": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_soft_predictions": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "score": {
+          "type": "dict"
+        }
+      }
+    },
+    "optional_seed142/evaluation/predictions.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/evaluation/predictions.npz",
+      "bytes": 133523352,
+      "sha256": "18152190fc0281530d7b73579a2b5dfa7749ab0f522cbcfd047116277cbc24b5",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "train_background": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_FWI": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_A": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_B": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_noisy": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_shots": {
+          "shape": [
+            12
+          ],
+          "dtype": "int64"
+        },
+        "heldout_background": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "heldout_FWI": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "heldout_A": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "heldout_B": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "heldout_noisy": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "heldout_shots": {
+          "shape": [
+            4
+          ],
+          "dtype": "int64"
+        }
+      }
+    },
+    "optional_seed142/evaluation/heldout_hard_predictions.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/evaluation/heldout_hard_predictions.npz",
+      "bytes": 19975858,
+      "sha256": "54b98d26bbe0c62b184d37b92c041e8bef461c1f5b0bd1d509fc0e6db3d9bc5f",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "A": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "B": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "FWI": {
+          "shape": [
+            4,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    "optional_seed142/guided/candidates/A.pt": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/guided/candidates/A.pt",
+      "bytes": 80130317,
+      "sha256": "e65e3db94afda2579e1641ffd0a80521ae8c7eff46e822a49cd46b94499a0b36",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "source": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "endpoint": {
+          "shape": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "raw": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "effective": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "int64"
+        },
+        "vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "soft_vp": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32"
+        },
+        "train_predictions": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "train_soft_predictions": {
+          "shape": [
+            12,
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "score": {
+          "type": "dict"
+        }
+      }
+    },
+    "optional_seed142/evaluation/interface_scores_effective.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/evaluation/interface_scores_effective.npz",
+      "bytes": 29080,
+      "sha256": "339e6d4323713c826c858b6e9fb61db135e8034057ab647ce3fb3ef26f6eae96",
+      "status": "AVAILABLE",
+      "sealed_sha256": null,
+      "fields": {
+        "S": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "M0": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "xyz_to_m": {
+          "shape": [
+            4,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "metadata_json": {
+          "shape": [],
+          "dtype": "<U825"
+        },
+        "truth_interface_mask": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "flow_only_interface_mask": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        },
+        "physics_guided_interface_mask": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "bool"
+        }
+      }
+    },
+    "optional_seed142/evaluation/EVALUATION.json": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/evaluation/EVALUATION.json",
+      "bytes": 8713,
+      "sha256": "5c02699ca057d0ec098169052360891044df7c76563c2a8f1c2a73c6de6451c1",
+      "status": "AVAILABLE",
+      "sealed_sha256": "5c02699ca057d0ec098169052360891044df7c76563c2a8f1c2a73c6de6451c1",
+      "fields": {
+        "status": {
+          "type": "str"
+        },
+        "positive_checks": {
+          "type": "dict"
+        },
+        "meaningful_improvement": {
+          "type": "dict"
+        },
+        "geology_gains": {
+          "type": "dict"
+        },
+        "heldout_relative_gain": {
+          "type": "float"
+        },
+        "train_r_difference": {
+          "type": "float"
+        },
+        "ceiling": {
+          "type": "bool"
+        },
+        "seed": {
+          "type": "int"
+        },
+        "chosen": {
+          "type": "dict"
+        },
+        "baseline_fallback": {
+          "type": "bool"
+        },
+        "geology": {
+          "type": "dict"
+        },
+        "physical": {
+          "type": "list"
+        },
+        "class_union": {
+          "type": "list"
+        },
+        "target_raw_id": {
+          "type": "int"
+        },
+        "fwi_velocity_errors": {
+          "type": "dict"
+        },
+        "fwi_status": {
+          "type": "str"
+        },
+        "new_heldout_wave_calls": {
+          "type": "int"
+        },
+        "elapsed_s": {
+          "type": "float"
+        }
+      }
+    },
+    "optional_fine_grid/fine_shot.npz": {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_fine_grid/fine_shot.npz",
+      "bytes": 6742512,
+      "sha256": "32fd2b9681d557e5ce6c683221b854851cb12da4a0606c2bd1c908b74ac03afa",
+      "status": "AVAILABLE",
+      "sealed_sha256": "32fd2b9681d557e5ce6c683221b854851cb12da4a0606c2bd1c908b74ac03afa",
+      "fields": {
+        "fine": {
+          "shape": [
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "coarse": {
+          "shape": [
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "public_background": {
+          "shape": [
+            441,
+            1001
+          ],
+          "dtype": "float32"
+        },
+        "noise": {
+          "shape": [
+            441,
+            1001
+          ],
+          "dtype": "float64"
+        },
+        "fine_solver_time_s": {
+          "shape": [
+            6001
+          ],
+          "dtype": "float64"
+        },
+        "fine_injected_source": {
+          "shape": [
+            6001
+          ],
+          "dtype": "float32"
+        },
+        "valid_receivers": {
+          "shape": [
+            441
+          ],
+          "dtype": "bool"
+        }
+      }
+    }
+  }
+}

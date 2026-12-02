@@ -1,0 +1,1191 @@
+{
+  "P06": [
+    {
+      "group_files": {
+        "P06_Y.png": "cff7cf78ae982c3bb1d8b8f21e09f91774a7af7fe2a6a478ae5c664463e7371f",
+        "P06_Y.pdf": "e503c852daa8feeed4cd03439d6d8cbef5875f138ea93311b50e9ac517c00edd"
+      },
+      "panels": [
+        {
+          "file": "P06_Y_a.png",
+          "sha256": "6d0364ad613b5181ae146f9e4ce0c50daef1a64f44ff8506b663aebad583c346",
+          "pixels": [
+            1292,
+            1029
+          ],
+          "crop_px_in_native_png": [
+            1,
+            268,
+            1293,
+            1297
+          ]
+        },
+        {
+          "file": "P06_Y_b.png",
+          "sha256": "2a16202e08588687f3c2937b43ca703c922d64f9a60d1cbf4f5ed1d8eb6ee2f8",
+          "pixels": [
+            1292,
+            1029
+          ],
+          "crop_px_in_native_png": [
+            1294,
+            268,
+            2586,
+            1297
+          ]
+        },
+        {
+          "file": "P06_Y_c.png",
+          "sha256": "4f44a18d2ee630f7723e641ed6f6c55c01500e7b0609c2f5771f1b7f2e641cbc",
+          "pixels": [
+            1293,
+            1029
+          ],
+          "crop_px_in_native_png": [
+            2587,
+            268,
+            3880,
+            1297
+          ]
+        }
+      ],
+      "physical_size_mm": [
+        180.0,
+        61.722
+      ],
+      "pixels": [
+        4251,
+        1458
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_3d_rasters": false,
+      "figure_id": "P06",
+      "path": "figures/paper/P06_Y",
+      "status": "RENDERED",
+      "module_version": "1.0.0",
+      "source_commit": "88c70fe5904536b998b533886f9f27c379fa4e66",
+      "input_hashes": {
+        "VERIFICATION.json": "d391e953334b8aff28007d40ab8222db179c759d37ce374178e3db57ca6beb83",
+        "manifests/INPUTS_PUBLIC.json": "a714c395ac4272b7b18cf9ec9eaad0109b702525d0f9b99bf1fee275fed20ae4",
+        "manifests/OBSERVATIONS_SEALED.json": "3e53fc1dc74cc0153fc2812cb741ee9915a19c877935d7132d380e02710a9abf",
+        "manifests/PRIVATE_GEOMETRY_INVENTORY.json": "bbdd8698d4112ad94cb1efe8bcda0cb06298773e39e4f8f0906dc92cd2051c6c",
+        "optional_seed142/SEALED.json": "f7c6a6b3009cd5a771f8aaa3f64821f53cd6960f942054413d800382a5e536b5",
+        "baseline/BASELINE_SEALED.json": "bf521b47e45741305a69db298b99ba622b9a262c87a97d71b9dba26161a1c1e9",
+        "GENERATION_SEALED.json": "5d86c3e4cd1c3a1905176e7a9f908dbf3d512cf5d9f3369c7505701c8fd4723e",
+        "INVERSION_SEALED.json": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+        "optional_seed142/baseline/BASELINE_SEALED.json": "14237e53c4bbd369d90951c663ee8676ef4851b1602331be8b29ffbaa3fe7c8b",
+        "optional_seed142/GENERATION_SEALED.json": "9c55ff2ddf3047fb694627faf5cff556cb1ccc41cde8ca408ea549ce8702f8e9",
+        "optional_seed142/INVERSION_SEALED.json": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+        "optional_fine_grid/SEALED.json": "a1b419afe56fd3a8f3c1b1fb4793ba3626a3632725aa18023c2e572ca09dc95f",
+        "PROTOCOL.json": "a56e7f517b026ed164b7dea46382f0c19eef984a60520509be8208307db445cf",
+        "public/conditions.npz": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "RUN_CONFIG.json": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "public/velocity_background.npz": "fe6bdbaaa37b23974a8e240709305e157b5628a5e459ef63c9bced23a96c152c",
+        "private/truth.npz": "418bc10456b93e0c3b1c39baebfc26c10a99373bfc9538a8db28242473c38aaf",
+        "inversion/candidate_F.pt": "43567488e4ef00b5516baf298281233cd6ed5d1a636f70a40241c6fd245783f5",
+        "inversion/candidate_L.pt": "a68294e9177c258c2f3712f515d206f788e323146640b15e3647e1f1b5c6e76d",
+        "public/survey.npz": "4362f2ea82a203b732ba1c3672d623272bcaf99a60e272d0a268205ad9f8957c",
+        "public/survey.json": "7234d0b411870229a7c759a93afc5d2896b46a95455a891b6e6f294af52134fe",
+        "observations/train.npz": "bc375939e6edd6bd6556aa695e8c478a3eb980f9865064646a6867f92a691d25",
+        "observations/heldout/heldout.npz": "63ce6da1c6f903b62e2d5ef6c2faf03694a1d31f9ac57d78bee3b158e67d9d4f",
+        "private/geometry/HOLDOUT.json": "93ee1f3efc947540573c1e0490b69a2e5ce87f18934800a93b04ed9dcf1b72f6",
+        "baseline/A.pt": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+        "guided/candidates/G-H_step04.pt": "b2e30bfec1e7cc14f399b58b1c0e995cbae9028853e1017ebc8d13e8b0728dd3",
+        "evaluation/predictions.npz": "57cdf76361f5212eb9d4fab63877b91b5066fb4892f70c97eab7363cd46a4583",
+        "evaluation/heldout_hard_predictions.npz": "5fa2a7d634808365cd5ab13c9df1cd0f769bf9bd491da7e8cb83f3ed854569e4",
+        "guided/candidates/A.pt": "4b04c8547471cff67f7097690f67b83b5d2667d03dda849f3cbefcb383630d07",
+        "evaluation/interface_scores_effective.npz": "73375e1ce7efc93b371ff179222100f800763290a078df0df1fb1a3116cb0257",
+        "evaluation/EVALUATION.json": "e1ee58a9b9326ba0c607f5cf118445b96ff1ba76d7b60ac92ebb2d20056efd29",
+        "optional_seed142/baseline/A.pt": "dedbcf92c9018d5b410e1c6b6e149e8b54c6acd957aab448b5fdcedd140e2fd3",
+        "optional_seed142/guided/candidates/G-H_step04.pt": "96966a1429b63cb5e5c5b1d34fe8639df645d699ec6ee5741cbaabee5d3c1700",
+        "optional_seed142/evaluation/predictions.npz": "18152190fc0281530d7b73579a2b5dfa7749ab0f522cbcfd047116277cbc24b5",
+        "optional_seed142/evaluation/heldout_hard_predictions.npz": "54b98d26bbe0c62b184d37b92c041e8bef461c1f5b0bd1d509fc0e6db3d9bc5f",
+        "optional_seed142/guided/candidates/A.pt": "e65e3db94afda2579e1641ffd0a80521ae8c7eff46e822a49cd46b94499a0b36",
+        "optional_seed142/evaluation/interface_scores_effective.npz": "339e6d4323713c826c858b6e9fb61db135e8034057ab647ce3fb3ef26f6eae96",
+        "optional_seed142/evaluation/EVALUATION.json": "5c02699ca057d0ec098169052360891044df7c76563c2a8f1c2a73c6de6451c1",
+        "optional_fine_grid/fine_shot.npz": "32fd2b9681d557e5ce6c683221b854851cb12da4a0606c2bd1c908b74ac03afa"
+      },
+      "axis": "Y",
+      "section_index": 32,
+      "limits_km_s": {
+        "vmin": 2.5,
+        "vmax": 4.972126007080078,
+        "raw_min": 2.5,
+        "raw_max": 4.972126007080078,
+        "clip_below_fraction": 0.0,
+        "clip_above_fraction": 0.0,
+        "percentile": 100.0,
+        "finite_samples": 540672,
+        "extend": "neither"
+      },
+      "support": "S",
+      "display_axis_limits_km": [
+        [
+          -1.92,
+          1.92
+        ],
+        [
+          -1.92,
+          0.7314285714285713
+        ]
+      ]
+    },
+    {
+      "group_files": {
+        "P06_X.png": "f41efecdf19f8a24176e0d4587cc2f30623e155b9e8db32e93c188f2465f1490",
+        "P06_X.pdf": "a3e89d9d9e87673c356566c374f6456827cd27e664f1427851b77e9ead186f06"
+      },
+      "panels": [
+        {
+          "file": "P06_X_a.png",
+          "sha256": "a0b2caf087c7e5b93e85cb16b1fd222c1c9d28493ff959e19da6247998a1a6f3",
+          "pixels": [
+            1292,
+            1029
+          ],
+          "crop_px_in_native_png": [
+            1,
+            268,
+            1293,
+            1297
+          ]
+        },
+        {
+          "file": "P06_X_b.png",
+          "sha256": "a867907c2b712c272892039a9a2506b2d9ec073e406cddf8a8c80b8f43a19ee6",
+          "pixels": [
+            1292,
+            1029
+          ],
+          "crop_px_in_native_png": [
+            1294,
+            268,
+            2586,
+            1297
+          ]
+        },
+        {
+          "file": "P06_X_c.png",
+          "sha256": "daadfbfc8fd29dc7ca7269a6f2b41ea59187bbc771caa036e3fc5e1522074318",
+          "pixels": [
+            1293,
+            1029
+          ],
+          "crop_px_in_native_png": [
+            2587,
+            268,
+            3880,
+            1297
+          ]
+        }
+      ],
+      "physical_size_mm": [
+        180.0,
+        61.722
+      ],
+      "pixels": [
+        4251,
+        1458
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_3d_rasters": false,
+      "figure_id": "P06",
+      "path": "figures/paper/P06_X",
+      "status": "RENDERED",
+      "module_version": "1.0.0",
+      "source_commit": "88c70fe5904536b998b533886f9f27c379fa4e66",
+      "input_hashes": {
+        "VERIFICATION.json": "d391e953334b8aff28007d40ab8222db179c759d37ce374178e3db57ca6beb83",
+        "manifests/INPUTS_PUBLIC.json": "a714c395ac4272b7b18cf9ec9eaad0109b702525d0f9b99bf1fee275fed20ae4",
+        "manifests/OBSERVATIONS_SEALED.json": "3e53fc1dc74cc0153fc2812cb741ee9915a19c877935d7132d380e02710a9abf",
+        "manifests/PRIVATE_GEOMETRY_INVENTORY.json": "bbdd8698d4112ad94cb1efe8bcda0cb06298773e39e4f8f0906dc92cd2051c6c",
+        "optional_seed142/SEALED.json": "f7c6a6b3009cd5a771f8aaa3f64821f53cd6960f942054413d800382a5e536b5",
+        "baseline/BASELINE_SEALED.json": "bf521b47e45741305a69db298b99ba622b9a262c87a97d71b9dba26161a1c1e9",
+        "GENERATION_SEALED.json": "5d86c3e4cd1c3a1905176e7a9f908dbf3d512cf5d9f3369c7505701c8fd4723e",
+        "INVERSION_SEALED.json": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+        "optional_seed142/baseline/BASELINE_SEALED.json": "14237e53c4bbd369d90951c663ee8676ef4851b1602331be8b29ffbaa3fe7c8b",
+        "optional_seed142/GENERATION_SEALED.json": "9c55ff2ddf3047fb694627faf5cff556cb1ccc41cde8ca408ea549ce8702f8e9",
+        "optional_seed142/INVERSION_SEALED.json": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+        "optional_fine_grid/SEALED.json": "a1b419afe56fd3a8f3c1b1fb4793ba3626a3632725aa18023c2e572ca09dc95f",
+        "PROTOCOL.json": "a56e7f517b026ed164b7dea46382f0c19eef984a60520509be8208307db445cf",
+        "public/conditions.npz": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "RUN_CONFIG.json": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "public/velocity_background.npz": "fe6bdbaaa37b23974a8e240709305e157b5628a5e459ef63c9bced23a96c152c",
+        "private/truth.npz": "418bc10456b93e0c3b1c39baebfc26c10a99373bfc9538a8db28242473c38aaf",
+        "inversion/candidate_F.pt": "43567488e4ef00b5516baf298281233cd6ed5d1a636f70a40241c6fd245783f5",
+        "inversion/candidate_L.pt": "a68294e9177c258c2f3712f515d206f788e323146640b15e3647e1f1b5c6e76d",
+        "public/survey.npz": "4362f2ea82a203b732ba1c3672d623272bcaf99a60e272d0a268205ad9f8957c",
+        "public/survey.json": "7234d0b411870229a7c759a93afc5d2896b46a95455a891b6e6f294af52134fe",
+        "observations/train.npz": "bc375939e6edd6bd6556aa695e8c478a3eb980f9865064646a6867f92a691d25",
+        "observations/heldout/heldout.npz": "63ce6da1c6f903b62e2d5ef6c2faf03694a1d31f9ac57d78bee3b158e67d9d4f",
+        "private/geometry/HOLDOUT.json": "93ee1f3efc947540573c1e0490b69a2e5ce87f18934800a93b04ed9dcf1b72f6",
+        "baseline/A.pt": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+        "guided/candidates/G-H_step04.pt": "b2e30bfec1e7cc14f399b58b1c0e995cbae9028853e1017ebc8d13e8b0728dd3",
+        "evaluation/predictions.npz": "57cdf76361f5212eb9d4fab63877b91b5066fb4892f70c97eab7363cd46a4583",
+        "evaluation/heldout_hard_predictions.npz": "5fa2a7d634808365cd5ab13c9df1cd0f769bf9bd491da7e8cb83f3ed854569e4",
+        "guided/candidates/A.pt": "4b04c8547471cff67f7097690f67b83b5d2667d03dda849f3cbefcb383630d07",
+        "evaluation/interface_scores_effective.npz": "73375e1ce7efc93b371ff179222100f800763290a078df0df1fb1a3116cb0257",
+        "evaluation/EVALUATION.json": "e1ee58a9b9326ba0c607f5cf118445b96ff1ba76d7b60ac92ebb2d20056efd29",
+        "optional_seed142/baseline/A.pt": "dedbcf92c9018d5b410e1c6b6e149e8b54c6acd957aab448b5fdcedd140e2fd3",
+        "optional_seed142/guided/candidates/G-H_step04.pt": "96966a1429b63cb5e5c5b1d34fe8639df645d699ec6ee5741cbaabee5d3c1700",
+        "optional_seed142/evaluation/predictions.npz": "18152190fc0281530d7b73579a2b5dfa7749ab0f522cbcfd047116277cbc24b5",
+        "optional_seed142/evaluation/heldout_hard_predictions.npz": "54b98d26bbe0c62b184d37b92c041e8bef461c1f5b0bd1d509fc0e6db3d9bc5f",
+        "optional_seed142/guided/candidates/A.pt": "e65e3db94afda2579e1641ffd0a80521ae8c7eff46e822a49cd46b94499a0b36",
+        "optional_seed142/evaluation/interface_scores_effective.npz": "339e6d4323713c826c858b6e9fb61db135e8034057ab647ce3fb3ef26f6eae96",
+        "optional_seed142/evaluation/EVALUATION.json": "5c02699ca057d0ec098169052360891044df7c76563c2a8f1c2a73c6de6451c1",
+        "optional_fine_grid/fine_shot.npz": "32fd2b9681d557e5ce6c683221b854851cb12da4a0606c2bd1c908b74ac03afa"
+      },
+      "axis": "X",
+      "section_index": 32,
+      "limits_km_s": {
+        "vmin": 2.5,
+        "vmax": 4.972126007080078,
+        "raw_min": 2.5,
+        "raw_max": 4.972126007080078,
+        "clip_below_fraction": 0.0,
+        "clip_above_fraction": 0.0,
+        "percentile": 100.0,
+        "finite_samples": 540672,
+        "extend": "neither"
+      },
+      "support": "S",
+      "display_axis_limits_km": [
+        [
+          -1.92,
+          1.92
+        ],
+        [
+          -1.92,
+          0.7314285714285713
+        ]
+      ]
+    },
+    {
+      "group_files": {
+        "P06_Z.png": "8be8f89957da1d1877cb191349fd085e30c75a4971f23147867d52df2ae85021",
+        "P06_Z.pdf": "0ce9b596965b25273a15aacd5c43b5a5c4bcb786e4e3724ad543c49478d1daef"
+      },
+      "panels": [
+        {
+          "file": "P06_Z_a.png",
+          "sha256": "3e294754b4b11c84f5a670a9a996524788baee18416ff50b53e8a31406e60090",
+          "pixels": [
+            1292,
+            1383
+          ],
+          "crop_px_in_native_png": [
+            1,
+            63,
+            1293,
+            1446
+          ]
+        },
+        {
+          "file": "P06_Z_b.png",
+          "sha256": "2a5478f8223b108376f17d7d9edd8f082fac378157efc0b481265d31918b02e4",
+          "pixels": [
+            1293,
+            1383
+          ],
+          "crop_px_in_native_png": [
+            1294,
+            63,
+            2587,
+            1446
+          ]
+        },
+        {
+          "file": "P06_Z_c.png",
+          "sha256": "d7773bdad9e08e0f1b1d28d4be667b65a1727b1149c308558c7f304a439326b5",
+          "pixels": [
+            1293,
+            1383
+          ],
+          "crop_px_in_native_png": [
+            2588,
+            63,
+            3881,
+            1446
+          ]
+        }
+      ],
+      "physical_size_mm": [
+        180.0,
+        61.722
+      ],
+      "pixels": [
+        4251,
+        1458
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_3d_rasters": false,
+      "figure_id": "P06",
+      "path": "figures/paper/P06_Z",
+      "status": "RENDERED",
+      "module_version": "1.0.0",
+      "source_commit": "88c70fe5904536b998b533886f9f27c379fa4e66",
+      "input_hashes": {
+        "VERIFICATION.json": "d391e953334b8aff28007d40ab8222db179c759d37ce374178e3db57ca6beb83",
+        "manifests/INPUTS_PUBLIC.json": "a714c395ac4272b7b18cf9ec9eaad0109b702525d0f9b99bf1fee275fed20ae4",
+        "manifests/OBSERVATIONS_SEALED.json": "3e53fc1dc74cc0153fc2812cb741ee9915a19c877935d7132d380e02710a9abf",
+        "manifests/PRIVATE_GEOMETRY_INVENTORY.json": "bbdd8698d4112ad94cb1efe8bcda0cb06298773e39e4f8f0906dc92cd2051c6c",
+        "optional_seed142/SEALED.json": "f7c6a6b3009cd5a771f8aaa3f64821f53cd6960f942054413d800382a5e536b5",
+        "baseline/BASELINE_SEALED.json": "bf521b47e45741305a69db298b99ba622b9a262c87a97d71b9dba26161a1c1e9",
+        "GENERATION_SEALED.json": "5d86c3e4cd1c3a1905176e7a9f908dbf3d512cf5d9f3369c7505701c8fd4723e",
+        "INVERSION_SEALED.json": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+        "optional_seed142/baseline/BASELINE_SEALED.json": "14237e53c4bbd369d90951c663ee8676ef4851b1602331be8b29ffbaa3fe7c8b",
+        "optional_seed142/GENERATION_SEALED.json": "9c55ff2ddf3047fb694627faf5cff556cb1ccc41cde8ca408ea549ce8702f8e9",
+        "optional_seed142/INVERSION_SEALED.json": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+        "optional_fine_grid/SEALED.json": "a1b419afe56fd3a8f3c1b1fb4793ba3626a3632725aa18023c2e572ca09dc95f",
+        "PROTOCOL.json": "a56e7f517b026ed164b7dea46382f0c19eef984a60520509be8208307db445cf",
+        "public/conditions.npz": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "RUN_CONFIG.json": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "public/velocity_background.npz": "fe6bdbaaa37b23974a8e240709305e157b5628a5e459ef63c9bced23a96c152c",
+        "private/truth.npz": "418bc10456b93e0c3b1c39baebfc26c10a99373bfc9538a8db28242473c38aaf",
+        "inversion/candidate_F.pt": "43567488e4ef00b5516baf298281233cd6ed5d1a636f70a40241c6fd245783f5",
+        "inversion/candidate_L.pt": "a68294e9177c258c2f3712f515d206f788e323146640b15e3647e1f1b5c6e76d",
+        "public/survey.npz": "4362f2ea82a203b732ba1c3672d623272bcaf99a60e272d0a268205ad9f8957c",
+        "public/survey.json": "7234d0b411870229a7c759a93afc5d2896b46a95455a891b6e6f294af52134fe",
+        "observations/train.npz": "bc375939e6edd6bd6556aa695e8c478a3eb980f9865064646a6867f92a691d25",
+        "observations/heldout/heldout.npz": "63ce6da1c6f903b62e2d5ef6c2faf03694a1d31f9ac57d78bee3b158e67d9d4f",
+        "private/geometry/HOLDOUT.json": "93ee1f3efc947540573c1e0490b69a2e5ce87f18934800a93b04ed9dcf1b72f6",
+        "baseline/A.pt": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+        "guided/candidates/G-H_step04.pt": "b2e30bfec1e7cc14f399b58b1c0e995cbae9028853e1017ebc8d13e8b0728dd3",
+        "evaluation/predictions.npz": "57cdf76361f5212eb9d4fab63877b91b5066fb4892f70c97eab7363cd46a4583",
+        "evaluation/heldout_hard_predictions.npz": "5fa2a7d634808365cd5ab13c9df1cd0f769bf9bd491da7e8cb83f3ed854569e4",
+        "guided/candidates/A.pt": "4b04c8547471cff67f7097690f67b83b5d2667d03dda849f3cbefcb383630d07",
+        "evaluation/interface_scores_effective.npz": "73375e1ce7efc93b371ff179222100f800763290a078df0df1fb1a3116cb0257",
+        "evaluation/EVALUATION.json": "e1ee58a9b9326ba0c607f5cf118445b96ff1ba76d7b60ac92ebb2d20056efd29",
+        "optional_seed142/baseline/A.pt": "dedbcf92c9018d5b410e1c6b6e149e8b54c6acd957aab448b5fdcedd140e2fd3",
+        "optional_seed142/guided/candidates/G-H_step04.pt": "96966a1429b63cb5e5c5b1d34fe8639df645d699ec6ee5741cbaabee5d3c1700",
+        "optional_seed142/evaluation/predictions.npz": "18152190fc0281530d7b73579a2b5dfa7749ab0f522cbcfd047116277cbc24b5",
+        "optional_seed142/evaluation/heldout_hard_predictions.npz": "54b98d26bbe0c62b184d37b92c041e8bef461c1f5b0bd1d509fc0e6db3d9bc5f",
+        "optional_seed142/guided/candidates/A.pt": "e65e3db94afda2579e1641ffd0a80521ae8c7eff46e822a49cd46b94499a0b36",
+        "optional_seed142/evaluation/interface_scores_effective.npz": "339e6d4323713c826c858b6e9fb61db135e8034057ab647ce3fb3ef26f6eae96",
+        "optional_seed142/evaluation/EVALUATION.json": "5c02699ca057d0ec098169052360891044df7c76563c2a8f1c2a73c6de6451c1",
+        "optional_fine_grid/fine_shot.npz": "32fd2b9681d557e5ce6c683221b854851cb12da4a0606c2bd1c908b74ac03afa"
+      },
+      "axis": "Z",
+      "section_index": 32,
+      "limits_km_s": {
+        "vmin": 2.5,
+        "vmax": 4.972126007080078,
+        "raw_min": 2.5,
+        "raw_max": 4.972126007080078,
+        "clip_below_fraction": 0.0,
+        "clip_above_fraction": 0.0,
+        "percentile": 100.0,
+        "finite_samples": 540672,
+        "extend": "neither"
+      },
+      "support": "S",
+      "display_axis_limits_km": [
+        [
+          -1.92,
+          1.92
+        ],
+        [
+          -1.92,
+          1.92
+        ]
+      ]
+    }
+  ],
+  "P12": [
+    {
+      "group_files": {
+        "P12_seed42.png": "253aa158836a4ceb2d1556b5e941f27f63b47ba17f315b38a702cdeb64a71817",
+        "P12_seed42.pdf": "385d32ccd5efd67febd81ed7b252ce5cf252bb820b7e5f6b52b3c808b511a0c7"
+      },
+      "panels": [
+        {
+          "file": "P12_seed42_a.png",
+          "sha256": "897862b2f1d23d5fcf46230bf991554fea15515ecfece59fb7a6cb53aa327b90",
+          "pixels": [
+            1336,
+            1251
+          ],
+          "crop_px_in_native_png": [
+            82,
+            41,
+            1418,
+            1292
+          ]
+        },
+        {
+          "file": "P12_seed42_b.png",
+          "sha256": "9d6fdb62b62611707bb6074e51c1b684a394ac3df43c388506c9922f49107baa",
+          "pixels": [
+            1336,
+            1251
+          ],
+          "crop_px_in_native_png": [
+            1458,
+            41,
+            2794,
+            1292
+          ]
+        },
+        {
+          "file": "P12_seed42_c.png",
+          "sha256": "0b6b9e39998f74ed4a0ee724a8709befe5bbb0f46612cf46f528584e19c5fa0a",
+          "pixels": [
+            1336,
+            1251
+          ],
+          "crop_px_in_native_png": [
+            2834,
+            41,
+            4170,
+            1292
+          ]
+        },
+        {
+          "file": "P12_seed42_d.png",
+          "sha256": "d3dc5d0c9397b462ef46efa79e0236801397d70ac5684df1daceb47c96571fde",
+          "pixels": [
+            1336,
+            1147
+          ],
+          "crop_px_in_native_png": [
+            82,
+            1331,
+            1418,
+            2478
+          ]
+        },
+        {
+          "file": "P12_seed42_e.png",
+          "sha256": "0efd29538e9ee1baccf99888370b9ea77aa7d623f80652ca68d1d0761bbbec13",
+          "pixels": [
+            1336,
+            1147
+          ],
+          "crop_px_in_native_png": [
+            1458,
+            1331,
+            2794,
+            2478
+          ]
+        },
+        {
+          "file": "P12_seed42_f.png",
+          "sha256": "a2bc278f7cd496cdb3c3f4c7e1edfe165036288bf873046c14b306107d9da5d9",
+          "pixels": [
+            1336,
+            1147
+          ],
+          "crop_px_in_native_png": [
+            2834,
+            1331,
+            4170,
+            2478
+          ]
+        }
+      ],
+      "physical_size_mm": [
+        180.0,
+        119.38
+      ],
+      "pixels": [
+        4251,
+        2820
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_3d_rasters": true,
+      "figure_id": "P12",
+      "path": "figures/paper/P12_seed42",
+      "status": "RENDERED",
+      "module_version": "1.0.0",
+      "source_commit": "88c70fe5904536b998b533886f9f27c379fa4e66",
+      "input_hashes": {
+        "VERIFICATION.json": "d391e953334b8aff28007d40ab8222db179c759d37ce374178e3db57ca6beb83",
+        "manifests/INPUTS_PUBLIC.json": "a714c395ac4272b7b18cf9ec9eaad0109b702525d0f9b99bf1fee275fed20ae4",
+        "manifests/OBSERVATIONS_SEALED.json": "3e53fc1dc74cc0153fc2812cb741ee9915a19c877935d7132d380e02710a9abf",
+        "manifests/PRIVATE_GEOMETRY_INVENTORY.json": "bbdd8698d4112ad94cb1efe8bcda0cb06298773e39e4f8f0906dc92cd2051c6c",
+        "optional_seed142/SEALED.json": "f7c6a6b3009cd5a771f8aaa3f64821f53cd6960f942054413d800382a5e536b5",
+        "baseline/BASELINE_SEALED.json": "bf521b47e45741305a69db298b99ba622b9a262c87a97d71b9dba26161a1c1e9",
+        "GENERATION_SEALED.json": "5d86c3e4cd1c3a1905176e7a9f908dbf3d512cf5d9f3369c7505701c8fd4723e",
+        "INVERSION_SEALED.json": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+        "optional_seed142/baseline/BASELINE_SEALED.json": "14237e53c4bbd369d90951c663ee8676ef4851b1602331be8b29ffbaa3fe7c8b",
+        "optional_seed142/GENERATION_SEALED.json": "9c55ff2ddf3047fb694627faf5cff556cb1ccc41cde8ca408ea549ce8702f8e9",
+        "optional_seed142/INVERSION_SEALED.json": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+        "optional_fine_grid/SEALED.json": "a1b419afe56fd3a8f3c1b1fb4793ba3626a3632725aa18023c2e572ca09dc95f",
+        "PROTOCOL.json": "a56e7f517b026ed164b7dea46382f0c19eef984a60520509be8208307db445cf",
+        "public/conditions.npz": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "RUN_CONFIG.json": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "public/velocity_background.npz": "fe6bdbaaa37b23974a8e240709305e157b5628a5e459ef63c9bced23a96c152c",
+        "private/truth.npz": "418bc10456b93e0c3b1c39baebfc26c10a99373bfc9538a8db28242473c38aaf",
+        "inversion/candidate_F.pt": "43567488e4ef00b5516baf298281233cd6ed5d1a636f70a40241c6fd245783f5",
+        "inversion/candidate_L.pt": "a68294e9177c258c2f3712f515d206f788e323146640b15e3647e1f1b5c6e76d",
+        "public/survey.npz": "4362f2ea82a203b732ba1c3672d623272bcaf99a60e272d0a268205ad9f8957c",
+        "public/survey.json": "7234d0b411870229a7c759a93afc5d2896b46a95455a891b6e6f294af52134fe",
+        "observations/train.npz": "bc375939e6edd6bd6556aa695e8c478a3eb980f9865064646a6867f92a691d25",
+        "observations/heldout/heldout.npz": "63ce6da1c6f903b62e2d5ef6c2faf03694a1d31f9ac57d78bee3b158e67d9d4f",
+        "private/geometry/HOLDOUT.json": "93ee1f3efc947540573c1e0490b69a2e5ce87f18934800a93b04ed9dcf1b72f6",
+        "baseline/A.pt": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+        "guided/candidates/G-H_step04.pt": "b2e30bfec1e7cc14f399b58b1c0e995cbae9028853e1017ebc8d13e8b0728dd3",
+        "evaluation/predictions.npz": "57cdf76361f5212eb9d4fab63877b91b5066fb4892f70c97eab7363cd46a4583",
+        "evaluation/heldout_hard_predictions.npz": "5fa2a7d634808365cd5ab13c9df1cd0f769bf9bd491da7e8cb83f3ed854569e4",
+        "guided/candidates/A.pt": "4b04c8547471cff67f7097690f67b83b5d2667d03dda849f3cbefcb383630d07",
+        "evaluation/interface_scores_effective.npz": "73375e1ce7efc93b371ff179222100f800763290a078df0df1fb1a3116cb0257",
+        "evaluation/EVALUATION.json": "e1ee58a9b9326ba0c607f5cf118445b96ff1ba76d7b60ac92ebb2d20056efd29",
+        "optional_seed142/baseline/A.pt": "dedbcf92c9018d5b410e1c6b6e149e8b54c6acd957aab448b5fdcedd140e2fd3",
+        "optional_seed142/guided/candidates/G-H_step04.pt": "96966a1429b63cb5e5c5b1d34fe8639df645d699ec6ee5741cbaabee5d3c1700",
+        "optional_seed142/evaluation/predictions.npz": "18152190fc0281530d7b73579a2b5dfa7749ab0f522cbcfd047116277cbc24b5",
+        "optional_seed142/evaluation/heldout_hard_predictions.npz": "54b98d26bbe0c62b184d37b92c041e8bef461c1f5b0bd1d509fc0e6db3d9bc5f",
+        "optional_seed142/guided/candidates/A.pt": "e65e3db94afda2579e1641ffd0a80521ae8c7eff46e822a49cd46b94499a0b36",
+        "optional_seed142/evaluation/interface_scores_effective.npz": "339e6d4323713c826c858b6e9fb61db135e8034057ab647ce3fb3ef26f6eae96",
+        "optional_seed142/evaluation/EVALUATION.json": "5c02699ca057d0ec098169052360891044df7c76563c2a8f1c2a73c6de6451c1",
+        "optional_fine_grid/fine_shot.npz": "32fd2b9681d557e5ce6c683221b854851cb12da4a0606c2bd1c908b74ac03afa"
+      },
+      "seed": 42,
+      "camera": [
+        {
+          "panel": 0,
+          "method": "True",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 180224,
+          "cut": false
+        },
+        {
+          "panel": 1,
+          "method": "Flow-only",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 180224,
+          "cut": false
+        },
+        {
+          "panel": 2,
+          "method": "Guided",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 180224,
+          "cut": false
+        },
+        {
+          "panel": 3,
+          "method": "True",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 135168,
+          "cut": true
+        },
+        {
+          "panel": 4,
+          "method": "Flow-only",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 135168,
+          "cut": true
+        },
+        {
+          "panel": 5,
+          "method": "Guided",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 135168,
+          "cut": true
+        }
+      ],
+      "labels": "effective",
+      "regions": [
+        "full",
+        "cutaway"
+      ]
+    },
+    {
+      "group_files": {
+        "P12_seed142.png": "4d71a78d27bf890b8f54359e36fdefde7edbd292cc0771a41bd27c09c84100db",
+        "P12_seed142.pdf": "8d096e836edb95b6fdf2c6df595ea0116a50b9d6f4ffa2f41f034ee3178f1bca"
+      },
+      "panels": [
+        {
+          "file": "P12_seed142_a.png",
+          "sha256": "897862b2f1d23d5fcf46230bf991554fea15515ecfece59fb7a6cb53aa327b90",
+          "pixels": [
+            1336,
+            1251
+          ],
+          "crop_px_in_native_png": [
+            82,
+            41,
+            1418,
+            1292
+          ]
+        },
+        {
+          "file": "P12_seed142_b.png",
+          "sha256": "471bd510cc3f4ad01ac89989300022e502030edd2a6fb178b312734bfd9843f7",
+          "pixels": [
+            1336,
+            1251
+          ],
+          "crop_px_in_native_png": [
+            1458,
+            41,
+            2794,
+            1292
+          ]
+        },
+        {
+          "file": "P12_seed142_c.png",
+          "sha256": "59a3446b4a8d297b842057ae0a4fa5ac73a5542f46614e806faab41ee7dbfe0f",
+          "pixels": [
+            1336,
+            1251
+          ],
+          "crop_px_in_native_png": [
+            2834,
+            41,
+            4170,
+            1292
+          ]
+        },
+        {
+          "file": "P12_seed142_d.png",
+          "sha256": "d3dc5d0c9397b462ef46efa79e0236801397d70ac5684df1daceb47c96571fde",
+          "pixels": [
+            1336,
+            1147
+          ],
+          "crop_px_in_native_png": [
+            82,
+            1331,
+            1418,
+            2478
+          ]
+        },
+        {
+          "file": "P12_seed142_e.png",
+          "sha256": "c4348345e1e5da8874193d13c0c55adef7e64291126b16ba1e81168073f78c72",
+          "pixels": [
+            1336,
+            1147
+          ],
+          "crop_px_in_native_png": [
+            1458,
+            1331,
+            2794,
+            2478
+          ]
+        },
+        {
+          "file": "P12_seed142_f.png",
+          "sha256": "4fd98471327c41e44cb361a462d51651af4543f42fea75f9c4b4f05e95a8f01c",
+          "pixels": [
+            1336,
+            1147
+          ],
+          "crop_px_in_native_png": [
+            2834,
+            1331,
+            4170,
+            2478
+          ]
+        }
+      ],
+      "physical_size_mm": [
+        180.0,
+        119.38
+      ],
+      "pixels": [
+        4251,
+        2820
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_3d_rasters": true,
+      "figure_id": "P12",
+      "path": "figures/paper/P12_seed142",
+      "status": "RENDERED",
+      "module_version": "1.0.0",
+      "source_commit": "88c70fe5904536b998b533886f9f27c379fa4e66",
+      "input_hashes": {
+        "VERIFICATION.json": "d391e953334b8aff28007d40ab8222db179c759d37ce374178e3db57ca6beb83",
+        "manifests/INPUTS_PUBLIC.json": "a714c395ac4272b7b18cf9ec9eaad0109b702525d0f9b99bf1fee275fed20ae4",
+        "manifests/OBSERVATIONS_SEALED.json": "3e53fc1dc74cc0153fc2812cb741ee9915a19c877935d7132d380e02710a9abf",
+        "manifests/PRIVATE_GEOMETRY_INVENTORY.json": "bbdd8698d4112ad94cb1efe8bcda0cb06298773e39e4f8f0906dc92cd2051c6c",
+        "optional_seed142/SEALED.json": "f7c6a6b3009cd5a771f8aaa3f64821f53cd6960f942054413d800382a5e536b5",
+        "baseline/BASELINE_SEALED.json": "bf521b47e45741305a69db298b99ba622b9a262c87a97d71b9dba26161a1c1e9",
+        "GENERATION_SEALED.json": "5d86c3e4cd1c3a1905176e7a9f908dbf3d512cf5d9f3369c7505701c8fd4723e",
+        "INVERSION_SEALED.json": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+        "optional_seed142/baseline/BASELINE_SEALED.json": "14237e53c4bbd369d90951c663ee8676ef4851b1602331be8b29ffbaa3fe7c8b",
+        "optional_seed142/GENERATION_SEALED.json": "9c55ff2ddf3047fb694627faf5cff556cb1ccc41cde8ca408ea549ce8702f8e9",
+        "optional_seed142/INVERSION_SEALED.json": "74557b6c8faa4220f811e5ad9e5543c0cd48b0c34f592b1f26f0893da00e973d",
+        "optional_fine_grid/SEALED.json": "a1b419afe56fd3a8f3c1b1fb4793ba3626a3632725aa18023c2e572ca09dc95f",
+        "PROTOCOL.json": "a56e7f517b026ed164b7dea46382f0c19eef984a60520509be8208307db445cf",
+        "public/conditions.npz": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "RUN_CONFIG.json": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "public/velocity_background.npz": "fe6bdbaaa37b23974a8e240709305e157b5628a5e459ef63c9bced23a96c152c",
+        "private/truth.npz": "418bc10456b93e0c3b1c39baebfc26c10a99373bfc9538a8db28242473c38aaf",
+        "inversion/candidate_F.pt": "43567488e4ef00b5516baf298281233cd6ed5d1a636f70a40241c6fd245783f5",
+        "inversion/candidate_L.pt": "a68294e9177c258c2f3712f515d206f788e323146640b15e3647e1f1b5c6e76d",
+        "public/survey.npz": "4362f2ea82a203b732ba1c3672d623272bcaf99a60e272d0a268205ad9f8957c",
+        "public/survey.json": "7234d0b411870229a7c759a93afc5d2896b46a95455a891b6e6f294af52134fe",
+        "observations/train.npz": "bc375939e6edd6bd6556aa695e8c478a3eb980f9865064646a6867f92a691d25",
+        "observations/heldout/heldout.npz": "63ce6da1c6f903b62e2d5ef6c2faf03694a1d31f9ac57d78bee3b158e67d9d4f",
+        "private/geometry/HOLDOUT.json": "93ee1f3efc947540573c1e0490b69a2e5ce87f18934800a93b04ed9dcf1b72f6",
+        "baseline/A.pt": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+        "guided/candidates/G-H_step04.pt": "b2e30bfec1e7cc14f399b58b1c0e995cbae9028853e1017ebc8d13e8b0728dd3",
+        "evaluation/predictions.npz": "57cdf76361f5212eb9d4fab63877b91b5066fb4892f70c97eab7363cd46a4583",
+        "evaluation/heldout_hard_predictions.npz": "5fa2a7d634808365cd5ab13c9df1cd0f769bf9bd491da7e8cb83f3ed854569e4",
+        "guided/candidates/A.pt": "4b04c8547471cff67f7097690f67b83b5d2667d03dda849f3cbefcb383630d07",
+        "evaluation/interface_scores_effective.npz": "73375e1ce7efc93b371ff179222100f800763290a078df0df1fb1a3116cb0257",
+        "evaluation/EVALUATION.json": "e1ee58a9b9326ba0c607f5cf118445b96ff1ba76d7b60ac92ebb2d20056efd29",
+        "optional_seed142/baseline/A.pt": "dedbcf92c9018d5b410e1c6b6e149e8b54c6acd957aab448b5fdcedd140e2fd3",
+        "optional_seed142/guided/candidates/G-H_step04.pt": "96966a1429b63cb5e5c5b1d34fe8639df645d699ec6ee5741cbaabee5d3c1700",
+        "optional_seed142/evaluation/predictions.npz": "18152190fc0281530d7b73579a2b5dfa7749ab0f522cbcfd047116277cbc24b5",
+        "optional_seed142/evaluation/heldout_hard_predictions.npz": "54b98d26bbe0c62b184d37b92c041e8bef461c1f5b0bd1d509fc0e6db3d9bc5f",
+        "optional_seed142/guided/candidates/A.pt": "e65e3db94afda2579e1641ffd0a80521ae8c7eff46e822a49cd46b94499a0b36",
+        "optional_seed142/evaluation/interface_scores_effective.npz": "339e6d4323713c826c858b6e9fb61db135e8034057ab647ce3fb3ef26f6eae96",
+        "optional_seed142/evaluation/EVALUATION.json": "5c02699ca057d0ec098169052360891044df7c76563c2a8f1c2a73c6de6451c1",
+        "optional_fine_grid/fine_shot.npz": "32fd2b9681d557e5ce6c683221b854851cb12da4a0606c2bd1c908b74ac03afa"
+      },
+      "seed": 142,
+      "camera": [
+        {
+          "panel": 0,
+          "method": "True",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 180224,
+          "cut": false
+        },
+        {
+          "panel": 1,
+          "method": "Flow-only",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 180224,
+          "cut": false
+        },
+        {
+          "panel": 2,
+          "method": "Guided",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 180224,
+          "cut": false
+        },
+        {
+          "panel": 3,
+          "method": "True",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 135168,
+          "cut": true
+        },
+        {
+          "panel": 4,
+          "method": "Flow-only",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 135168,
+          "cut": true
+        },
+        {
+          "panel": 5,
+          "method": "Guided",
+          "position_m": [
+            6604.8,
+            -5184.0,
+            5299.2
+          ],
+          "focal_point_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "view_up": [
+            0,
+            0,
+            1
+          ],
+          "parallel_projection": true,
+          "parallel_scale_m": 3302.4,
+          "display_bounds_m": [
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0,
+            -1920.0,
+            1920.0
+          ],
+          "viewport_px": [
+            1500,
+            1280
+          ],
+          "cut_fraction": 0.5,
+          "cut_rule": "remove x >= nX*fraction and y < nY*fraction",
+          "render_window": "vtkEGLRenderWindow",
+          "renderer": "OpenGL renderer string:  llvmpipe (LLVM 15.0.7, 256 bits)",
+          "visible_cells": 135168,
+          "cut": true
+        }
+      ],
+      "labels": "effective",
+      "regions": [
+        "full",
+        "cutaway"
+      ]
+    }
+  ]
+}
