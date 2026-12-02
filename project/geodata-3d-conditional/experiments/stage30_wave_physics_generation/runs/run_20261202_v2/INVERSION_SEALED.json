@@ -1,0 +1,283 @@
+{
+  "status": "COMPLETED_FWI",
+  "chosen": "F",
+  "path": "inversion/candidate_F.pt",
+  "sha256": "43567488e4ef00b5516baf298281233cd6ed5d1a636f70a40241c6fd245783f5",
+  "candidates": [
+    {
+      "name": "background",
+      "total": 0.5000303649994748,
+      "data": 0.5
+    },
+    {
+      "name": "L",
+      "data": 0.5487592597882546,
+      "total": 0.5489724958269441
+    },
+    {
+      "name": "F",
+      "data": 0.08515990222395466,
+      "total": 0.08553982944750295
+    }
+  ],
+  "trace": [
+    {
+      "band": "L",
+      "step": 1,
+      "shots": [
+        0,
+        4,
+        9,
+        12
+      ],
+      "batch_data": 1.4680763896707603,
+      "regularizer": 7.008429383859038e-05,
+      "gradient_rms": 2.7411888936512696e-07,
+      "edge_gradient_rms": 1.1492215890029911e-07,
+      "interior_gradient_rms": 3.0681550811095804e-07,
+      "seconds": 1.8295606169995153
+    },
+    {
+      "band": "L",
+      "step": 2,
+      "shots": [
+        2,
+        5,
+        10,
+        13
+      ],
+      "batch_data": 0.6813964230386215,
+      "regularizer": 9.110205428441986e-05,
+      "gradient_rms": 1.74417863263443e-07,
+      "edge_gradient_rms": 5.902991517814371e-08,
+      "interior_gradient_rms": 1.966797782415597e-07,
+      "seconds": 1.1936790809995728
+    },
+    {
+      "band": "L",
+      "step": 3,
+      "shots": [
+        3,
+        6,
+        11,
+        15
+      ],
+      "batch_data": 0.3265907167903438,
+      "regularizer": 0.00012252847955096513,
+      "gradient_rms": 9.075938578462228e-08,
+      "edge_gradient_rms": 9.83699450785025e-08,
+      "interior_gradient_rms": 8.829394460008189e-08,
+      "seconds": 1.1935891350003658
+    },
+    {
+      "band": "L",
+      "step": 4,
+      "shots": [
+        0,
+        4,
+        9,
+        12
+      ],
+      "batch_data": 0.19371340717462643,
+      "regularizer": 0.0001588498562341556,
+      "gradient_rms": 5.692354676511968e-08,
+      "edge_gradient_rms": 7.037391469566501e-08,
+      "interior_gradient_rms": 5.210734244087689e-08,
+      "seconds": 1.1962468119963887
+    },
+    {
+      "band": "L",
+      "step": 5,
+      "shots": [
+        2,
+        5,
+        10,
+        13
+      ],
+      "batch_data": 0.3274300122618717,
+      "regularizer": 0.0001874665031209588,
+      "gradient_rms": 7.289740011628965e-08,
+      "edge_gradient_rms": 4.5088324185371675e-08,
+      "interior_gradient_rms": 7.950035296744318e-08,
+      "seconds": 1.1950499710001168
+    },
+    {
+      "band": "L",
+      "step": 6,
+      "shots": [
+        3,
+        6,
+        11,
+        15
+      ],
+      "batch_data": 0.31378224518537967,
+      "regularizer": 0.0002041529951384291,
+      "gradient_rms": 7.565972737211268e-08,
+      "edge_gradient_rms": 6.837612431809248e-08,
+      "interior_gradient_rms": 7.775694399470012e-08,
+      "seconds": 1.1964904209962697
+    },
+    {
+      "band": "F",
+      "step": 1,
+      "shots": [
+        0,
+        4,
+        9,
+        12
+      ],
+      "batch_data": 0.5577571228931041,
+      "regularizer": 0.00021323603868950158,
+      "gradient_rms": 1.2083124545370083e-07,
+      "edge_gradient_rms": 7.560604586842601e-08,
+      "interior_gradient_rms": 1.3162370748887042e-07,
+      "seconds": 1.1941085050057154
+    },
+    {
+      "band": "F",
+      "step": 2,
+      "shots": [
+        2,
+        5,
+        10,
+        13
+      ],
+      "batch_data": 0.31383573127699965,
+      "regularizer": 0.00024258923076558858,
+      "gradient_rms": 1.1899268770321214e-07,
+      "edge_gradient_rms": 3.545632054624548e-08,
+      "interior_gradient_rms": 1.3459649039759825e-07,
+      "seconds": 1.1943652359987027
+    },
+    {
+      "band": "F",
+      "step": 3,
+      "shots": [
+        3,
+        6,
+        11,
+        15
+      ],
+      "batch_data": 0.24403198774082197,
+      "regularizer": 0.00026187891489826143,
+      "gradient_rms": 1.3639008500376804e-07,
+      "edge_gradient_rms": 4.89840630280014e-08,
+      "interior_gradient_rms": 1.5353015214714105e-07,
+      "seconds": 1.1960326120024547
+    },
+    {
+      "band": "F",
+      "step": 4,
+      "shots": [
+        0,
+        4,
+        9,
+        12
+      ],
+      "batch_data": 0.27749696864196255,
+      "regularizer": 0.00029853827436454594,
+      "gradient_rms": 9.576235271424594e-08,
+      "edge_gradient_rms": 6.020604814693797e-08,
+      "interior_gradient_rms": 1.0426519736483897e-07,
+      "seconds": 1.1941670720043476
+    },
+    {
+      "band": "F",
+      "step": 5,
+      "shots": [
+        2,
+        5,
+        10,
+        13
+      ],
+      "batch_data": 0.228043474635591,
+      "regularizer": 0.0003186735848430544,
+      "gradient_rms": 7.872611007542218e-08,
+      "edge_gradient_rms": 3.74044226703063e-08,
+      "interior_gradient_rms": 8.75757919516218e-08,
+      "seconds": 1.1942986690046382
+    },
+    {
+      "band": "F",
+      "step": 6,
+      "shots": [
+        3,
+        6,
+        11,
+        15
+      ],
+      "batch_data": 0.1442331838871603,
+      "regularizer": 0.0003318866656627506,
+      "gradient_rms": 5.460680441160548e-08,
+      "edge_gradient_rms": 5.4338773480822056e-08,
+      "interior_gradient_rms": 5.4688747752607014e-08,
+      "seconds": 1.1950970030011376
+    },
+    {
+      "band": "F",
+      "step": 7,
+      "shots": [
+        0,
+        4,
+        9,
+        12
+      ],
+      "batch_data": 0.16282990008475443,
+      "regularizer": 0.00034207338467240334,
+      "gradient_rms": 6.108839301077751e-08,
+      "edge_gradient_rms": 5.1930449274095736e-08,
+      "interior_gradient_rms": 6.363350024685133e-08,
+      "seconds": 1.194245973994839
+    },
+    {
+      "band": "F",
+      "step": 8,
+      "shots": [
+        2,
+        5,
+        10,
+        13
+      ],
+      "batch_data": 0.13392227894713335,
+      "regularizer": 0.0003531240508891642,
+      "gradient_rms": 6.221707593567771e-08,
+      "edge_gradient_rms": 2.7831966065150482e-08,
+      "interior_gradient_rms": 6.943042762941332e-08,
+      "seconds": 1.194231695997587
+    },
+    {
+      "band": "F",
+      "step": 9,
+      "shots": [
+        3,
+        6,
+        11,
+        15
+      ],
+      "batch_data": 0.1041060186262305,
+      "regularizer": 0.00036336289485916495,
+      "gradient_rms": 5.4489262879542366e-08,
+      "edge_gradient_rms": 3.7669735775125446e-08,
+      "interior_gradient_rms": 5.868962205113348e-08,
+      "seconds": 1.1947373440052615
+    },
+    {
+      "band": "F",
+      "step": 10,
+      "shots": [
+        0,
+        4,
+        9,
+        12
+      ],
+      "batch_data": 0.11304034164912952,
+      "regularizer": 0.0003721071989275515,
+      "gradient_rms": 6.095385174376133e-08,
+      "edge_gradient_rms": 3.1466445449268576e-08,
+      "interior_gradient_rms": 6.746240188704178e-08,
+      "seconds": 1.1937181660032365
+    }
+  ],
+  "new_shot_forward_calls": 88,
+  "elapsed_s": 23.90990406199853
+}

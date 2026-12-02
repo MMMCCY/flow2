@@ -1,0 +1,68 @@
+[
+  {
+    "epoch_s": 1796227917.4718642,
+    "event": "first_complete_primary_guidance_update",
+    "limits": [
+      8,
+      12,
+      4
+    ],
+    "can_finish_minimum": true,
+    "first_update": {
+      "shots": [
+        0,
+        4,
+        9,
+        12
+      ],
+      "batch_data": 0.6685271253841355,
+      "regularizer": 4.0842449422484606e-09,
+      "q_max_quantiles": [
+        0.9982625842094421,
+        0.9982863068580627,
+        0.9983006119728088,
+        0.9983081817626953
+      ],
+      "cosine_gap_quantiles": [
+        1.0360029935836792,
+        1.049172043800354,
+        1.0573530197143555,
+        1.0623784065246582
+      ],
+      "q_max_ge_0p99_fraction": 0.9867621660232544,
+      "vp_gradient_rms": 1.0152078289138444e-07,
+      "endpoint_gradient_rms": 6.760405540262582e-06,
+      "source_data_gradient_rms": 0.0002705923398025334,
+      "source_regularizer_gradient_rms": 4.84747224999138e-12,
+      "source_nonzero_fraction": 1.0,
+      "edge_vp_gradient_rms": 1.1305112934678618e-07,
+      "interior_vp_gradient_rms": 9.769182440777513e-08,
+      "edge_changed_voxels": 7399,
+      "edge_voxels": 41424,
+      "interior_changed_voxels": 24437,
+      "interior_voxels": 134360,
+      "raw_changed_voxels": 31837,
+      "effective_changed_voxels": 31836,
+      "source_rms_shift": 0.01995973475277424,
+      "endpoint_max_error": 0.0,
+      "vp_relative_error": 0.0,
+      "flow_nfe": 96,
+      "flow_initial_s": 0.02820963100384688,
+      "wave_vjp_s": 1.1685204559980775,
+      "flow_vjp_s": 19.22197752599459,
+      "seconds": 26.84037479300605,
+      "stage": "G-L",
+      "step": 1,
+      "peak_allocated_bytes": 17681703424,
+      "peak_reserved_bytes": 18016632832
+    },
+    "first_wave_gradient": {
+      "shot": 0,
+      "forward_s": 0.12179479399492266,
+      "backward_s": 0.17157546800444834,
+      "peak_allocated_bytes": 17681703424,
+      "peak_reserved_bytes": 18016632832
+    },
+    "first_complete_candidate_score_s": 2.7359771039991756
+  }
+]

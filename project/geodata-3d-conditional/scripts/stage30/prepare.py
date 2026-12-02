@@ -13,7 +13,7 @@ from geogen.model.util import slip_normal_vectors
 from .common import AssetError, REPO, read_json, save_npz, write_json
 
 
-def native_geometry(rng, bounds, shape):
+def native_geometry(rng, bounds, shape, amplitude_range):
     # The preset describes one asymmetric fold on a tilted four-class history.
     # Candidate variability is confined to native process parameters and RNG.
     classes = rng.choice(SEDIMENT_VALS, size=3, replace=False).tolist()
@@ -21,7 +21,7 @@ def native_geometry(rng, bounds, shape):
     strike = float(rng.uniform(29, 57))
     fold_args = dict(
         strike=strike, dip=90.0, rake=0.0, period=float(rng.uniform(5950, 6500)),
-        amplitude=float(rng.uniform(290, 335)), phase=float(rng.uniform(0.09, 0.16)),
+        amplitude=float(rng.uniform(*amplitude_range)), phase=float(rng.uniform(0.09, 0.16)),
         shape=float(rng.uniform(0.17, 0.24)), origin=(0.0, 0.0, 0.0),
     )
     tilt_args = dict(strike=float(rng.uniform(12, 80)), dip=float(rng.uniform(3, 6)))
@@ -162,7 +162,9 @@ def prepare(run, config):
     candidates = []
     rng = np.random.SeedSequence(geometry["native_seed"])
     for index, child in enumerate(rng.spawn(geometry["max_geometry_candidates"]), start=1):
-        labels, axes, native = native_geometry(np.random.default_rng(child), bounds, shape)
+        labels, axes, native = native_geometry(
+            np.random.default_rng(child), bounds, shape, geometry.get("native_fold_amplitude_m", (290.0, 335.0))
+        )
         public = conditions(labels, boreholes, axes)
         spacing = tuple((axis[-1] - axis[0]) / (len(axis) - 1) for axis in axes)
         rows, fields = [], {}

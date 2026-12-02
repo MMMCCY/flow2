@@ -1,0 +1,276 @@
+{
+  "status": "COMPLETED_POSITIVE",
+  "positive_checks": {
+    "miou_gain": true,
+    "paired_target_or_boundary_gain": true,
+    "train_hard_error_decreased": true,
+    "heldout_hard_error_decreased": true,
+    "conditions_complete": true,
+    "frozen_weights": true
+  },
+  "meaningful_improvement": {
+    "miou": true,
+    "target_iou": true,
+    "boundary_f1": true,
+    "heldout": true
+  },
+  "geology_gains": {
+    "miou": 0.07046941866904108,
+    "target_iou": 0.1609387087701699,
+    "boundary_f1": 0.18159174548037516
+  },
+  "heldout_relative_gain": 0.7832691571430782,
+  "train_r_difference": -0.8379905260846622,
+  "ceiling": false,
+  "seed": 42,
+  "chosen": {
+    "name": "G-H_step04",
+    "data_hard": 0.019820913322405025,
+    "data_soft": 0.019875178102506316,
+    "soft_hard_gap": -5.4264780101290905e-05,
+    "regularizer": 0.00011129965423606336,
+    "total_hard": 0.01993221297664109,
+    "seconds": 2.3820443150034407,
+    "raw_air_corrections_in_S": 0
+  },
+  "baseline_fallback": false,
+  "geology": {
+    "raw": {
+      "A": {
+        "accuracy": 0.7810892914030856,
+        "u_voxels": 175784,
+        "miou": 0.24761415777045712,
+        "macro_f1": 0.292129000428805,
+        "target_iou": 0.7101267831637601,
+        "target_truth_voxels": 52560,
+        "target_predicted_voxels": 44423,
+        "target_true_positive_voxels": 40272,
+        "target_false_positive_voxels": 4151,
+        "target_false_negative_voxels": 12288,
+        "target_truth_volume_m3": 11902203770.651117,
+        "target_predicted_volume_m3": 10059581394.665802,
+        "status": "valid",
+        "precision": 0.647545169369939,
+        "recall": 0.8689253098499674,
+        "boundary_f1": 0.7420762812686843,
+        "assd_m": 92.3818282251779,
+        "condition_fraction": 1.0,
+        "known_well_voxels": 344,
+        "surface_voxels": 86016,
+        "underground_air_voxels": 0
+      },
+      "B": {
+        "accuracy": 0.9204478223274019,
+        "u_voxels": 175784,
+        "miou": 0.3180835764394982,
+        "macro_f1": 0.3390480455599339,
+        "target_iou": 0.87106549193393,
+        "target_truth_voxels": 52560,
+        "target_predicted_voxels": 54261,
+        "target_true_positive_voxels": 49730,
+        "target_false_positive_voxels": 4531,
+        "target_false_negative_voxels": 2830,
+        "target_truth_volume_m3": 11902203770.651117,
+        "target_predicted_volume_m3": 12287394954.324587,
+        "status": "valid",
+        "precision": 0.861035782789867,
+        "recall": 0.9961268754076973,
+        "boundary_f1": 0.9236680267490595,
+        "assd_m": 37.642902578509,
+        "condition_fraction": 1.0,
+        "known_well_voxels": 344,
+        "surface_voxels": 86016,
+        "underground_air_voxels": 0
+      }
+    },
+    "effective": {
+      "A": {
+        "accuracy": 0.7810892914030856,
+        "u_voxels": 175784,
+        "miou": 0.24761415777045712,
+        "macro_f1": 0.292129000428805,
+        "target_iou": 0.7101267831637601,
+        "target_truth_voxels": 52560,
+        "target_predicted_voxels": 44423,
+        "target_true_positive_voxels": 40272,
+        "target_false_positive_voxels": 4151,
+        "target_false_negative_voxels": 12288,
+        "target_truth_volume_m3": 11902203770.651117,
+        "target_predicted_volume_m3": 10059581394.665802,
+        "status": "valid",
+        "precision": 0.647545169369939,
+        "recall": 0.8689253098499674,
+        "boundary_f1": 0.7420762812686843,
+        "assd_m": 92.3818282251779,
+        "condition_fraction": 1.0,
+        "known_well_voxels": 344,
+        "surface_voxels": 86016,
+        "underground_air_voxels": 0,
+        "train": {
+          "r": 1.0370930997276184,
+          "band_error_energy": 19532.92010502621,
+          "band_background_energy": 18160.662364711367,
+          "raw_relative_l2": 0.022540458575844743,
+          "raw_residual_rms": 0.06227412333282563,
+          "valid_samples": 5285280
+        },
+        "heldout": {
+          "r": 1.0530160658874235,
+          "band_error_energy": 6297.35561687049,
+          "band_background_energy": 5679.2138777483215,
+          "raw_relative_l2": 0.022228734552923835,
+          "raw_residual_rms": 0.06123116763378033,
+          "valid_samples": 1761760
+        }
+      },
+      "B": {
+        "accuracy": 0.9204478223274019,
+        "u_voxels": 175784,
+        "miou": 0.3180835764394982,
+        "macro_f1": 0.3390480455599339,
+        "target_iou": 0.87106549193393,
+        "target_truth_voxels": 52560,
+        "target_predicted_voxels": 54261,
+        "target_true_positive_voxels": 49730,
+        "target_false_positive_voxels": 4531,
+        "target_false_negative_voxels": 2830,
+        "target_truth_volume_m3": 11902203770.651117,
+        "target_predicted_volume_m3": 12287394954.324587,
+        "status": "valid",
+        "precision": 0.861035782789867,
+        "recall": 0.9961268754076973,
+        "boundary_f1": 0.9236680267490595,
+        "assd_m": 37.642902578509,
+        "condition_fraction": 1.0,
+        "known_well_voxels": 344,
+        "surface_voxels": 86016,
+        "underground_air_voxels": 0,
+        "train": {
+          "r": 0.19910257364295622,
+          "band_error_energy": 719.9219778879643,
+          "band_background_energy": 18160.662364711367,
+          "raw_relative_l2": 0.004423775703839012,
+          "raw_residual_rms": 0.012221878842910977,
+          "valid_samples": 5285280
+        },
+        "heldout": {
+          "r": 0.2282210595016611,
+          "band_error_energy": 295.80101429921234,
+          "band_background_energy": 5679.2138777483215,
+          "raw_relative_l2": 0.004958165390751786,
+          "raw_residual_rms": 0.01365773906176758,
+          "valid_samples": 1761760
+        }
+      }
+    }
+  },
+  "physical": [
+    {
+      "model": "background",
+      "set": "train",
+      "r": 1.0,
+      "band_error_energy": 18160.662364711367,
+      "band_background_energy": 18160.662364711367,
+      "raw_relative_l2": 0.02160695679974121,
+      "raw_residual_rms": 0.05969507177800142,
+      "valid_samples": 5285280
+    },
+    {
+      "model": "FWI",
+      "set": "train",
+      "r": 0.41269824308926506,
+      "band_error_energy": 3093.121105508786,
+      "band_background_energy": 18160.662364711367,
+      "raw_relative_l2": 0.009523765098707285,
+      "raw_residual_rms": 0.02631198120278398,
+      "valid_samples": 5285280
+    },
+    {
+      "model": "A",
+      "set": "train",
+      "r": 1.0370930997276184,
+      "band_error_energy": 19532.92010502621,
+      "band_background_energy": 18160.662364711367,
+      "raw_relative_l2": 0.022540458575844743,
+      "raw_residual_rms": 0.06227412333282563,
+      "valid_samples": 5285280
+    },
+    {
+      "model": "B",
+      "set": "train",
+      "r": 0.19910257364295622,
+      "band_error_energy": 719.9219778879643,
+      "band_background_energy": 18160.662364711367,
+      "raw_relative_l2": 0.004423775703839012,
+      "raw_residual_rms": 0.012221878842910977,
+      "valid_samples": 5285280
+    },
+    {
+      "model": "background",
+      "set": "heldout",
+      "r": 1.0,
+      "band_error_energy": 5679.2138777483215,
+      "band_background_energy": 5679.2138777483215,
+      "raw_relative_l2": 0.020981017795974017,
+      "raw_residual_rms": 0.05779421292444345,
+      "valid_samples": 1761760
+    },
+    {
+      "model": "FWI",
+      "set": "heldout",
+      "r": 0.5189284513687796,
+      "band_error_energy": 1529.3369774986588,
+      "band_background_energy": 5679.2138777483215,
+      "raw_relative_l2": 0.011496751166943387,
+      "raw_residual_rms": 0.03166889668284673,
+      "valid_samples": 1761760
+    },
+    {
+      "model": "A",
+      "set": "heldout",
+      "r": 1.0530160658874235,
+      "band_error_energy": 6297.35561687049,
+      "band_background_energy": 5679.2138777483215,
+      "raw_relative_l2": 0.022228734552923835,
+      "raw_residual_rms": 0.06123116763378033,
+      "valid_samples": 1761760
+    },
+    {
+      "model": "B",
+      "set": "heldout",
+      "r": 0.2282210595016611,
+      "band_error_energy": 295.80101429921234,
+      "band_background_energy": 5679.2138777483215,
+      "raw_relative_l2": 0.004958165390751786,
+      "raw_residual_rms": 0.01365773906176758,
+      "valid_samples": 1761760
+    }
+  ],
+  "class_union": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11
+  ],
+  "target_raw_id": 2,
+  "fwi_velocity_errors": {
+    "background": {
+      "mae_m_s": 132.10242596149163,
+      "rmse_m_s": 173.37014476467826
+    },
+    "FWI": {
+      "mae_m_s": 122.33639096790574,
+      "rmse_m_s": 163.70850260166583
+    }
+  },
+  "fwi_status": "COMPLETED_FWI",
+  "new_heldout_wave_calls": 12,
+  "elapsed_s": 14.280902343001799
+}

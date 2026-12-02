@@ -1,0 +1,150 @@
+[
+  {
+    "candidate": 1,
+    "seed_entropy": 30030,
+    "seed_spawn_key": [
+      0
+    ],
+    "native": {
+      "sediment_raw_ids": [
+        1,
+        2,
+        4
+      ],
+      "sediment_thickness_m": [
+        636.4465838123502,
+        776.7805192325353,
+        1450.0
+      ],
+      "basement_top_m": -1360.0,
+      "erosion_elevation_m": 760.0,
+      "fold": {
+        "strike": 37.0007543778668,
+        "dip": 90.0,
+        "rake": 0.0,
+        "period": 6029.753636032197,
+        "amplitude": 206.28717297766,
+        "phase": 0.11598585071488905,
+        "shape": 0.1774227213090784,
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tilt": {
+        "strike": 37.0231212545516,
+        "dip": 4.937229511215878
+      },
+      "fold_slip_xyz": [
+        3.109630607435855e-16,
+        4.369883300052358e-17,
+        -1.0
+      ],
+      "fold_normal_xyz": [
+        0.798627586254242,
+        -0.6018255382365585,
+        2.220446049250313e-16
+      ],
+      "horizontal_wavelength_m": 6029.753636032197
+    },
+    "present_rock_classes": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "target_checks": [
+      {
+        "raw_id": 1,
+        "connected_components": 1,
+        "u_voxels": 42633,
+        "valid_column_count": 4096,
+        "valid_column_fraction": 1.0,
+        "eligible": false,
+        "quantiles": [
+          0,
+          0.1,
+          0.25,
+          0.5,
+          0.75,
+          0.9,
+          1.0
+        ],
+        "thickness_cells_quantiles": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          11.0,
+          11.0,
+          11.0
+        ],
+        "relative_midpoint_depth_quantiles": [
+          0.5402298850574712,
+          0.6666666666666666,
+          0.6781609195402298,
+          0.7011494252873562,
+          0.7241379310344828,
+          0.7356321839080459,
+          0.7471264367816091
+        ]
+      },
+      {
+        "raw_id": 2,
+        "connected_components": 1,
+        "u_voxels": 52560,
+        "valid_column_count": 4096,
+        "valid_column_fraction": 1.0,
+        "eligible": true,
+        "quantiles": [
+          0,
+          0.1,
+          0.25,
+          0.5,
+          0.75,
+          0.9,
+          1.0
+        ],
+        "thickness_cells_quantiles": [
+          12.0,
+          12.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0
+        ],
+        "relative_midpoint_depth_quantiles": [
+          0.26436781609195403,
+          0.40229885057471254,
+          0.40229885057471254,
+          0.4252873563218391,
+          0.45977011494252873,
+          0.471264367816092,
+          0.471264367816092
+        ]
+      },
+      {
+        "raw_id": 4,
+        "connected_components": 1,
+        "u_voxels": 46062,
+        "valid_column_count": 0,
+        "valid_column_fraction": 0.0,
+        "eligible": false
+      }
+    ],
+    "accepted": true,
+    "target_raw_id": 2,
+    "fold": {
+      "plane_coefficients": [
+        -0.000833476419413912,
+        0.005045215201465211,
+        -16.309523809523935
+      ],
+      "relief_m": 546.3361241932672,
+      "relief_cells": 8.96332703754579,
+      "fit_columns": 4096
+    }
+  }
+]

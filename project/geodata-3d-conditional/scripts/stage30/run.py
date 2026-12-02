@@ -50,6 +50,9 @@ def initialize(run, config):
             if file_sha256(REPO / entry["path"]) != entry["sha256"]:
                 raise AssetError(f"Predevelopment protocol hash mismatch: {entry['path']}")
         protocol.update(record_type="formal_run_protocol", run_id=run.name, run_config=config)
+        if (run / "RUN_CONFIG.json").exists():
+            protocol["run_config_sha256"] = file_sha256(run / "RUN_CONFIG.json")
+            protocol["run_decisions_sha256"] = file_sha256(run / "DECISIONS.md")
         write_json(protocol_path, protocol)
     elif read_json(protocol_path)["run_config"] != config:
         raise AssetError("Explicit resume requires the original frozen config")
@@ -136,6 +139,13 @@ def main():
     run.mkdir(parents=True, exist_ok=True)
     print(f"Stage30 run directory: {run}", flush=True)
     config = read_json(EXPERIMENT / "configs" / f"{args.profile}.json")
+    if (run / "RUN_CONFIG.json").exists():
+        authorized = read_json(run / "RUN_CONFIG.json")
+        if run.name != "run_20261202_v2" or authorized != {
+            **config, "geology": {**config["geology"], "native_fold_amplitude_m": [188.5, 217.75]},
+        }:
+            raise AssetError("Unexpected scientific change in the run-specific configuration")
+        config = authorized
     initialize(run, config)
     line = " ".join(shlex.quote(s) for s in [sys.executable, *sys.argv])
     with (run / "COMMANDS.md").open("a", encoding="utf-8") as log:

@@ -1,0 +1,24 @@
+{
+  "primary_status": "COMPLETED_POSITIVE",
+  "secondary_status": "COMPLETED_MIXED",
+  "fine_status": "COMPLETED",
+  "primary_model_for_conclusion": 42,
+  "geometry_amplitude_change_only": true,
+  "firewall_probes": {
+    "baseline": "baseline denied private/truth.npz, private/observations.npz, observations/heldout/heldout.npz, observations/train.npz",
+    "invert": "invert denied private/truth.npz, private/observations.npz, observations/heldout/heldout.npz",
+    "generate": "generate denied private/truth.npz, private/observations.npz, observations/heldout/heldout.npz, inversion/candidate_F.pt"
+  },
+  "historical_verified_assets_unchanged": 29,
+  "historical_snapshot_verified_files": 14,
+  "supplementary_figures": {
+    "optional_seed142/figures/Fig08_seed_comparison.png": "706cdabffed7bed7e6929fc0f3eddbb0f8dc6c3754c062b7ab70b05b3e7ea37f",
+    "optional_seed142/figures/Fig08_seed_comparison.pdf": "af2a0ff65602787332c67f19c9b7d7878947ae28a1de9bd027e022690767411e",
+    "optional_fine_grid/figures/fine_grid_fixed_shot.png": "8c2ff75259b2fb832bcc30dfce3830073c3b6ea9b6a19308b01261d4e55d8e9a",
+    "optional_fine_grid/figures/fine_grid_fixed_shot.pdf": "79105136952469512d9e878a9d339e643271206ec7168404818540c5887367f8"
+  },
+  "primary_report_sha256": "282d98da721036631ad1bafa9043662099f8973f3d801226ac124e4748b591df",
+  "delivery_report_sha256": "329522e291f6311de16efba3adf7d8b537c6a722e3e47e5f5264f8bdb7dc9018",
+  "elapsed_since_first_audit_s": 5404.484689950943,
+  "git_diff_check_passed": true
+}

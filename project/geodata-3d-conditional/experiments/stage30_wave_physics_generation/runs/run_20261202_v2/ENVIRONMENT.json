@@ -1,0 +1,46 @@
+{
+  "epoch_s": 1796227021.077203,
+  "hostname": "LabRS",
+  "ips": [
+    "172.27.148.174",
+    "169.254.3.1",
+    "100.101.137.115",
+    "fd7a:115c:a1e0::9737:8974"
+  ],
+  "git_head": "49d84781d7b4e6f065b55a4643db0c913c1eeac7",
+  "git_branch": "main",
+  "git_remote": "origin\tssh://git@ssh.github.com:443/MMMCCY/flow2.git (fetch)\norigin\tssh://git@ssh.github.com:443/MMMCCY/flow2.git (push)",
+  "git_status": "M project/geodata-3d-conditional/scripts/stage30/prepare.py\n M project/geodata-3d-conditional/scripts/stage30/run.py\n?? project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "executable": "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "libc": [
+    "glibc",
+    "2.35"
+  ],
+  "environment_prefix": "/tmp/stage30_demo_final_v1.gzVRCHVT",
+  "base_prefix": "/usr",
+  "torch": "2.8.0+cu128",
+  "torch_path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/.venv/lib/python3.10/site-packages/torch/__init__.py",
+  "torch_cuda": "12.8",
+  "cuda_available": true,
+  "nvidia_smi": "NVIDIA GeForce RTX 4090 D, 24564 MiB, 24197 MiB, 550.144.03",
+  "ram": "total        used        free      shared  buff/cache   available\n内存：134763700224  7996198912 113611280384    45985792 13156220928 125634076672\n交换： 2147479552           0  2147479552",
+  "disk": {
+    "total": 1006450962432,
+    "free": 112749576192
+  },
+  "deepwave_version": "0.1.0",
+  "deepwave_path": "/tmp/stage30_demo_final_v1.gzVRCHVT/lib/python3.10/site-packages/deepwave/__init__.py",
+  "wheel_checksum": "7d8c9e0a0cb87da9ab887074fbf63e764c607819bbe3735a32e67d450451ba6b  /tmp/stage30_demo_final_v1.gzVRCHVT/wheels/deepwave-0.1.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+  "scalar_signature": "(v: torch.Tensor, grid_spacing: Union[float, collections.abc.Sequence[float]], dt: float, *, sources: Optional[collections.abc.Mapping[str, Union[ForwardRef('tuple[torch.Tensor, LocationsLike]'), ForwardRef('tuple[torch.Tensor, LocationsLike, Optional[torch.Tensor]]')]]] = None, receivers: Optional[collections.abc.Mapping[str, Union[ForwardRef('LocationsLike'), ForwardRef('tuple[LocationsLike, Optional[torch.Tensor]]')]]] = None, source_amplitudes: Optional[torch.Tensor] = None, source_locations: Union[torch.Tensor, ForwardRef('Hicks'), NoneType] = None, source_mask: Optional[torch.Tensor] = None, receiver_locations: Union[torch.Tensor, ForwardRef('Hicks'), NoneType] = None, receiver_mask: Optional[torch.Tensor] = None, wavefield_0: Optional[torch.Tensor] = None, wavefield_m1: Optional[torch.Tensor] = None, initial_state: Union[ForwardRef('PropagatorOutput'), collections.abc.Mapping[str, Union[torch.Tensor, ForwardRef('AuxiliaryState')]], NoneType] = None, accuracy: Literal[2, 4, 6, 8] = 4, pml_width: Union[int, collections.abc.Sequence[int]] = 20, boundary: Union[str, collections.abc.Sequence[str], NoneType] = None, pml_freq: Optional[float] = None, max_vel: Optional[float] = None, courant_number: Optional[float] = None, survey_pad: Union[int, collections.abc.Sequence[Optional[int]], NoneType] = None, origin: Optional[collections.abc.Sequence[int]] = None, nt: Optional[int] = None, model_gradient_sampling_interval: int = 1, checkpoint_segments: Optional[int] = None, freq_taper_frac: float = 0.0, time_pad_frac: float = 0.0, time_taper: bool = False, check_output_finite: bool = True, forward_callback: Optional[deepwave.Callback] = None, backward_callback: Optional[deepwave.Callback] = None, callback_frequency: int = 1, backward_callback_needs_forward_wavefield: bool = False, backend: str = 'auto', python_backend: Union[Literal['eager', 'jit', 'compile'], bool, NoneType] = None, storage: Union[str, ForwardRef('Storage'), NoneType] = None, storage_mode: Optional[Literal['device', 'cpu', 'disk', 'none']] = None, storage_path: Union[str, os.PathLike[str], NoneType] = None, storage_compression: Optional[bool] = None, location_interpolation: Literal['auto', 'hicks', 'none'] = 'auto', location_interpolation_halfwidth: int = 4) -> 'deepwave.PropagatorOutput'",
+  "cfl_signature": "(dy: float, dx: float, *args: Any, **kwargs: Any) -> tuple[float, int]",
+  "checkpoint": {
+    "path": "project/geodata-3d-conditional/demo_model/conditional-weights.ckpt",
+    "sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c"
+  },
+  "historical_source": {
+    "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/source/seed42.pt",
+    "sha256": "cb210b3b23c73670822bdd1e30a51bf78054f75932e5a04bde6c48f18457717a"
+  }
+}

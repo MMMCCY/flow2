@@ -1,0 +1,40 @@
+{
+  "status": "COMPLETED",
+  "shot": 0,
+  "forward_calls": 1,
+  "elapsed_s": 3.397557158001291,
+  "internal_steps_ratio": 1,
+  "shape_depth_y_x": [
+    147,
+    143,
+    143
+  ],
+  "spacing_depth_y_x_m": [
+    30.476190476190474,
+    30.476190476190474,
+    30.476190476190474
+  ],
+  "solver_dt_s": 0.0013333333333333333,
+  "pml_width_cells": 32,
+  "peak_cuda_allocated_bytes": 510267904,
+  "peak_cuda_reserved_bytes": 593494016,
+  "source_amplitude_multiplier": 8.0,
+  "coarse_source_resample_max_abs_error": 2.939754406572348e-08,
+  "units_reference": "https://ausargeo.com/deepwave/units",
+  "discretisation_reference": "https://ausargeo.com/deepwave/discretisation",
+  "source_convention": "single-cell -v² dt², no automatic volume division; preserve cell-integrated monopole strength",
+  "interface_convention": "same physical affine and half-open boundaries, tie on the larger axis index",
+  "full_band_relative_l2": 0.05433254716290124,
+  "reflection_sensitive_relative_l2": 2.438261359984188,
+  "noise_relative_discrepancy": 71.47885710002276,
+  "full_band_rms_amplitude_ratio": 0.9917762603584414,
+  "full_band_cross_spectral_phase_rms_rad": 0.04657180140976231,
+  "energies": {
+    "coarse": 2628910.1956701423,
+    "fine": 2585849.042606741,
+    "difference": 7760.610411210143,
+    "coarse_minus_public_background": 1305.3752358271447,
+    "injected_noise": 1.518940221776892
+  },
+  "data_sha256": "32fd2b9681d557e5ce6c683221b854851cb12da4a0606c2bd1c908b74ac03afa"
+}

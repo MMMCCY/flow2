@@ -1,0 +1,64 @@
+{
+  "limits": [
+    8,
+    12,
+    4
+  ],
+  "can_finish_minimum": true,
+  "first_update": {
+    "shots": [
+      0,
+      4,
+      9,
+      12
+    ],
+    "batch_data": 0.3392782310118635,
+    "regularizer": 3.4009545180069267e-10,
+    "q_max_quantiles": [
+      0.9982588887214661,
+      0.9982864260673523,
+      0.9983009696006775,
+      0.998308539390564
+    ],
+    "cosine_gap_quantiles": [
+      1.0337038040161133,
+      1.04911208152771,
+      1.0574538707733154,
+      1.062474250793457
+    ],
+    "q_max_ge_0p99_fraction": 0.9785475134849548,
+    "vp_gradient_rms": 6.287581300057354e-08,
+    "endpoint_gradient_rms": 5.625749963655835e-06,
+    "source_data_gradient_rms": 0.000283026514807716,
+    "source_regularizer_gradient_rms": 1.3988134652323514e-12,
+    "source_nonzero_fraction": 1.0,
+    "edge_vp_gradient_rms": 8.735811718452169e-08,
+    "interior_vp_gradient_rms": 5.309798112307362e-08,
+    "edge_changed_voxels": 6078,
+    "edge_voxels": 41424,
+    "interior_changed_voxels": 18693,
+    "interior_voxels": 134360,
+    "raw_changed_voxels": 24771,
+    "effective_changed_voxels": 24771,
+    "source_rms_shift": 0.019955702126026154,
+    "endpoint_max_error": 0.0,
+    "vp_relative_error": 0.0,
+    "flow_nfe": 96,
+    "flow_initial_s": 0.036497042994596995,
+    "wave_vjp_s": 1.1660147220027284,
+    "flow_vjp_s": 19.23532570300449,
+    "seconds": 26.864610117001575,
+    "stage": "G-L",
+    "step": 1,
+    "peak_allocated_bytes": 17681703424,
+    "peak_reserved_bytes": 18016632832
+  },
+  "first_wave_gradient": {
+    "shot": 0,
+    "forward_s": 0.1232093979997444,
+    "backward_s": 0.17160297199734487,
+    "peak_allocated_bytes": 17681703424,
+    "peak_reserved_bytes": 18016632832
+  },
+  "first_complete_candidate_score_s": 2.7511016860007658
+}

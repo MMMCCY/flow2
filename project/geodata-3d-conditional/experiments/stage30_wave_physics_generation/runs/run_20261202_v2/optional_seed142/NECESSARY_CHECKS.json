@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "xyz_roundtrip": true,
+  "pml_uses_all_faces": true,
+  "pad_chain_pass": true,
+  "ste_pass": true,
+  "cuda_native": true,
+  "internal_step_ratio": 1,
+  "dt_s": 0.001,
+  "backend": "compiled",
+  "backward_backend": "compiled",
+  "cfl_helper_signature": "(grid_spacing: Union[float, collections.abc.Sequence[float]], dt: float, max_vel: float, eps: float = 1e-15, courant_number: Optional[float] = None) -> tuple[float, int]",
+  "forward_fields": [
+    "wavefield_0",
+    "wavefield_m1",
+    "auxiliary_state",
+    "receiver_amplitudes"
+  ],
+  "propagation_info": "RunInfo(step_ratio=1, internal_dt=0.001, courant_number=0.6, nt=430, pml_width=(8, 8, 8, 8, 8, 8), pml_freq=19.0, origin=(0, 0, 0), extent=(14, 17, 27), dt=0.001, grid_spacing=(24.0, 20.0, 22.0), accuracy=8, boundary=('pml', 'pml', 'pml', 'pml', 'pml', 'pml'), mpml_fraction=0.0, surface_method='ivm', q_freq=None, q_n_mechanisms=1, q_band=None, max_vel=6500.0, ndim=3, dtype=torch.float32, device=device(type='cuda', index=0), model_batched=(False,), wavefield_names=('wavefield_0', 'wavefield_m1', 'auxiliary_state'), receiver_names=('receiver_amplitudes',), location_interpolation_used='none', backend='compiled', backward_backend='compiled', storage=Storage(mode='none', path=None (resolved at call time), lossy_compression=False), lossy_compression_used=False, model_gradient_sampling_interval=1, model_gradient_stride=None)",
+  "source_timing": "receiver takes p[t], then kernel adds source[t] to p[t+1]; no manual time shift",
+  "source_normalization": "unit-peak code amplitude passed to Deepwave scalar; kernel applies dt² Vp²",
+  "model_shape_depth_y_x": [
+    14,
+    17,
+    27
+  ],
+  "spacing_depth_y_x_m": [
+    24.0,
+    20.0,
+    22.0
+  ],
+  "expected_lag_s": 0.05028571428571429,
+  "picked_lag_s": 0.05,
+  "arrival_pass": true,
+  "directions_pass": true,
+  "directional_derivatives": [
+    {
+      "direction": 1,
+      "step": 0.01,
+      "direction_rms_m_s": 3500.0,
+      "vjp": -0.017883544588373212,
+      "central_difference": -0.012714850909839592,
+      "absolute_error": 0.00516869367853362,
+      "relative_error": 0.28901953150238396
+    },
+    {
+      "direction": 1,
+      "step": 0.003,
+      "direction_rms_m_s": 3500.0,
+      "vjp": -0.017883544588373212,
+      "central_difference": -0.017459141999798256,
+      "absolute_error": 0.00042440258857495694,
+      "relative_error": 0.02373145807184542
+    },
+    {
+      "direction": 1,
+      "step": 0.001,
+      "direction_rms_m_s": 3500.0,
+      "vjp": -0.017883544588373212,
+      "central_difference": -0.018001745768769783,
+      "absolute_error": 0.00011820118039657102,
+      "relative_error": 0.006566095417347333
+    },
+    {
+      "direction": 2,
+      "step": 0.01,
+      "direction_rms_m_s": 2928.31005859375,
+      "vjp": -0.18015629845682726,
+      "central_difference": -0.17690465252950816,
+      "absolute_error": 0.003251645927319108,
+      "relative_error": 0.018049027179021074
+    },
+    {
+      "direction": 2,
+      "step": 0.003,
+      "direction_rms_m_s": 2928.31005859375,
+      "vjp": -0.18015629845682726,
+      "central_difference": -0.1798101423290029,
+      "absolute_error": 0.0003461561278243763,
+      "relative_error": 0.001921421181437791
+    },
+    {
+      "direction": 2,
+      "step": 0.001,
+      "direction_rms_m_s": 2928.31005859375,
+      "vjp": -0.18015629845682726,
+      "central_difference": -0.18015116612968285,
+      "absolute_error": 5.132327144413695e-06,
+      "relative_error": 2.8488191577957005e-05
+    }
+  ],
+  "split_vjp_relative_error": 5.90119348942153e-08,
+  "split_vjp_norm": 0.10445389896631241,
+  "split_vjp_pass": true,
+  "backward_model_gradient_norm": 0.00017626133922021836,
+  "seconds": 0.7444632510014344,
+  "wave_calls": 18,
+  "peak_cuda_allocated_bytes": 422942720,
+  "peak_cuda_reserved_bytes": 429916160
+}
