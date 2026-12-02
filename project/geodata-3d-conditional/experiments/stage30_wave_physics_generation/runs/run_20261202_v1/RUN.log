@@ -1,0 +1,32 @@
+Stage30 run directory: /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v1
+2026-12-02T23:38:09.867616+08:00 audit start /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v1
+Traceback (most recent call last):
+  File "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/run.py", line 152, in main
+    run_phase(args.phase, run, config)
+  File "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/run.py", line 110, in run_phase
+    dispatch(phase, run, config)
+  File "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/run.py", line 62, in dispatch
+    acceptance(run, config)
+  File "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/audit.py", line 65, in acceptance
+    internal_dt, internal_ratio = deepwave.discretisation.cfl_condition(spacing, dt, max_velocity)
+  File "/tmp/stage30_demo_final_v1.gzVRCHVT/lib/python3.10/site-packages/deepwave/_common.py", line 6086, in cfl_condition
+    return cfl_condition_n([dy, dx], *args, **kwargs)
+TypeError: cfl_condition_n() missing 1 required positional argument: 'max_vel'
+Stage30 run directory: /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v1
+2026-12-02T23:39:15.584954+08:00 audit start /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v1
+Numerical acceptance passed: 18 compiled CUDA forwards, split VJP 5.90e-08
+2026-12-02T23:39:17.150586+08:00 audit sealed in 1.56s
+Stage30 run directory: /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v1
+2026-12-02T23:39:18.849950+08:00 prepare start /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v1
+Traceback (most recent call last):
+  File "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/run.py", line 153, in main
+    run_phase(args.phase, run, config)
+  File "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/run.py", line 111, in run_phase
+    dispatch(phase, run, config)
+  File "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/run.py", line 82, in dispatch
+    function(run, config)
+  File "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/prepare.py", line 196, in prepare
+    raise AssetError("Exhausted the 20 authorized native geometry candidates")
+scripts.stage30.common.AssetError: Exhausted the 20 authorized native geometry candidates
+Matplotlib created a temporary cache directory at /tmp/matplotlib-sscrkkyr because the default path (/home/xmj/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Verified and reported 20 rejected candidates in /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v1

@@ -1,0 +1,31 @@
+System ensurepip unavailable; use venv --without-pip and inherit existing pip and Torch read-only.
+Inherited environment has no pip; use uv with an explicit target and the verified official wheel.
+/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python /home/xmj/mcy/flowtrain_stochastic_interpolation-main/.venv/lib/python3.10/site-packages/torch/__init__.py True
+Testing index https://pypi.org/simple/deepwave/
+Testing index https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple/deepwave/
+Fetch https://files.pythonhosted.org/packages/e4/14/f74138c2721d4fe7900aa81d06139c1aa6c31b3267134c3c02fdb3780d46/deepwave-0.1.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+Fetch https://files.pythonhosted.org/packages/e4/14/f74138c2721d4fe7900aa81d06139c1aa6c31b3267134c3c02fdb3780d46/deepwave-0.1.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+curl: (28) Operation timed out after 145001 milliseconds with 2105794 out of 100481652 bytes received
+Fetch https://mirrors.tuna.tsinghua.edu.cn/pypi/web/packages/e4/14/f74138c2721d4fe7900aa81d06139c1aa6c31b3267134c3c02fdb3780d46/deepwave-0.1.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+curl: (35) error:0A000126:SSL routines::unexpected eof while reading
+Fetch https://mirrors.tuna.tsinghua.edu.cn/pypi/web/packages/e4/14/f74138c2721d4fe7900aa81d06139c1aa6c31b3267134c3c02fdb3780d46/deepwave-0.1.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Requires-Python: >=3.9
+Requires-Dist: torch>=2.4
+Requires-Dist: sphinx>=7; extra == "docs"
+Requires-Dist: myst-parser>=3; extra == "docs"
+Requires-Dist: geomloss; extra == "examples"
+Requires-Dist: matplotlib; extra == "examples"
+Requires-Dist: pyparsing<3.3; python_version < "3.10" and extra == "examples"
+Requires-Dist: numpy; extra == "examples"
+Requires-Dist: scipy; extra == "examples"
+Requires-Dist: torchaudio; extra == "examples"
+Requires-Dist: torchvision; extra == "examples"
+native objects: ['deepwave/libdeepwave_C.so']
+Using Python 3.10.12 environment at: /tmp/stage30_demo_final_v1.gzVRCHVT
+Resolved 1 package in 21ms
+Prepared 1 package in 1.19s
+Installed 1 package in 3ms
+ + deepwave==0.1.0 (from file:///tmp/stage30_demo_final_v1.gzVRCHVT/wheels/deepwave-0.1.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl)
+(v: torch.Tensor, grid_spacing: Union[float, collections.abc.Sequence[float]], dt: float, *, sources: Optional[collections.abc.Mapping[str, Union[ForwardRef('tuple[torch.Tensor, LocationsLike]'), ForwardRef('tuple[torch.Tensor, LocationsLike, Optional[torch.Tensor]]')]]] = None, receivers: Optional[collections.abc.Mapping[str, Union[ForwardRef('LocationsLike'), ForwardRef('tuple[LocationsLike, Optional[torch.Tensor]]')]]] = None, source_amplitudes: Optional[torch.Tensor] = None, source_locations: Union[torch.Tensor, ForwardRef('Hicks'), NoneType] = None, source_mask: Optional[torch.Tensor] = None, receiver_locations: Union[torch.Tensor, ForwardRef('Hicks'), NoneType] = None, receiver_mask: Optional[torch.Tensor] = None, wavefield_0: Optional[torch.Tensor] = None, wavefield_m1: Optional[torch.Tensor] = None, initial_state: Union[ForwardRef('PropagatorOutput'), collections.abc.Mapping[str, Union[torch.Tensor, ForwardRef('AuxiliaryState')]], NoneType] = None, accuracy: Literal[2, 4, 6, 8] = 4, pml_width: Union[int, collections.abc.Sequence[int]] = 20, boundary: Union[str, collections.abc.Sequence[str], NoneType] = None, pml_freq: Optional[float] = None, max_vel: Optional[float] = None, courant_number: Optional[float] = None, survey_pad: Union[int, collections.abc.Sequence[Optional[int]], NoneType] = None, origin: Optional[collections.abc.Sequence[int]] = None, nt: Optional[int] = None, model_gradient_sampling_interval: int = 1, checkpoint_segments: Optional[int] = None, freq_taper_frac: float = 0.0, time_pad_frac: float = 0.0, time_taper: bool = False, check_output_finite: bool = True, forward_callback: Optional[deepwave.Callback] = None, backward_callback: Optional[deepwave.Callback] = None, callback_frequency: int = 1, backward_callback_needs_forward_wavefield: bool = False, backend: str = 'auto', python_backend: Union[Literal['eager', 'jit', 'compile'], bool, NoneType] = None, storage: Union[str, ForwardRef('Storage'), NoneType] = None, storage_mode: Optional[Literal['device', 'cpu', 'disk', 'none']] = None, storage_path: Union[str, os.PathLike[str], NoneType] = None, storage_compression: Optional[bool] = None, location_interpolation: Literal['auto', 'hicks', 'none'] = 'auto', location_interpolation_halfwidth: int = 4) -> 'deepwave.PropagatorOutput'
+(dy: float, dx: float, *args: Any, **kwargs: Any) -> tuple[float, int]

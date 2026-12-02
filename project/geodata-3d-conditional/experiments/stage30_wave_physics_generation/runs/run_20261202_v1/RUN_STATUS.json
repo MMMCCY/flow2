@@ -1,0 +1,14 @@
+{
+  "state": "BLOCKED_ASSET_OR_ENGINE",
+  "phase": "prepare",
+  "reason": "Exhausted the 20 authorized native geometry candidates",
+  "epoch_s": 1796225963.005615,
+  "traceback": "Traceback (most recent call last):\n  File \"/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/run.py\", line 153, in main\n    run_phase(args.phase, run, config)\n  File \"/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/run.py\", line 111, in run_phase\n    dispatch(phase, run, config)\n  File \"/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/run.py\", line 82, in dispatch\n    function(run, config)\n  File \"/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/scripts/stage30/prepare.py\", line 196, in prepare\n    raise AssetError(\"Exhausted the 20 authorized native geometry candidates\")\nscripts.stage30.common.AssetError: Exhausted the 20 authorized native geometry candidates\n",
+  "reason_type": "ASSET",
+  "candidate_count": 20,
+  "fold_relief_range_cells": [
+    11.326492745535718,
+    14.323639251373626
+  ],
+  "report": "REPORT.md"
+}
