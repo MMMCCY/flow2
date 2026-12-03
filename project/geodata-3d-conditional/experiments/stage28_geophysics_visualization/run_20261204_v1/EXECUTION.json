@@ -1,0 +1,38 @@
+{
+  "attempts": [
+    {
+      "command": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/../../.venv/bin/python -u scripts/stage28_geophysics_visualization/run.py --out experiments/stage28_geophysics_visualization/run_20261204_v1",
+      "cwd": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional",
+      "elapsed_seconds": 106.146809,
+      "error": "First figure rendering interrupted after review of panel arrangement. Applied standard geophysical palette, display limits and compact layouts before resuming.",
+      "finished_at_utc": "2026-12-03T21:33:28.608561+00:00",
+      "number": 1,
+      "started_at_utc": "2026-12-03T21:31:42.461752+00:00",
+      "status": "interrupted"
+    },
+    {
+      "command": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/../../.venv/bin/python -u scripts/stage28_geophysics_visualization/run.py --out experiments/stage28_geophysics_visualization/run_20261204_v1 --resume",
+      "cwd": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional",
+      "elapsed_seconds": 198.1118125570065,
+      "error": "KeyError: 'A prior'",
+      "finished_at_utc": "2026-12-03T21:39:01.297781+00:00",
+      "number": 2,
+      "phase": "strength_render",
+      "started_at_utc": "2026-12-03T21:35:43.185989+00:00",
+      "status": "failed"
+    },
+    {
+      "command": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/../../.venv/bin/python -u scripts/stage28_geophysics_visualization/run.py --out experiments/stage28_geophysics_visualization/run_20261204_v1 --resume",
+      "cwd": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional",
+      "elapsed_seconds": 94.5532260700129,
+      "finished_at_utc": "2026-12-03T21:41:34.134694+00:00",
+      "number": 3,
+      "phase": "strength_render",
+      "retained_main_figures_from_attempt": 2,
+      "started_at_utc": "2026-12-03T21:39:59.580774+00:00",
+      "status": "completed"
+    }
+  ],
+  "entry_point": "run.py",
+  "status": "completed"
+}

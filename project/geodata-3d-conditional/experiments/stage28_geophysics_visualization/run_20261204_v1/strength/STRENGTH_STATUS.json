@@ -1,0 +1,258 @@
+{
+  "cases": {
+    "fullgeo_case02": {
+      "counts": {
+        "Md": 25476,
+        "Stage28": 9650,
+        "Strong": 3533,
+        "after_wider_support": 4830,
+        "stricter_distance": 6816
+      },
+      "predictions": {
+        "142": {
+          "A": "missing verified Strength inference",
+          "Stage28": "missing verified Strength inference",
+          "Strong": "missing verified Strength inference",
+          "Strong-prior": "missing verified Strength inference"
+        },
+        "242": {
+          "A": "missing verified Strength inference",
+          "Stage28": "missing verified Strength inference",
+          "Strong": "missing verified Strength inference",
+          "Strong-prior": "missing verified Strength inference"
+        },
+        "42": {
+          "A": "verified historical reuse",
+          "Stage28": "missing verified Strength inference",
+          "Strong": "missing verified Strength inference",
+          "Strong-prior": "missing verified Strength inference"
+        }
+      },
+      "prior_source_underground_air": 6,
+      "reused": {
+        "142": {},
+        "242": {},
+        "42": {
+          "A": {
+            "asset": {
+              "file_sha256": "6afb2ccf7d31741e9d126f5ad8b479f9583d3cd0bc2ff9b977d42d0d33be878d",
+              "path": "project/geodata-3d-conditional/experiments/stage21_virtual_borehole_conditioning/run_20261014_v2/formal/fullgeo_case02/seed42/n9/decoded_geology.pt",
+              "tensor_sha256": "aa31efa4ff9afbdb7f2c5966f7d415dd9f1819b7e2dd6908c7852ed8f05064b1"
+            },
+            "duplicates_selective": false,
+            "verified": true
+          }
+        }
+      }
+    },
+    "fullgeo_case03": {
+      "counts": {
+        "Md": 18555,
+        "Stage28": 7147,
+        "Strong": 2308,
+        "after_wider_support": 3190,
+        "stricter_distance": 4863
+      },
+      "predictions": {
+        "142": {
+          "A": "verified historical reuse",
+          "Stage28": "missing verified Strength inference",
+          "Strong": "missing verified Strength inference",
+          "Strong-prior": "missing verified Strength inference"
+        },
+        "242": {
+          "A": "verified historical reuse",
+          "Stage28": "missing verified Strength inference",
+          "Strong": "missing verified Strength inference",
+          "Strong-prior": "missing verified Strength inference"
+        },
+        "42": {
+          "A": "verified historical reuse",
+          "Stage28": "missing verified Strength inference",
+          "Strong": "missing verified Strength inference",
+          "Strong-prior": "missing verified Strength inference"
+        }
+      },
+      "prior_source_underground_air": 1,
+      "reused": {
+        "142": {
+          "A": {
+            "asset": {
+              "file_sha256": "7a9903d3b9fe29964f37bef62d87e71acc97ac3ef55a9ce9233d4f4e8243cddf",
+              "path": "project/geodata-3d-conditional/experiments/stage21_virtual_borehole_conditioning/run_20261014_v2/formal/fullgeo_case03/seed142/n9/decoded_geology.pt",
+              "tensor_sha256": "fab842b2ca0c608707d81bbb58a5edac69afb9340c09bafd2f0a73e5b42a5155"
+            },
+            "duplicates_selective": false,
+            "verified": true
+          }
+        },
+        "242": {
+          "A": {
+            "asset": {
+              "file_sha256": "ba39ecbf9a30bb2bb18ec911f0a52628daa71248836248acc6a443f1b2b6908f",
+              "path": "project/geodata-3d-conditional/experiments/stage21_virtual_borehole_conditioning/run_20261014_v2/formal/fullgeo_case03/seed242/n9/decoded_geology.pt",
+              "tensor_sha256": "b940c2d181fd091d86af68431526f1e80853757ed386e2d77803145051a3d33c"
+            },
+            "duplicates_selective": false,
+            "verified": true
+          }
+        },
+        "42": {
+          "A": {
+            "asset": {
+              "file_sha256": "9af5bae3b2e60c7c7bd79dc68c4b5f9ec909ade935fc048ca50fab324d066d53",
+              "path": "project/geodata-3d-conditional/experiments/stage21_virtual_borehole_conditioning/run_20261014_v2/formal/fullgeo_case03/seed42/n9/decoded_geology.pt",
+              "tensor_sha256": "457a0f88ef6159923729be3a8bf345f7ee6e190a7e5b6c091c0b6f03982089f4"
+            },
+            "duplicates_selective": false,
+            "verified": true
+          }
+        }
+      }
+    },
+    "laccolith": {
+      "counts": {
+        "Md": 26156,
+        "Stage28": 21917,
+        "Strong": 19601,
+        "after_wider_support": 20180,
+        "stricter_distance": 20373
+      },
+      "predictions": {
+        "142": {
+          "A": "missing verified Strength inference",
+          "Stage28": "missing verified Strength inference",
+          "Strong": "missing verified Strength inference",
+          "Strong-prior": "missing verified Strength inference"
+        },
+        "242": {
+          "A": "missing verified Strength inference",
+          "Stage28": "missing verified Strength inference",
+          "Strong": "missing verified Strength inference",
+          "Strong-prior": "missing verified Strength inference"
+        },
+        "42": {
+          "A": "verified historical reuse",
+          "Stage28": "verified historical reuse",
+          "Strong": "missing verified Strength inference",
+          "Strong-prior": "missing verified Strength inference"
+        }
+      },
+      "prior_source_underground_air": 0,
+      "reused": {
+        "142": {},
+        "242": {},
+        "42": {
+          "A": {
+            "asset": {
+              "file_sha256": "bba58a70e45e07a80f65cffeb3d36905e478cd5afdc9cf323fa939b77ddccafd",
+              "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/arms/A/predictions/seed42/decoded_geology.pt",
+              "tensor_sha256": "172460fe12d0a2ab07e760941cdb149b0e253460fcf7e26a554b3bb8cf4f7200"
+            },
+            "duplicates_selective": true,
+            "verified": true
+          },
+          "Stage28": {
+            "asset": {
+              "file_sha256": "c7cbe8ae075d82f747c489f700ec701585ff83868ec86fb3e55a80f9bbc2a1ec",
+              "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/predictions/Selected/prediction.pt",
+              "tensor_sha256": "457adc2894e0c18c37a22a941bec43080e06b8dbe94d6ff600b0bbbb4a215161"
+            },
+            "duplicates_selective": true,
+            "verified": true
+          }
+        }
+      }
+    }
+  },
+  "found_run_files": [],
+  "prediction_seal_exists": false,
+  "protocol": {
+    "arms": [
+      "A",
+      "Stage28",
+      "Strong",
+      "Strong-prior"
+    ],
+    "cases": [
+      "laccolith",
+      "fullgeo_case02",
+      "fullgeo_case03"
+    ],
+    "checkpoint_sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+    "configs": {
+      "acoustic_codebook.json": "2bbaf841af68b2fc867a848ba00f0ad3913cd4fbb759ad4a9f80a5ad9f09f710",
+      "inversion_config.json": "060cb2eabbf7ff91a0f2525b4e699d095b2e8b9255efa6b0a85c64037650b232",
+      "observation_config.json": "acd6a2b45f4b129a909f5273101b80fc75fd732b76dc582adcac056ce599bfef"
+    },
+    "design": "one joint strengthening policy; control uses same Strong mask with prior labels; no parameter sweep",
+    "evaluation_domain": "original-free outside all 512-layout candidate voxels, fixed by case",
+    "frozen_at_utc": "2026-11-11T14:02:05.221442+00:00",
+    "git": {
+      "branch": "main",
+      "head": "366a8e28597ea32f350ebee7a3c6b70df858b334",
+      "status_short": "M project/geodata-3d-conditional/docs/DEVELOPMENT_HANDOFF.md\n?? project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/\n?? project/geodata-3d-conditional/reports/saved_structure_comparison_20261111/\n?? project/geodata-3d-conditional/reports/saved_structure_comparison_20261111_v2/\n?? project/geodata-3d-conditional/scripts/reports/build_saved_structure_comparison.py\n?? project/geodata-3d-conditional/scripts/stage28_selective_pseudo_wells/\n?? project/geodata-3d-conditional/scripts/stage28_strength/"
+    },
+    "inversion_factors": [
+      1.0,
+      0.5,
+      2.0
+    ],
+    "max_new_inversions": 6,
+    "max_new_nfe": 1152,
+    "model_hash": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+    "old_rule": {
+      "distance_fraction": 0.4,
+      "min_component_columns": 2,
+      "min_vertical_segment": 1
+    },
+    "prior": "each case uses its A seed42 fixed slowness and starting impedance for all three generation seeds",
+    "seeds": [
+      42,
+      142,
+      242
+    ],
+    "source_sha256": {
+      "project/geodata-3d-conditional/boreholes.py": "b0656303987fef04241a70a1df1a6ca4c2897d6c1e4de6470f492487fc038630",
+      "project/geodata-3d-conditional/callbacks.py": "2fda1d0e3ea701664b509e1b0347561155364fc31e9c046b980a4287e7227ffa",
+      "project/geodata-3d-conditional/guidance/dflow.py": "62f97242c9209417c6bd7dec239bfa15614edd2a4c2194f012bd7b9a62673440",
+      "project/geodata-3d-conditional/guidance/generator_posterior.py": "9faf5d1a27146992e30678e7f83bc0d6e4bbf6181406546f6dc981dca798fc28",
+      "project/geodata-3d-conditional/guidance/probability_sampling.py": "2aa6119fa8517176eb0d1b8f6892ebdd14cc3051a43dd8e030099150f69bec9f",
+      "project/geodata-3d-conditional/guidance/probability_volume.py": "01b70740d84994877996eb6c0e15ddd7d962731d984c096781371f0bea4269a3",
+      "project/geodata-3d-conditional/guidance/seismic.py": "d82f41f2d42808e0e8249d23c05922ea135872be1b7b329a4712794b28b10fee",
+      "project/geodata-3d-conditional/guidance/seismic_inversion.py": "2cc6a984002788e0216de491a9543b59098bf38f905aa1df491b472145f81c83",
+      "project/geodata-3d-conditional/inference_runtime.py": "246ba9cc8b8e80ce86d7e9d059010d7b030b87e793d911cef8e8d3478786e838",
+      "project/geodata-3d-conditional/model_train_sh_inference_cond.py": "36d0dc613d8860677f137a2f1d681ebcc50829a6d90f5547c6eac3fd12a977c2",
+      "project/geodata-3d-conditional/scripts/stage21/common.py": "2c954bd90fcacccae975b2aab1f0053f272c82e40861514d03cfd15c90933aac",
+      "project/geodata-3d-conditional/scripts/stage21/run.py": "7203c2de9963e7d8bf93faa78414fd630fc6a973c7d0b1236ee5cf2133032f12",
+      "project/geodata-3d-conditional/scripts/stage21v2/common.py": "07438ade8b08d6d4d213f60b87e783ba7dec6595215cad0a6a99c09418da7842",
+      "project/geodata-3d-conditional/scripts/stage26/common.py": "715cb80a4cc46a0d8e6db035644694449128a126ef7500ced8c966591cf2eb83",
+      "project/geodata-3d-conditional/scripts/stage26/prepare.py": "371ded0dfc732f7ca4717ea35fca4c31a0cc7afbad85b78434a733c979055605",
+      "project/geodata-3d-conditional/scripts/stage26/run.py": "2876ce427cc73ecd61f9d9d60eb6dd913cd9877899439c05ae2ead4341a49b56",
+      "project/geodata-3d-conditional/scripts/stage28_selective_pseudo_wells/run.py": "f35d6ceabc9712a93fd24a0f379734d41b6ac2d34f9f4e3f04363fdf361a5706",
+      "project/geodata-3d-conditional/scripts/stage28_strength/run.py": "30d1f6eb187c616d8dc51dc4968a5dfb4ac7159c1b4396bfa0c598f1b1432cb8",
+      "project/geodata-3d-conditional/utils.py": "9c86f93f4daf85b61e559f5d10e7877c4b6956ccc638a2d3977add6a029199f0",
+      "src/flowtrain/__init__.py": "a04565ca80195ef3cb56ebdbcf003df94935686ca7b5015fba3cfd86b409dc72",
+      "src/flowtrain/dataloaders/__init__.py": "ec8fd0ca57517fee6ea7caf3cae94d600caacdc5e7852caa1b28464532f69655",
+      "src/flowtrain/dataloaders/practicedata.py": "461b2b1e4386895550c357863ffbac8f395a3cc9eae8e53daa79d2cf00ded0fd",
+      "src/flowtrain/interpolation/__init__.py": "5f8aa7f1485ae50313e01c44e5bd183add74d72116fbe1f5fb9a49e9188afcb5",
+      "src/flowtrain/interpolation/interpolation.py": "42a378b8c84ae7cdbf65b2560e12a6dca255b738730918273d7946064761b116",
+      "src/flowtrain/models/__init__.py": "f08fcd07f362b716ae3d09b4a1612ff068f281ebde153e4d4f7a0f81b6abcae2",
+      "src/flowtrain/models/persistence.py": "979e5bbbff9673c05bdf49826d02e9e7609e8e63e4c9f571146bb9a7bf2f1516",
+      "src/flowtrain/models/unet_2d.py": "de51dc8c5565d77a8f1835f57118b67703e5e824a1486cefbceb4e0d7621833b",
+      "src/flowtrain/models/unet_attn_3d.py": "65c42ebd9b80196148b929f8e42da1917195e5367d4795425759b55ae6a1b625",
+      "src/flowtrain/models/unet_attn_3d_cond.py": "193f345ef7d4f3586720805d8089d32e3cb7853b2359160499d1909313bbe003",
+      "src/flowtrain/models/unet_attn_3d_cond_v2.py": "64cd4d8f46947e2f6add988b4482ef3954d139b6c6b17f7cd9c5070d29ee8894",
+      "src/flowtrain/models/unet_attn_3d_cond_v3.py": "7a5dfe0af0916b88e54d45c37fd461b9a8266d20c91e0126c71dee5e90c40d6c",
+      "src/flowtrain/solvers/__init__.py": "646a8911d607be3f48404463a684767a891987f4723cca7550ad702bf3e4b257",
+      "src/flowtrain/solvers/solvers.py": "c4a008cc03144252ef46642e861d6c42fbe00cc30969f3a30128bab9d0e27025",
+      "src/flowtrain/utils/__init__.py": "a86b00948ed30bd6c73a7dac45ecc9f79008db661deddbfc6efee85458fa1e88",
+      "src/flowtrain/utils/plotting.py": "e00198cd6a98e23fbce10882f108d0e9e85f9ee38ca3034b4bd046508337fa00"
+    },
+    "strong_rule": {
+      "distance_fraction": 0.25,
+      "min_component_columns": 4,
+      "min_vertical_segment": 2
+    }
+  }
+}

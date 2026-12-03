@@ -1,0 +1,152 @@
+{
+  "Vp": {
+    "cmap": "cividis",
+    "extend": "neither",
+    "label": "P-wave velocity (km s$^{-1}$)",
+    "limits": [
+      0.3399999933503569,
+      6.500000116910089
+    ],
+    "rule": "min/max across all available full volumes"
+  },
+  "Z": {
+    "cmap": "viridis",
+    "extend": "neither",
+    "label": "Acoustic impedance (MRayl)",
+    "limits": [
+      0.0004165,
+      19.5
+    ],
+    "rule": "min/max across all available full volumes"
+  },
+  "abs_Z": {
+    "cmap": "magma_r",
+    "extend": "max",
+    "label": "Absolute error (MRayl)",
+    "limits": [
+      0,
+      11.03
+    ],
+    "rule": "pooled absolute 99.5th percentile across non-truth full volumes"
+  },
+  "amplitude": {
+    "cmap": "gray",
+    "extend": "both",
+    "label": "Amplitude",
+    "limits": [
+      -0.14548415311467197,
+      0.14548415311467197
+    ],
+    "rule": "pooled absolute 99.5th percentile across full gathers"
+  },
+  "delta_Z": {
+    "cmap": "PuOr_r",
+    "extend": "both",
+    "label": "Change in absolute error (MRayl)",
+    "limits": [
+      -6.45,
+      6.45
+    ],
+    "rule": "pooled absolute 99.5th percentile of changes versus A prior"
+  },
+  "log_spread": {
+    "cmap": "magma_r",
+    "extend": "neither",
+    "label": "Range of ln(Z / 1 Rayl)",
+    "limits": [
+      0,
+      0.20007333658788795
+    ],
+    "rule": "maximum across displayed volume or mask maps"
+  },
+  "mask_columns": {
+    "cmap": "viridis",
+    "extend": "neither",
+    "label": "Voxels per XY column",
+    "limits": [
+      0,
+      52.0
+    ],
+    "rule": "maximum across displayed volume or mask maps"
+  },
+  "residual_Vp": {
+    "cmap": "RdBu_r",
+    "extend": "both",
+    "label": "Signed error (km s$^{-1}$)",
+    "limits": [
+      -3.5000000847794595,
+      3.5000000847794595
+    ],
+    "rule": "pooled absolute 99.5th percentile across non-truth full volumes"
+  },
+  "residual_Z": {
+    "cmap": "RdBu_r",
+    "extend": "both",
+    "label": "Signed error (MRayl)",
+    "limits": [
+      -11.03,
+      11.03
+    ],
+    "rule": "pooled absolute 99.5th percentile across non-truth full volumes"
+  },
+  "residual_log_Z": {
+    "cmap": "RdBu_r",
+    "extend": "both",
+    "label": "Signed error (natural log ratio)",
+    "limits": [
+      -1.017386848745522,
+      1.017386848745522
+    ],
+    "rule": "pooled absolute 99.5th percentile across non-truth full volumes"
+  },
+  "residual_rho": {
+    "cmap": "RdBu_r",
+    "extend": "both",
+    "label": "Signed error (g cm$^{-3}$)",
+    "limits": [
+      -0.6499999712104909,
+      0.6499999712104909
+    ],
+    "rule": "pooled absolute 99.5th percentile across non-truth full volumes"
+  },
+  "rho": {
+    "cmap": "viridis",
+    "extend": "neither",
+    "label": "Density (g cm$^{-3}$)",
+    "limits": [
+      0.0012250000239582733,
+      4.878475619795774
+    ],
+    "rule": "min/max across all available full volumes"
+  },
+  "seismic_residual": {
+    "cmap": "RdBu_r",
+    "extend": "both",
+    "label": "Residual amplitude",
+    "limits": [
+      -0.17286320284115314,
+      0.17286320284115314
+    ],
+    "rule": "pooled absolute 99.5th percentile across full residual gathers"
+  },
+  "trace": {
+    "cmap": "magma_r",
+    "extend": "max",
+    "label": "Relative L2",
+    "limits": [
+      0,
+      6.923823158187269
+    ],
+    "rule": "pooled 99th percentile over defined XY trace errors"
+  },
+  "underground_air": {
+    "cmap": "magma_r",
+    "extend": "neither",
+    "label": "Underground air voxels per column",
+    "limits": [
+      0,
+      8.0
+    ],
+    "rule": "maximum across displayed volume or mask maps"
+  }
+}

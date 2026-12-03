@@ -1,0 +1,1704 @@
+{
+  "A": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "4e3aa8c535872ce033ee513a431cfc974a3f95d48c507f54371be07dc1c77c9e",
+      "method": "frozen hard-label lookup",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/a.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "bba58a70e45e07a80f65cffeb3d36905e478cd5afdc9cf323fa939b77ddccafd",
+          "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/arms/A/predictions/seed42/decoded_geology.pt",
+          "tensor_sha256": "172460fe12d0a2ab07e760941cdb149b0e253460fcf7e26a554b3bb8cf4f7200"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "626c509c8ac18317f294c9386a68eeeac27b6e4110b0748f7ce2fed98b8313ba",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "311fca4d800f490cc64c16f9adf9392cde7edbfd01ed381b2413ad5ee57364c3",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/a.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/a.pt"
+      ],
+      "tensor_sha256": "4a50ecf0877b1d39bfe561c6c5195d154b33e6df71af92e8422f5a0cf57e0a51",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "c547a293b561b31c1360f537943f60ca9f3c4ffd03a5fbe93d37b44129d9ccbd",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/a.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "bba58a70e45e07a80f65cffeb3d36905e478cd5afdc9cf323fa939b77ddccafd",
+          "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/arms/A/predictions/seed42/decoded_geology.pt",
+          "tensor_sha256": "172460fe12d0a2ab07e760941cdb149b0e253460fcf7e26a554b3bb8cf4f7200"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "7f6fa048fbe8e37e75774b1a20ab1c0211d6e6a67d0c2ffbb86fd8623b06e740",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "b07ba74ca0be38f73fc39f2a1276457d8e0157605266817b2cbf72259711475a",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/a.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/a.pt"
+      ],
+      "tensor_sha256": "19f38d1a5a18bc2293ce9fd282baa9470c339e6f781e80ae8e047b1f9471088d",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "A prior": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "f135b979bd6da4c12626582f9b6ae5eb103b535d0c19abfa9886d4dd0babb091",
+      "method": "verified saved acoustic field",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/a_prior.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "654e0cc051d31b999ecba9dcc5b17a5ea702553ac056161936a811318831dd72",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/prior_exact.pt",
+          "tensor_sha256": "626c509c8ac18317f294c9386a68eeeac27b6e4110b0748f7ce2fed98b8313ba"
+        }
+      ],
+      "tensor_sha256": "626c509c8ac18317f294c9386a68eeeac27b6e4110b0748f7ce2fed98b8313ba",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "a772703eefa5f4e538b9bc5b28ebd6381791bfb5fef704e753d9c1d112a8a239",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/a_prior.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/a_prior.pt"
+      ],
+      "tensor_sha256": "4a50ecf0877b1d39bfe561c6c5195d154b33e6df71af92e8422f5a0cf57e0a51",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "51fbdb390a98041be820270e2b3bd53bb5118c02306b864910c67acf271a632a",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/a_prior.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "654e0cc051d31b999ecba9dcc5b17a5ea702553ac056161936a811318831dd72",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/prior_exact.pt",
+          "tensor_sha256": "626c509c8ac18317f294c9386a68eeeac27b6e4110b0748f7ce2fed98b8313ba"
+        }
+      ],
+      "tensor_sha256": "7f6fa048fbe8e37e75774b1a20ab1c0211d6e6a67d0c2ffbb86fd8623b06e740",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "c23c1fcee2777bf05375d0b204b43d0d6c5bfa7e26a1c2118f6751fdc0f57966",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/a_prior.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/a_prior.pt"
+      ],
+      "tensor_sha256": "19f38d1a5a18bc2293ce9fd282baa9470c339e6f781e80ae8e047b1f9471088d",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "D": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "cb3e4c1db26864c185908adf9bd7ceaf4db880f55ea1cf7a9b02efeb26a638eb",
+      "method": "frozen hard-label lookup",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/d.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "518639e947f211411802f178a2f37e77d623e3d392c26a1e8fefa45d77256886",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/arms/D/predictions/seed42/decoded_geology.pt",
+          "tensor_sha256": "20b3b8036e3afc0c4d131f3b8af610d11bb9e82c01c4178d4f288ef33491aaf0"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "6903763aab8b0f879aa933e8f3ea89ef86958e275c63f8918cd72f7a06ac041e",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "512fb0c118e713e0c41f5915deb85828664efd4ae9fb8d8e3cddd7853f2d5204",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/d.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/d.pt"
+      ],
+      "tensor_sha256": "05523b1d3998c2fc9e7cea5a3a1295dc1cab686b8e000205acbc6dcc978bc0df",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "9fc4cd2becf30c8315066527a294e99d7c3f1446f6837ac717e8cc2f2fe90729",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/d.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "518639e947f211411802f178a2f37e77d623e3d392c26a1e8fefa45d77256886",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/arms/D/predictions/seed42/decoded_geology.pt",
+          "tensor_sha256": "20b3b8036e3afc0c4d131f3b8af610d11bb9e82c01c4178d4f288ef33491aaf0"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "ff937e5faf1a8dccc4ca97860b2e80d5015c331f4ea82687162ff277dd79ea36",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "a7bb0009a5d41980aa0934f8f6a18e24925d740fff4c776f044339cb2207dc57",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/d.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/d.pt"
+      ],
+      "tensor_sha256": "2555aeb1a0b9519a211cf27ef7ebc4eae6007431c066099767e06450fa4ba95b",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "D0": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "52b2684515c0e424bb1c449772fd2751e5b7ba03946f00972072b4a9951745e0",
+      "method": "frozen hard-label lookup",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/d0.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "4215a6eb0211d37769904c0bd48953bdeecba3c5024ca98a32e87fc7797b2bc9",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/arms/D0/predictions/seed42/decoded_geology.pt",
+          "tensor_sha256": "61d9cb31b93acadcc5101dc248b7ef8c106f1ce8a2ecae6641dfa3ae2b666727"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "1c12c2aaf4a981d6afcae2b50dc198362108162576ecafdf643976317ff4dbcf",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "4ccc6e0cf6babbcb085ea4f29f6e004355322e32f3c7f80c669412f6c9c69865",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/d0.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/d0.pt"
+      ],
+      "tensor_sha256": "e9373854e5aa54f7766b3475037794316cd6bf581bbedc156d33ec618eb8de25",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "ebda59b5f5273ff712e9542bbdfcc9287943ced47135df68d45f5eea26e01051",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/d0.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "4215a6eb0211d37769904c0bd48953bdeecba3c5024ca98a32e87fc7797b2bc9",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/arms/D0/predictions/seed42/decoded_geology.pt",
+          "tensor_sha256": "61d9cb31b93acadcc5101dc248b7ef8c106f1ce8a2ecae6641dfa3ae2b666727"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "78d6d17887f59d594d8188789c65e1750a374ce066e1df6834b20e9cbbbfa58a",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "3b37cfb58d65bc2493e6efc419785f0fec12b9cfb1402a343b655d7be7f1680e",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/d0.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/d0.pt"
+      ],
+      "tensor_sha256": "c94aac61fe1695916de9ef4aafb02aef96642235ad3c261cc2e4aa84619e1f45",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "DIRECT_PRIOR": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "43d32f8fc81bd39bdcef80bed7cb7531f12659224b8659f02180511adbfb4f4f",
+      "method": "frozen hard-label lookup",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/direct_prior.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "fbfc906297c9a408b616afae3e55c9385cd01009f9b8235dfe2a205ea89b6d9b",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/classification_D0.pt",
+          "tensor_sha256": "172460fe12d0a2ab07e760941cdb149b0e253460fcf7e26a554b3bb8cf4f7200"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "626c509c8ac18317f294c9386a68eeeac27b6e4110b0748f7ce2fed98b8313ba",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "49476f7cf819277da9516c80ede200987af0198f194fe27df8e51bd52b64422f",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/direct_prior.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/direct_prior.pt"
+      ],
+      "tensor_sha256": "4a50ecf0877b1d39bfe561c6c5195d154b33e6df71af92e8422f5a0cf57e0a51",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "116e5c6b12c95867bdaf6c6c0839b9702befed9c20224ce46d3d8c7a42dead1a",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/direct_prior.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "fbfc906297c9a408b616afae3e55c9385cd01009f9b8235dfe2a205ea89b6d9b",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/classification_D0.pt",
+          "tensor_sha256": "172460fe12d0a2ab07e760941cdb149b0e253460fcf7e26a554b3bb8cf4f7200"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "7f6fa048fbe8e37e75774b1a20ab1c0211d6e6a67d0c2ffbb86fd8623b06e740",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "3022b68b772fa7b72e01b86b97ead4cf5ff618c1682b0c1e796253686c5486db",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/direct_prior.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/direct_prior.pt"
+      ],
+      "tensor_sha256": "19f38d1a5a18bc2293ce9fd282baa9470c339e6f781e80ae8e047b1f9471088d",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "DIRECT_UPDATED": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "e6b2b9fbf588713ca8be47cac555dc7777847c7886d35aac2ee2bdd6239a0773",
+      "method": "frozen hard-label lookup",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/direct_updated.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "4c2185472af1e813422131742097c65f93c27bc20b8b335d3e01ac803593e533",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/classification_D.pt",
+          "tensor_sha256": "d84a53ed9c47d7e0aa43cab3fb43940f3e753d90af18a15d7366c10748dc582b"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "b7a37d579548e584c201c79e738357b90857b964b66a1abc21723770d16ec8bc",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "4cf40cc2db899dcb262209e1d121eff08e0daff8eefe9630348c836a47f84730",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/direct_updated.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/direct_updated.pt"
+      ],
+      "tensor_sha256": "f8245eeacae813bf6818368cc210f344f38187cb5844fceb4ba3601db3ac13f8",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "90edcff52faea66091be755da060582822772781b1a57e4ba8e978ea1300d45d",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/direct_updated.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "4c2185472af1e813422131742097c65f93c27bc20b8b335d3e01ac803593e533",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/classification_D.pt",
+          "tensor_sha256": "d84a53ed9c47d7e0aa43cab3fb43940f3e753d90af18a15d7366c10748dc582b"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "64146f0fe186da98811b2b59f071f01c4f75f9c71104165f9ed495632580f864",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "13b3235a16150d16b3fda8247d52d3027e628dec901c9e546d6ad3d402062022",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/direct_updated.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/direct_updated.pt"
+      ],
+      "tensor_sha256": "7c73578b4488949ec19fec86aa5515f7e02c58fdeab1811046456f890c366c75",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "Matched-thinning": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "4e7812f73d343417289670ceb2256c978b92faf2f9db2cf7c0ac08c7c2acad64",
+      "method": "frozen hard-label lookup",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/matched-thinning.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "336b0515256f87ce81e0d9e338ad706c0e333195cfddbeddd8c9504150106029",
+          "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/predictions/Matched-thinning/prediction.pt",
+          "tensor_sha256": "8f798ba8b099a8d2fdf90711f902c771c4eea23f3babe6bedd39988305b95cf3"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "507cd989602b8d2125459d182827611cb98522155d5e8310594d00991369eb60",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "4a96bca59760a693efa4111ba04e019349ead59576b97500ed911722fd3f2803",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/matched-thinning.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/matched-thinning.pt"
+      ],
+      "tensor_sha256": "692f9132046005d091aca17bc1ba54b5c859c3c61c2e68f402c0c165715b7b55",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "7c111e5ba7d05de095665500096bcdb82a8636202e587d752efae9e3cc20fa48",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/matched-thinning.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "336b0515256f87ce81e0d9e338ad706c0e333195cfddbeddd8c9504150106029",
+          "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/predictions/Matched-thinning/prediction.pt",
+          "tensor_sha256": "8f798ba8b099a8d2fdf90711f902c771c4eea23f3babe6bedd39988305b95cf3"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "72ec60d2905a0cc6f7ab60313882df94e39ffb7c6fd94924176f1daf199c27d9",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "979e6b2f1769cb94e2dd2af854712e853b3c1d9033b5620d2bb3d2013da26096",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/matched-thinning.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/matched-thinning.pt"
+      ],
+      "tensor_sha256": "a8f514016b3816dde5cdc86be6ff5ed23df1b34c4bb82dc763cd7a33843dd04d",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "Prior-same-mask": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "31632fc63c99de8fa4bd466868578b15b319b7e7f49326be98c92d30a87706ec",
+      "method": "frozen hard-label lookup",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/prior-same-mask.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "d77397363282d54d8ecbf54e84db179df5238f977004d02ea11de3d801b1a23a",
+          "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/predictions/Prior-same-mask/prediction.pt",
+          "tensor_sha256": "6d0243c1330209d1dc1dc7a244d0adba7743c2c59d0136596d73aca9bf57637c"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "6fc1b0b98d7c968a2c6db97f8a784fa0c3f2975e1fb803a237b09ff568b2206e",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "92ebb126456f218f8101c3071a23abfa7a4dc4b1145e7c3d619f1be353a4e356",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/prior-same-mask.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/prior-same-mask.pt"
+      ],
+      "tensor_sha256": "b90a380525443fb4784a8ad0e56caa6aa514739b7ec09dc233a2ca0deb1d93f2",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "d54fd221a1334902ff30860cc7db1311b96d83e2fdd58cdefc3fc080f0e4defd",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/prior-same-mask.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "d77397363282d54d8ecbf54e84db179df5238f977004d02ea11de3d801b1a23a",
+          "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/predictions/Prior-same-mask/prediction.pt",
+          "tensor_sha256": "6d0243c1330209d1dc1dc7a244d0adba7743c2c59d0136596d73aca9bf57637c"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "7c5a28df210b53178a0aeb69ea4e734fe4bd2ff96e1eaa196ab18547792e9df7",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "2a41d89e57f02b70d881eb1cca379c410ba2c3ebad2ac6663c448fa5298f2654",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/prior-same-mask.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/prior-same-mask.pt"
+      ],
+      "tensor_sha256": "81dbefaa632b534857cd46a206c2514c642e178d14013870414f10b05a03048f",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "Selected": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "7608b5fc6ba4ef566fa28706b53c196aa1dc9923a7f3367e64c2e36d46f642c4",
+      "method": "frozen hard-label lookup",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/selected.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "c7cbe8ae075d82f747c489f700ec701585ff83868ec86fb3e55a80f9bbc2a1ec",
+          "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/predictions/Selected/prediction.pt",
+          "tensor_sha256": "457adc2894e0c18c37a22a941bec43080e06b8dbe94d6ff600b0bbbb4a215161"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "5d82ae05905fbd6435f479d0284b6a0209c47c2dfceb7f71b9dc93ff17ee5812",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "2491a1bf50e66df2e350ca73c47c1558070bc37111f6fffcfb0d018ed1b22d63",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/selected.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/selected.pt"
+      ],
+      "tensor_sha256": "43d9ab6d3c51f8f372ef55637722c95551f55f02676347df42a6e825e50dd946",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "34d6b06a24a23d0b906e95a5925f264320ee8961011862d2dacf52b2ff673bb4",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/selected.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "c7cbe8ae075d82f747c489f700ec701585ff83868ec86fb3e55a80f9bbc2a1ec",
+          "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/predictions/Selected/prediction.pt",
+          "tensor_sha256": "457adc2894e0c18c37a22a941bec43080e06b8dbe94d6ff600b0bbbb4a215161"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "6080740b19d2b050228b0a87b8e2a8979a0f5948cb31feac83211337672afa23",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "92c575978af778f5ebe2e17f85eddd61309202beddf8b7e362a4ada6e0b9b4a7",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/selected.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/selected.pt"
+      ],
+      "tensor_sha256": "01201fe878cb52ff77b4c0dcb681be277056fa9a1ddc1a4879fae6620623bb39",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "Truth": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "8bb44f7cc237ce426ee83b22cc6eb69a0a011d19c8fb4d974eadc8aca70d5da0",
+      "method": "frozen hard-label lookup",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/truth.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "2aa15cb16d8a104058eaa31fc708f45adf079d3f57aae6608d520363b88b8442",
+          "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v1/truth/labels.pt",
+          "tensor_sha256": "ac8dd63f6f2c973d9e17bc6a0e117bbc49cb5c5bc271d0a58673c4068cb14195"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "0eb77b99cf39c5cd737ca2769bc9ce934f545de8e7e43f9d7e3a7e3a1493aa5b",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "d5d7adf0daaa084fcd0335956865f7f27e6456fb8604593a1c2c594ce6ab0018",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/truth.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/truth.pt"
+      ],
+      "tensor_sha256": "ff01890cc2929c822eab266305f3568e6b3be336080382e0bf2201ed9eb00ff5",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "b87495bf7b3f2d1b90bb3e6bfb635bff4da54771a81958e7be9b5f43c8e9b649",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/truth.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "2aa15cb16d8a104058eaa31fc708f45adf079d3f57aae6608d520363b88b8442",
+          "path": "project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v1/truth/labels.pt",
+          "tensor_sha256": "ac8dd63f6f2c973d9e17bc6a0e117bbc49cb5c5bc271d0a58673c4068cb14195"
+        },
+        "frozen full acoustic codebook"
+      ],
+      "tensor_sha256": "cd0ebaa0962d85c8b6ac65bbf77433221e21ad1a9516ad33eeadf3164fb321eb",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "9e373f69cec1a141814fc708f90a7eb07bb5422be747c85caafb43980cf9a125",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/truth.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/truth.pt"
+      ],
+      "tensor_sha256": "3aef4d8de12a78af5044bb43b1262aac67924f811c9ab46826767bf74ddf30a6",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "Updated x0.5": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "0cc68b188658223d20d2832ca00dc15c527ff0168cf776ffcb396dd8a1f1a319",
+      "method": "verified saved acoustic field",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/updated_x0p5.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "54134e4cf4d7ca85bb9f4534d168ed095ba225e153a57f04e76f685eb334d752",
+          "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/preprocessing/updated_x0.5.pt",
+          "tensor_sha256": "5964b32bd7189bd532381b2aa7e78f5c210f58d83408e54a0ed5018627c4be89"
+        }
+      ],
+      "tensor_sha256": "5964b32bd7189bd532381b2aa7e78f5c210f58d83408e54a0ed5018627c4be89",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "2aea7e474e28afbd421034122ada69b0db76289c699f19f81afe4d4ea55216b7",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/updated_x0p5.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/updated_x0p5.pt"
+      ],
+      "tensor_sha256": "e4e8f52a0defa2709b87f827d7af213b66a8f3f4e09a65e8458047a5a0ff46fa",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "de4ba174d42e58a86372b930022ae1cb1426634aabb098bb0fd805f37e962938",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/updated_x0p5.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "54134e4cf4d7ca85bb9f4534d168ed095ba225e153a57f04e76f685eb334d752",
+          "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/preprocessing/updated_x0.5.pt",
+          "tensor_sha256": "5964b32bd7189bd532381b2aa7e78f5c210f58d83408e54a0ed5018627c4be89"
+        }
+      ],
+      "tensor_sha256": "c1a1ed1845d7abf28c49ce27c0c49026290e54c6dc0d79c3394da3ae049c7c76",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "c6964e62e5e2450108a5d83ae5dd1d4b75e65bfd729b7d8a919fb086bab4d8d0",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/updated_x0p5.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/updated_x0p5.pt"
+      ],
+      "tensor_sha256": "7d9dbd5c92d17f2b079387a11722f6314de4200e4e720a61e366614ebbcd685a",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "Updated x1.0": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "55c5c33aad65a6893637c542438cc9e262735db5af71d3c6a247b46ff39d1bff",
+      "method": "verified saved acoustic field",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/updated_x1p0.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "395f8c53f7e9139e84ad5e55f08cc01534970e521da665bdcd97a5d8c90adc5f",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/updated.pt",
+          "tensor_sha256": "32788d9e28904feb81824a8c89e8f6c234d3fdc5162392f25df374ea8436aa71"
+        }
+      ],
+      "tensor_sha256": "32788d9e28904feb81824a8c89e8f6c234d3fdc5162392f25df374ea8436aa71",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "51540304cacf168f139408c281c4f1889647a9e86ea3e62c7033b3a8ce5d4dd3",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/updated_x1p0.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/updated_x1p0.pt"
+      ],
+      "tensor_sha256": "9847d846679377be7b7926b2fa4929f96af35bb0e737fc562afdc71649a11157",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "764a8beadcb122707a008b3d77a25693b5da70a2d58c9191b50ea92988cf14f5",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/updated_x1p0.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "395f8c53f7e9139e84ad5e55f08cc01534970e521da665bdcd97a5d8c90adc5f",
+          "path": "project/geodata-3d-conditional/experiments/stage26_physical_seismic/run_20261019_v1/preprocessing/updated.pt",
+          "tensor_sha256": "32788d9e28904feb81824a8c89e8f6c234d3fdc5162392f25df374ea8436aa71"
+        }
+      ],
+      "tensor_sha256": "69db737593154bc5c1ab4d95b923ebc9e7e00227769ee71c19eb8e9b21bc815c",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "40de6daa5fda2137a5321ae8f0d96609e8df9360fc44a2fa2f64d0f9b00fd259",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/updated_x1p0.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/updated_x1p0.pt"
+      ],
+      "tensor_sha256": "8737c5d560da923572f941975c651b9734156380f68ad8609e576a65eeba694d",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "Updated x2.0": {
+    "acoustic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "fc22d0d2db2f859c75696566a0fe348bfa8312fa7e83eeb460423aa8c804c1c6",
+      "method": "verified saved acoustic field",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/updated_x2p0.pt",
+      "shape": [
+        1,
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "f0457cf2114ff0dca07fb6c5b017f91563321c6aec6257185d1ea0cdf8367d51",
+          "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/preprocessing/updated_x2.0.pt",
+          "tensor_sha256": "43618810fff1fa191b047104211cfc7454107c1e5379fd18fdc005429be778f6"
+        }
+      ],
+      "tensor_sha256": "43618810fff1fa191b047104211cfc7454107c1e5379fd18fdc005429be778f6",
+      "units": [
+        "kg m^-2 s^-1",
+        "s/m"
+      ]
+    },
+    "seismic": {
+      "axes": [
+        "B",
+        "C",
+        "X",
+        "Y",
+        "T"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "354113b1483e4a62a5af288091bad860063c921b1613db91f86c2676ddfa3af8",
+      "method": "frozen XYZ acoustic forward on fixed true support",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/seismic/updated_x2p0.pt",
+      "shape": [
+        1,
+        1,
+        64,
+        64,
+        400
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/updated_x2p0.pt"
+      ],
+      "tensor_sha256": "64a5672a6d84b1cd3e438607f3ea19606f90bceabd8d2f132fe657cfd641a3c9",
+      "units": "dimensionless amplitude"
+    },
+    "trace_relative_l2": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "d49aeabb0d4f25d05767093b7ca359416e5a7001d6939debe689631aa0f6b145",
+      "method": "masked relative L2; zeros excluded by shared validity mask",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/updated_x2p0.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        {
+          "file_sha256": "f0457cf2114ff0dca07fb6c5b017f91563321c6aec6257185d1ea0cdf8367d51",
+          "path": "project/geodata-3d-conditional/experiments/stage28_selective_pseudo_wells/run_20261111_v1/preprocessing/updated_x2.0.pt",
+          "tensor_sha256": "43618810fff1fa191b047104211cfc7454107c1e5379fd18fdc005429be778f6"
+        }
+      ],
+      "tensor_sha256": "08feb3ae3dd4607930aae84d218f7e01e623853ae095dbe985924e4278d2c2da",
+      "units": "dimensionless"
+    },
+    "vp_density": {
+      "axes": [
+        "C",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "95b4761b7d218f9549c6b1ae123813a127b266ca9456e23ca0d94de9cdd00e3b",
+      "method": "Vp=1/s; rho=Z*s",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/vp_density/updated_x2p0.pt",
+      "shape": [
+        2,
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/acoustic/updated_x2p0.pt"
+      ],
+      "tensor_sha256": "e3534fe3f27cb34e87ad6d8daa2a8a527d6f3c994f06d969076d4c10ae88a82e",
+      "units": [
+        "m/s",
+        "kg/m^3"
+      ]
+    }
+  },
+  "region_masks": {
+    "E_holdout": {
+      "dtype": "torch.bool",
+      "file_sha256": "0070de6f24aacde6925f71e7be5bb7d4840fe9b888a839e65545bf2e5f92b41d",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/e_holdout.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "E_holdout"
+      ],
+      "tensor_sha256": "4d20bf95b88127f42e85eeefb7c9d4b6e810e10fb7555e1b028111200afd56ef",
+      "units": "bool"
+    },
+    "E_original_free": {
+      "dtype": "torch.bool",
+      "file_sha256": "f0c5e613a2ba94a6f9c97cd7cbf8e7e156bee4fe5b67f738f3b6a43a9f33ff7f",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/e_original_free.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "E_original_free"
+      ],
+      "tensor_sha256": "f7feaaf707d214dfa46eda829bcf8172c0ac314ef88dc4e6321ea93cddad66c9",
+      "units": "bool"
+    },
+    "FULL": {
+      "dtype": "torch.bool",
+      "file_sha256": "476a3184fed37162a9dc9d5bf6a3d2322c6d76506eb4365fad6ca3fe24cbe452",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/full.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "FULL"
+      ],
+      "tensor_sha256": "9d6f2c82a06284b1e0036e86f462efc8ad7a038a8686cab8fbb6d3347d3232e9",
+      "units": "bool"
+    },
+    "Md": {
+      "dtype": "torch.bool",
+      "file_sha256": "07d95e24f0ad35a83c28da82b0bd0ca0436349dac6d77fbcfa9df1d435a1c151",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/md.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "Md"
+      ],
+      "tensor_sha256": "9e66e9ba3e30cee386435d4e0aac40bb4100faf33e21e9c64f9a1384e67ffdd3",
+      "units": "bool"
+    },
+    "Md_rejected": {
+      "dtype": "torch.bool",
+      "file_sha256": "8875f6614cf1f074efa1a47186207066bda213624f3728c6cdc2bb7fbff9dd02",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/md_rejected.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "Md_rejected"
+      ],
+      "tensor_sha256": "03f62c6a0c60066c935756ff309081a74c0b5c430b61b150eaf816adaba205e2",
+      "units": "bool"
+    },
+    "Ms": {
+      "dtype": "torch.bool",
+      "file_sha256": "4610a7146dc708221a5febc660eb8f83c04924c6ddeff638eabc57da21c70ed9",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/ms.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "Ms"
+      ],
+      "tensor_sha256": "fd432ce4f21903e6e79b7e9304051e7e1df20f402264982f35ed4b9d024792c9",
+      "units": "bool"
+    },
+    "Mt": {
+      "dtype": "torch.bool",
+      "file_sha256": "6b5cbbbcae9332fdb740d3d15da6c8ffbed091e3ccc5aa27cef5252129db8120",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/mt.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "Mt"
+      ],
+      "tensor_sha256": "47ee3ad8af3ae755d844a29626f55d00c5fd0611ccb9b4e81ae26efa76515f38",
+      "units": "bool"
+    },
+    "U": {
+      "dtype": "torch.bool",
+      "file_sha256": "baace53f5dde9a0c87f9b13dc80233ced9d7344c82025ac7c3e6faf558a2ad90",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/u.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "U"
+      ],
+      "tensor_sha256": "d02b29c18bb0f078f3bdc3ab12f7a7b2907caa7fdd3b492fd375aafc976addc4",
+      "units": "bool"
+    },
+    "background": {
+      "dtype": "torch.bool",
+      "file_sha256": "014ebbf12dbcca7aeba770fb4d57a94bf2af2e70a2d8f009d86ba99718f89c7b",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/background.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "background"
+      ],
+      "tensor_sha256": "b7fe1ec049dd9f40028d7c583dc6f46d8a201c11a9e2e88a3a26496894b82e30",
+      "units": "bool"
+    },
+    "cap": {
+      "dtype": "torch.bool",
+      "file_sha256": "aebba00a3e17f1d54b712da59f5c4921f5388631ca546e058a7fbe5c666e903b",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/cap.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "cap"
+      ],
+      "tensor_sha256": "ac13316f14d5ba50a12c324b1b5bd28c8e717b1400924f6ac64d1c569e6b5f94",
+      "units": "bool"
+    },
+    "holdout_layout": {
+      "dtype": "torch.bool",
+      "file_sha256": "4a82d619671a70d17399a7a0cd7f065cc4895c75b3543a0c226bc346bffa6706",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/holdout_layout.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "holdout_layout"
+      ],
+      "tensor_sha256": "403044c6a5d6650b6510645451f4065b61fb53871bee5f332068e162b4dd2a62",
+      "units": "bool"
+    },
+    "raw9": {
+      "dtype": "torch.bool",
+      "file_sha256": "67c15134ac1a592554a80ecbecff96cb2027bb974479e63321df13c7797a613a",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/raw9.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "raw9"
+      ],
+      "tensor_sha256": "23cb910637195a8f73ba29dacf8e5220f9f85465a001f5d40b59365d51a8083c",
+      "units": "bool"
+    },
+    "surface_air": {
+      "dtype": "torch.bool",
+      "file_sha256": "0dba3c4394a55b1857f606035366f8bae9bee9c9e95a443981babfdc1be401e1",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/surface_air.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "surface_air"
+      ],
+      "tensor_sha256": "3f56c8147e637e4b8d0f6f5016823013cf9e11b41d91ad39029ed10aaa9fead9",
+      "units": "bool"
+    },
+    "underground": {
+      "dtype": "torch.bool",
+      "file_sha256": "f5c53439caa93baee7b4fbb3e95ab1cf00f01ceddb455f1883bf1e176789658b",
+      "method": "fixed retrospective domain",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/regions/underground.pt",
+      "shape": [
+        64,
+        64,
+        64
+      ],
+      "sources": [
+        "ASSET_AUDIT.json",
+        "underground"
+      ],
+      "tensor_sha256": "8e3862d4d5f5bb553bebf842deeae16496092530d221af1b7619bd96bc03a3e8",
+      "units": "bool"
+    }
+  },
+  "trace_denominator": {
+    "norm": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.float64",
+      "file_sha256": "e07fde95e2b9970216f4623dff6a19db8564cb7975d8dbc10548c3a7937b21ce",
+      "method": "L2 norm over full recording",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/observation_norm.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        "frozen observation"
+      ],
+      "tensor_sha256": "1115404ed6d61d0a924dba7d8394400c13f9a7f8b62b5d292104083e0152ccb9",
+      "units": "dimensionless amplitude"
+    },
+    "valid": {
+      "axes": [
+        "X",
+        "Y"
+      ],
+      "dtype": "torch.bool",
+      "file_sha256": "57d80eb3c2b135a5221f0218761a5441cfaf77d2f78c9ade9e99cd5107283945",
+      "method": "observation norm > 1.4210854715202004e-14",
+      "path": "project/geodata-3d-conditional/experiments/stage28_geophysics_visualization/run_20261204_v1/derived/trace_relative_l2/valid.pt",
+      "shape": [
+        64,
+        64
+      ],
+      "sources": [
+        "frozen observation"
+      ],
+      "tensor_sha256": "9744bf0d80ecd8f9ba39df753ec316a5af6a3c61df4f4e51f80d67e47a08e8c4",
+      "units": "bool"
+    }
+  }
+}
