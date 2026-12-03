@@ -1,0 +1,5 @@
+{
+  "status": "PARTIAL_RESOURCE_LIMIT",
+  "reason": "scalar propagation ran out of GPU memory for this configuration: padded model shape (219, 215, 215), nt=375, n_shots=1, dtype=torch.float32. deepwave.estimate_memory predicts at least 15.51 GB (forward + backward) for this configuration. To reduce memory use, consider: shot batching (chunk n_shots across calls), storage_mode=\"cpu\" or \"disk\", storage_compression=True, model_gradient_sampling_interval, or checkpointing via torch.utils.checkpoint over deepwave.checkpointing.run_segments.",
+  "optimization_started": false
+}

@@ -1,0 +1,32 @@
+{
+  "host": "LabRS",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python",
+  "python_version": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "torch": "2.8.0+cu128",
+  "torch_cuda": "12.8",
+  "torch_path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/.venv/lib/python3.10/site-packages/torch/__init__.py",
+  "deepwave": "0.1.0",
+  "deepwave_path": "/tmp/stage30_demo_final_v1.gzVRCHVT/lib/python3.10/site-packages/deepwave/__init__.py",
+  "scalar_signature": "(v: torch.Tensor, grid_spacing: Union[float, collections.abc.Sequence[float]], dt: float, *, sources: Optional[collections.abc.Mapping[str, Union[ForwardRef('tuple[torch.Tensor, LocationsLike]'), ForwardRef('tuple[torch.Tensor, LocationsLike, Optional[torch.Tensor]]')]]] = None, receivers: Optional[collections.abc.Mapping[str, Union[ForwardRef('LocationsLike'), ForwardRef('tuple[LocationsLike, Optional[torch.Tensor]]')]]] = None, source_amplitudes: Optional[torch.Tensor] = None, source_locations: Union[torch.Tensor, ForwardRef('Hicks'), NoneType] = None, source_mask: Optional[torch.Tensor] = None, receiver_locations: Union[torch.Tensor, ForwardRef('Hicks'), NoneType] = None, receiver_mask: Optional[torch.Tensor] = None, wavefield_0: Optional[torch.Tensor] = None, wavefield_m1: Optional[torch.Tensor] = None, initial_state: Union[ForwardRef('PropagatorOutput'), collections.abc.Mapping[str, Union[torch.Tensor, ForwardRef('AuxiliaryState')]], NoneType] = None, accuracy: Literal[2, 4, 6, 8] = 4, pml_width: Union[int, collections.abc.Sequence[int]] = 20, boundary: Union[str, collections.abc.Sequence[str], NoneType] = None, pml_freq: Optional[float] = None, max_vel: Optional[float] = None, courant_number: Optional[float] = None, survey_pad: Union[int, collections.abc.Sequence[Optional[int]], NoneType] = None, origin: Optional[collections.abc.Sequence[int]] = None, nt: Optional[int] = None, model_gradient_sampling_interval: int = 1, checkpoint_segments: Optional[int] = None, freq_taper_frac: float = 0.0, time_pad_frac: float = 0.0, time_taper: bool = False, check_output_finite: bool = True, forward_callback: Optional[deepwave.Callback] = None, backward_callback: Optional[deepwave.Callback] = None, callback_frequency: int = 1, backward_callback_needs_forward_wavefield: bool = False, backend: str = 'auto', python_backend: Union[Literal['eager', 'jit', 'compile'], bool, NoneType] = None, storage: Union[str, ForwardRef('Storage'), NoneType] = None, storage_mode: Optional[Literal['device', 'cpu', 'disk', 'none']] = None, storage_path: Union[str, os.PathLike[str], NoneType] = None, storage_compression: Optional[bool] = None, location_interpolation: Literal['auto', 'hicks', 'none'] = 'auto', location_interpolation_halfwidth: int = 4) -> 'deepwave.PropagatorOutput'",
+  "segment_signature": "(propagator: Callable[..., Any], model_args: collections.abc.Sequence[torch.Tensor], grid_spacing: Union[float, int, collections.abc.Sequence[float]], dt: float, source_amplitudes: collections.abc.Mapping[str, torch.Tensor], n_segments: Optional[int] = None, *, seg_lengths: Optional[collections.abc.Sequence[int]] = None, initial_state: Union[ForwardRef('PropagatorOutput'), collections.abc.Mapping[str, Union[torch.Tensor, ForwardRef('AuxiliaryState')]], NoneType] = None, segment_callback: Optional[Callable[[int, deepwave.PropagatorOutput], NoneType]] = None, storage: Union[str, ForwardRef('Storage'), NoneType] = None, storage_mode: Optional[Literal['device', 'cpu', 'disk', 'none']] = None, storage_path: Union[str, os.PathLike[str], NoneType] = None, storage_compression: Optional[bool] = None, combine: bool = True, optional_model_args: Optional[collections.abc.Mapping[str, torch.Tensor]] = None, checkpoint: bool = False, checkpoint_device: Union[str, torch.device, NoneType] = None, use_reentrant: bool = True, _slab_pml: bool = True, **kwargs: Any) -> deepwave.PropagatorOutput",
+  "plan_available": true,
+  "estimate_memory_available": true,
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "compute_capability": [
+    8,
+    9
+  ],
+  "gpu_available_bytes": 25005195264,
+  "gpu_total_bytes": 25386352640,
+  "nvidia_smi": "NVIDIA GeForce RTX 4090 D, 24564 MiB, 364 MiB, 550.144.03",
+  "memory": [
+    "MemTotal:       131605176 kB",
+    "MemFree:        103969228 kB",
+    "MemAvailable:   122557832 kB"
+  ],
+  "disk": {
+    "total_bytes": 1006450962432,
+    "free_bytes": 107116519424
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "fft_count": 65536,
+  "significant_hz_1pct": 4.932403564453125,
+  "significant_hz_0p1pct": 5.710601806640625,
+  "grid_limit_hz": 10.25390625,
+  "points_per_shortest_significant_wavelength": 16.63109048723898,
+  "target_source_window_hz": [
+    0.5,
+    1,
+    4,
+    5
+  ],
+  "energy_fraction_outside_target": 1.4534012821960756e-05,
+  "energy_fraction_above_grid_limit": 1.9375190507206031e-10,
+  "dt_solver_s": 0.0013333333333333333,
+  "record_dt_s": 0.008,
+  "cfl_limit_s": 0.0016241941638741118,
+  "stride": 6,
+  "step_ratio": 1,
+  "samples_solver": 6001,
+  "record_count": 1001,
+  "source_integral_multiplier": 8,
+  "duration_s": 8.0,
+  "train_shots": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15
+  ],
+  "train_groups": [
+    [
+      0,
+      4,
+      9,
+      12
+    ],
+    [
+      2,
+      5,
+      10,
+      13
+    ],
+    [
+      3,
+      6,
+      11,
+      15
+    ]
+  ],
+  "heldout_shots": [
+    1,
+    7,
+    8,
+    14
+  ],
+  "receivers": 441
+}

@@ -6,7 +6,33 @@ models/saved_models
 *.egg-info/
 *images/
 *.pt
+# NumPy 实验数据
+*.npz
+*.npy
+
+# Python 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 模型权重
+*.pt
+*.pth
 *.ckpt
+*.safetensors
+
+# 实验运行结果
+**/checkpoints/
+**/logs/
+**/wandb/
+**/tensorboard/
+
+# 敏感信息
+.env*.ckpt
 # Stage30 large experiment artifacts
 /project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/evaluation/predictions.npz
 /project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/private/observations.npz

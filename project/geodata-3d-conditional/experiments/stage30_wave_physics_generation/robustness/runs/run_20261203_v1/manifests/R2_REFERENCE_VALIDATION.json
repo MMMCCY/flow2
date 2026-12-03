@@ -1,0 +1,44 @@
+{
+  "status": "COMPLETED",
+  "numpy_fft_check_max_absolute_delta": 1.1102230246251565e-16,
+  "numpy_fft_check_heldout_shots": [
+    1,
+    7,
+    8,
+    14
+  ],
+  "tested": {
+    "42_B30": {
+      "R_o": 0.3150143386678045,
+      "R_corr": 0.3110454272749905
+    },
+    "42_R1": {
+      "R_o": 0.1884003378860681,
+      "R_corr": 0.1852437809493372
+    },
+    "142_B30": {
+      "R_o": 0.534689538182494,
+      "R_corr": 0.5279064899604003
+    },
+    "142_R1": {
+      "R_o": 0.24266401463937443,
+      "R_corr": 0.23982941807953384
+    }
+  },
+  "reference_sha256": "2b1afaefb3ebd69a218afc03761b4bb75337f1a09562773dd3835a8087b05f35",
+  "optimization_seal_sha256": "a1f78fdb70651f81b5674e25b6c1e2b2a696bc8bc817aed538778d1e78ad6b8b",
+  "old_study_verification": "VERIFICATION.json",
+  "resource_clock_end_local": "2026-12-03T16:15:00+08:00",
+  "final_R08_group_and_panel_hashes_verified": 7,
+  "final_R08_common_scale": true,
+  "final_manual_visual_review": {
+    "PNG": 7,
+    "PDF": 7,
+    "status": "PASS",
+    "first_render_preserved": true
+  },
+  "unit_tests": {
+    "passed": 11,
+    "third_party_warnings": 13
+  }
+}

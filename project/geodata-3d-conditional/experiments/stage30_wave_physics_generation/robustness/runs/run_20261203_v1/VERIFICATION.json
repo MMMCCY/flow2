@@ -1,0 +1,59 @@
+{
+  "status": "PARTIAL_RESOURCE_LIMIT",
+  "r2_status": "PARTIAL_RESOURCE_LIMIT",
+  "r0_status": "COMPLETED",
+  "r1_trace_checks": {
+    "42": {
+      "attempts": 52,
+      "accepted": 33,
+      "checked_complete_train": true
+    },
+    "142": {
+      "attempts": 72,
+      "accepted": 69,
+      "checked_complete_train": true
+    }
+  },
+  "historical_trees_unchanged": 8,
+  "verified_input_hashes": 16,
+  "frozen_model_sha256": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+  "git_diff_check": true,
+  "figure_groups": 34,
+  "independent_redraw": [
+    {
+      "family": "R04",
+      "plate": "paper/R04_old_observations_X",
+      "same_frozen_metadata": true,
+      "mean_delta_255": 0.0
+    },
+    {
+      "family": "R05",
+      "plate": "paper/R05_seed42_history",
+      "same_frozen_metadata": true,
+      "mean_delta_255": 0.0
+    }
+  ],
+  "npz_shards": 9,
+  "vtk_products": 18,
+  "role_probes": {
+    "r1": [
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/private/truth.npz",
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/observations/heldout/heldout.npz",
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/robustness/runs/run_20261203_v1/evaluation/metrics.json",
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/robustness/runs/run_20261203_v1/private/PRIVATE_INPUTS.json"
+    ],
+    "r1_fwi": [
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/private/truth.npz",
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/observations/heldout/heldout.npz",
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/robustness/runs/run_20261203_v1/evaluation/metrics.json",
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/robustness/runs/run_20261203_v1/private/PRIVATE_INPUTS.json"
+    ],
+    "r2_calibrate": [
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/private/truth.npz",
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/observations/heldout/heldout.npz",
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/robustness/runs/run_20261203_v1/evaluation/metrics.json",
+      "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/robustness/runs/run_20261203_v1/private/PRIVATE_INPUTS.json"
+    ]
+  },
+  "verified_epoch_s": 1796279921.2662907
+}

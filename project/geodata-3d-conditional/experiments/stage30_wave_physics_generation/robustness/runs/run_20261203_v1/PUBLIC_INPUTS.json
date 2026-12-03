@@ -1,0 +1,185 @@
+{
+  "files": {
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/observations/train.npz": "bc375939e6edd6bd6556aa695e8c478a3eb980f9865064646a6867f92a691d25",
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/conditions.npz": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/velocity_background.npz": "fe6bdbaaa37b23974a8e240709305e157b5628a5e459ef63c9bced23a96c152c",
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/survey.npz": "4362f2ea82a203b732ba1c3672d623272bcaf99a60e272d0a268205ad9f8957c",
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/survey.json": "7234d0b411870229a7c759a93afc5d2896b46a95455a891b6e6f294af52134fe",
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/baseline/A.pt": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/guided/candidates/G-H_step04.pt": "b2e30bfec1e7cc14f399b58b1c0e995cbae9028853e1017ebc8d13e8b0728dd3",
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/baseline/A.pt": "dedbcf92c9018d5b410e1c6b6e149e8b54c6acd957aab448b5fdcedd140e2fd3",
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/guided/candidates/G-H_step04.pt": "96966a1429b63cb5e5c5b1d34fe8639df645d699ec6ee5741cbaabee5d3c1700",
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/demo_model/conditional-weights.ckpt": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+    "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/inversion/candidate_F.pt": "43567488e4ef00b5516baf298281233cd6ed5d1a636f70a40241c6fd245783f5"
+  },
+  "training_shots": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15
+  ],
+  "sealed_full_denominator": 18160.662364711367,
+  "sources": {
+    "42": {
+      "A": {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/baseline/A.pt",
+        "sha256": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+        "fields": {
+          "source": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "endpoint": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "raw": [
+            64,
+            64,
+            64
+          ],
+          "effective": [
+            64,
+            64,
+            64
+          ],
+          "vp": [
+            64,
+            64,
+            64
+          ]
+        }
+      },
+      "B30": {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/guided/candidates/G-H_step04.pt",
+        "sha256": "b2e30bfec1e7cc14f399b58b1c0e995cbae9028853e1017ebc8d13e8b0728dd3",
+        "fields": {
+          "source": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "endpoint": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "raw": [
+            64,
+            64,
+            64
+          ],
+          "effective": [
+            64,
+            64,
+            64
+          ],
+          "vp": [
+            64,
+            64,
+            64
+          ]
+        }
+      },
+      "model_hash": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+      "ema_entries": 411,
+      "model_hash_entries": 412,
+      "chosen": "G-H_step04"
+    },
+    "142": {
+      "A": {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/baseline/A.pt",
+        "sha256": "dedbcf92c9018d5b410e1c6b6e149e8b54c6acd957aab448b5fdcedd140e2fd3",
+        "fields": {
+          "source": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "endpoint": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "raw": [
+            64,
+            64,
+            64
+          ],
+          "effective": [
+            64,
+            64,
+            64
+          ],
+          "vp": [
+            64,
+            64,
+            64
+          ]
+        }
+      },
+      "B30": {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/optional_seed142/guided/candidates/G-H_step04.pt",
+        "sha256": "96966a1429b63cb5e5c5b1d34fe8639df645d699ec6ee5741cbaabee5d3c1700",
+        "fields": {
+          "source": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "endpoint": [
+            1,
+            15,
+            64,
+            64,
+            64
+          ],
+          "raw": [
+            64,
+            64,
+            64
+          ],
+          "effective": [
+            64,
+            64,
+            64
+          ],
+          "vp": [
+            64,
+            64,
+            64
+          ]
+        }
+      },
+      "model_hash": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+      "ema_entries": 411,
+      "model_hash_entries": 412,
+      "chosen": "G-H_step04"
+    }
+  },
+  "selected_fwi": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/inversion/candidate_F.pt"
+}

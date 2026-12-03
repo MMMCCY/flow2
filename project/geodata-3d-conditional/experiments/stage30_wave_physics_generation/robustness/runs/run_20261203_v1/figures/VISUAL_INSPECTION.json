@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "figure_manifest_sha256": "b00e56d187a42d955e0ee023af42eed24424ae24596d1045b8d831d065d8c47c",
+  "manual_full_plate_review_formats": [
+    "PNG",
+    "PDF"
+  ],
+  "reviewed": [
+    {
+      "file": "paper/R01_shot00",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R01_shot01",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R02_fine_scores",
+      "status": "PASS"
+    },
+    {
+      "file": "diagnostic/R02_increment_spectrum",
+      "status": "PASS"
+    },
+    {
+      "file": "diagnostic/R03_continuation",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R04_old_observations_X",
+      "status": "PASS"
+    },
+    {
+      "file": "diagnostic/R04_old_observations_X_errors",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R04_old_observations_Y",
+      "status": "PASS"
+    },
+    {
+      "file": "diagnostic/R04_old_observations_Y_errors",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R04_old_observations_Z",
+      "status": "PASS"
+    },
+    {
+      "file": "diagnostic/R04_old_observations_Z_errors",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R04_old_observations_profiles",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R05_seed42_history",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R05_seed42_continuation",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R05_seed42_targets",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R05_seed142_history",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R05_seed142_continuation",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R05_seed142_targets",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R06_seed42_B30_R1_errors",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R06_seed42_R1_geometry",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R06_seed142_B30_R1_errors",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R06_seed142_R1_geometry",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R06_seed42_contacts",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R06_seed142_contacts",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R07_acquisition_waveform",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R07_public_calibration_shot00",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R07_public_calibration_shot09",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R07_observed_train",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R07_observed_heldout",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R07_actual_wavefields",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R09_geology_scores",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R09_old_data_physical",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R09_seed42_strata",
+      "status": "PASS"
+    },
+    {
+      "file": "paper/R09_seed142_strata",
+      "status": "PASS"
+    }
+  ],
+  "notes_zh": [
+    "逐组查看原 PNG 和 PDF 栅格预览。速度图的物理坐标和色标一致，两源三维图视角与比例尺可读。",
+    "炮集保留近道掩码；R07 四个实际波场时刻共用振幅标度。弱幅波场保留原有对比度。",
+    "R06 的误差颜色范围按各图数据锁定，跨图比较需结合各自的数值色标。"
+  ]
+}

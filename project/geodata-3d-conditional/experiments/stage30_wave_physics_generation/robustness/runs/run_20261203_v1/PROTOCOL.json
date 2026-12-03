@@ -1,0 +1,179 @@
+{
+  "id": "stage30_r_v1",
+  "config": {
+    "id": "stage30_r_v1",
+    "seeds": [
+      42,
+      142
+    ],
+    "wall_clock_seconds": 43200,
+    "evaluation_reserve_seconds": 2700,
+    "r1_wall_clock_seconds": 10800,
+    "r0_wall_clock_seconds": 3600,
+    "resource_margin": 1.2,
+    "fwi_budget_fraction": 0.2,
+    "acceptance": {
+      "relative_decrease": 1e-06,
+      "absolute_decrease_near_zero": 1e-10,
+      "near_zero_objective": 0.0001,
+      "tie_relative": 1e-08,
+      "plateau_relative": 0.001,
+      "minimum_lr": 0.0001,
+      "lr_rejection_interval": 3,
+      "max_lr_halvings": 2,
+      "stop_rejection_count": 6,
+      "plateau_window": 8,
+      "historical_score_rtol": 1e-05
+    },
+    "r1": [
+      {
+        "id": "R1-a",
+        "attempts": 24,
+        "minimum": 8,
+        "lr": 0.01,
+        "temperature": 0.1,
+        "band": "F"
+      },
+      {
+        "id": "R1-b",
+        "attempts": 24,
+        "minimum": 8,
+        "lr": 0.008,
+        "temperature": 0.25,
+        "band": "F"
+      },
+      {
+        "id": "R1-c",
+        "attempts": 24,
+        "minimum": 8,
+        "lr": 0.004,
+        "temperature": 0.25,
+        "band": "F"
+      }
+    ],
+    "r1_fwi": [
+      {
+        "id": "F-a",
+        "attempts": 32,
+        "lr": 0.01
+      },
+      {
+        "id": "F-b",
+        "attempts": 32,
+        "lr": 0.005
+      }
+    ],
+    "r2": {
+      "fine_ratios": [
+        2,
+        3
+      ],
+      "bands": {
+        "L": [
+          0.5,
+          1,
+          2.5,
+          3
+        ],
+        "M": [
+          0.5,
+          1,
+          4,
+          5
+        ],
+        "H": [
+          0.5,
+          1,
+          6,
+          8
+        ]
+      },
+      "calibration_shots": [
+        0,
+        9
+      ],
+      "max_h_group_ratio": 0.2,
+      "max_individual_ratio": 0.35,
+      "noise_seed": 30032,
+      "noise_seed_namespace": 302,
+      "snr_db": 30.0,
+      "snr_tolerance_db": 0.01,
+      "temperature": 0.25,
+      "checkpoint_segments": [
+        16,
+        24,
+        32
+      ],
+      "source_agreement_max": 2e-07,
+      "model_mismatch_limit": 0.2,
+      "stages": [
+        {
+          "id": "R2-M",
+          "attempts": 8,
+          "minimum": 4,
+          "lr": 0.008,
+          "band": "M"
+        },
+        {
+          "id": "R2-H1",
+          "attempts": 24,
+          "minimum": 8,
+          "lr": 0.005,
+          "band": "H"
+        },
+        {
+          "id": "R2-H2",
+          "attempts": 16,
+          "minimum": 4,
+          "lr": 0.002,
+          "band": "H"
+        }
+      ],
+      "fwi_stages": [
+        {
+          "id": "M",
+          "attempts": 12,
+          "lr": 0.01
+        },
+        {
+          "id": "H",
+          "attempts": 20,
+          "lr": 0.005
+        }
+      ]
+    },
+    "evaluation": {
+      "depth_fraction_edges": [
+        0.0,
+        0.3333333333333333,
+        0.6666666666666666,
+        1.0
+      ],
+      "well_distance_edges_h": [
+        0,
+        4,
+        8,
+        16
+      ],
+      "ceiling": 0.98,
+      "common_miou_gain": 0.02,
+      "truth_miou_gain": 0.03,
+      "accuracy_max_drop": 0.005,
+      "structure_gain": 0.02,
+      "structure_max_drop": 0.02,
+      "assd_relative_gain": 0.1,
+      "assd_relative_max_increase": 0.1,
+      "heldout_relative_gain": 0.05
+    }
+  },
+  "parent": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2",
+  "task_document": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/stage30R_final.md",
+  "task_sha256": "20809ad43adeca84b7599168b73b900440bf8824d0eee8fc24443950b1306f71",
+  "config_sha256": "def92a1880cd461a969b9fa09ada11f1523c4aad30ca6bfd5b17eeb554ae45f7",
+  "parent_config_sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+  "git_head": "d4d3ac26017224776115329df933deb8627e1a64",
+  "branch": "main",
+  "remote": "origin\tssh://git@ssh.github.com:443/MMMCCY/flow2.git (fetch)\norigin\tssh://git@ssh.github.com:443/MMMCCY/flow2.git (push)",
+  "worktree": "?? project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/configs/stage30_r_v1.json\n?? project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/robustness/\n?? project/geodata-3d-conditional/scripts/stage30_r/\n?? stage30R_final.md",
+  "repository_instructions_sha256": "5e9ec23c42ac86759ec8ab0f6be2137537827e389dd2319c00ef439a5ce898c7"
+}

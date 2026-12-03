@@ -1,0 +1,154 @@
+{
+  "style": {
+    "id": "paper_v1",
+    "dpi": 600,
+    "single_width_mm": 85,
+    "double_width_mm": 180,
+    "font_candidates": [
+      "Arial",
+      "Liberation Sans",
+      "DejaVu Sans"
+    ],
+    "font_pt": 8,
+    "label_pt": 9,
+    "line_width_pt": 0.95,
+    "continuous_cmap": "viridis",
+    "difference_cmap": "RdBu_r",
+    "amplitude_cmap": "gray_r",
+    "well_color": "#12807c",
+    "methods": {
+      "True": [
+        "#242b35",
+        "-"
+      ],
+      "Observed": [
+        "#333740",
+        "-"
+      ],
+      "Initial": [
+        "#73808e",
+        "--"
+      ],
+      "FWI": [
+        "#b75d28",
+        "-."
+      ],
+      "Flow-only": [
+        "#3a719b",
+        "--"
+      ],
+      "Guided": [
+        "#168476",
+        "-"
+      ],
+      "Coarse": [
+        "#3a719b",
+        "-"
+      ],
+      "Fine": [
+        "#168476",
+        "--"
+      ],
+      "Noise": [
+        "#a36371",
+        ":"
+      ],
+      "Old FWI": [
+        "#45748b",
+        "--"
+      ],
+      "R1 FWI": [
+        "#9d4b37",
+        "-."
+      ],
+      "R2 FWI": [
+        "#137a69",
+        ":"
+      ],
+      "h": [
+        "#46566b",
+        "-"
+      ],
+      "h/2": [
+        "#b05e46",
+        "--"
+      ],
+      "h/3": [
+        "#19816e",
+        "-."
+      ],
+      "Independent": [
+        "#137a69",
+        "--"
+      ],
+      "Corrected": [
+        "#b05e46",
+        "-."
+      ],
+      "Calculated": [
+        "#326e96",
+        "--"
+      ]
+    },
+    "font": "Arial",
+    "category_colors": {
+      "-1": "#ffffff",
+      "0": "#6d4c41",
+      "1": "#8c1d40",
+      "2": "#08306b",
+      "3": "#2171b5",
+      "4": "#22a7c7",
+      "5": "#16b89a",
+      "6": "#63c74d",
+      "7": "#b8de29",
+      "8": "#f3e55b",
+      "9": "#f29e2e",
+      "10": "#e76818",
+      "11": "#d73027",
+      "12": "#b2182b",
+      "13": "#7b3294"
+    },
+    "palette_reference": "scripts/stage1/visualize_probability_guidance.py"
+  },
+  "preset": {
+    "id": "stage30_r_v1",
+    "seeds": [
+      42,
+      142
+    ],
+    "section_index_xyz": [
+      32,
+      32,
+      32
+    ],
+    "fixed_profiles_xy": [
+      [
+        32,
+        32
+      ],
+      [
+        16,
+        32
+      ],
+      [
+        32,
+        16
+      ]
+    ],
+    "gather_clip_percentile": 99.5,
+    "view": {
+      "direction": [
+        1.72,
+        -1.35,
+        1.38
+      ],
+      "parallel_scale_fraction": 0.86,
+      "cut_fraction": 0.5,
+      "viewport_px": [
+        1500,
+        1280
+      ],
+      "ambient": 0.54
+    }
+  }
+}
