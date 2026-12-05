@@ -64,13 +64,14 @@ class Flow:
         rng = torch.Generator(device="cpu").manual_seed(seed)
         return torch.randn(shape, generator=rng, dtype=torch.float32).to(self.device), {"seed": seed, "generator": "CPU torch.Generator"}
 
-    def solve(self, source, *, diagnostics=False):
+    def solve(self, source, *, diagnostics=False, state_callback=None):
         state, report = differentiable_flow_solve(
             self.model, source, self.conditioning, self.embedded, self.mask,
             n_steps=self.cfg["steps"], solver=self.cfg["solver"],
             use_gradient_checkpointing=self.cfg["gradient_checkpointing"],
             condition_values=self.values if diagnostics else None,
             collect_step_diagnostics=diagnostics,
+            state_callback=state_callback,
         )
         if not torch.isfinite(state).all():
             raise NumericalError("Nonfinite Flow endpoint")

@@ -1,0 +1,45 @@
+{
+  "parent": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2",
+  "robustness": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/robustness/runs/run_20261203_v1",
+  "flow_steps": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "flow_feature_channel": 0,
+  "new_seeds": [
+    2026,
+    2027
+  ],
+  "coarse_wave_shot": 0,
+  "coarse_wave_steps": [
+    600,
+    750,
+    900,
+    1050,
+    1200,
+    1350,
+    1500,
+    1650,
+    1800,
+    1950,
+    2100,
+    2250,
+    2400,
+    2550,
+    2700
+  ],
+  "receiver_plane_display_target_time_s": 3.2,
+  "wave_callback_frequency": 150,
+  "wave_same_operator_repeat_tolerance": {
+    "max_abs": 0.0,
+    "relative_l2": 0.0
+  },
+  "tolerance_basis": "Exact equality for unchanged operator, CUDA backend, inputs and sampling; Flow endpoint and velocity use historical Stage30 RUN_CONFIG acceptance.",
+  "gather_line": "X-directed receiver line nearest source Y, ties at lower Y, increasing X",
+  "gather_band": "Stage30 F, official DataBands; noisy synthetic observation, no AGC"
+}

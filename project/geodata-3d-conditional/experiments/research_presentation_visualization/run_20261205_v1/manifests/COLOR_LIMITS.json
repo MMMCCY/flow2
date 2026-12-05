@@ -1,0 +1,277 @@
+{
+  "F05_lithology_to_vp_3d": [
+    2500.0,
+    6500.0
+  ],
+  "F05_lithology_to_vp_sections": [
+    2500.0,
+    6500.0
+  ],
+  "F05_extended_physical_domain": [
+    2500.0,
+    6500.0
+  ],
+  "F08_guidance_trajectory_seed42_Vp": [
+    2500.0,
+    6500.0
+  ],
+  "F08_guidance_trajectory_seed142_Vp": [
+    2500.0,
+    6500.0
+  ],
+  "F11_fwi_velocity_comparison": [
+    2500.0,
+    6500.0
+  ],
+  "F11_dflow_velocity_comparison": [
+    2500.0,
+    6500.0
+  ],
+  "F11_fwi_vs_dflow": [
+    2500.0,
+    6500.0
+  ],
+  "F10_seed42_train_shot00_gathers": {
+    "vmin": -35.55190982818603,
+    "vmax": 35.55190982818603,
+    "raw_min": -100.4017105102539,
+    "raw_max": 49.665706634521484,
+    "clip_below_fraction": 0.0033966033966033966,
+    "clip_above_fraction": 0.001610889110889111,
+    "percentile": 99.5,
+    "finite_samples": 80080,
+    "extend": "both"
+  },
+  "F10_seed42_train_shot00_residuals": {
+    "vmin": -0.24190427660942082,
+    "vmax": 0.24190427660942082,
+    "raw_min": -0.4149625599384308,
+    "raw_max": 0.40139418840408325,
+    "clip_below_fraction": 0.002997002997002997,
+    "clip_above_fraction": 0.002014652014652015,
+    "percentile": 99.5,
+    "finite_samples": 60060,
+    "extend": "both"
+  },
+  "F10_seed42_train_shot00_presentation": {
+    "vmin": -35.55190982818603,
+    "vmax": 35.55190982818603,
+    "raw_min": -100.4017105102539,
+    "raw_max": 49.665706634521484,
+    "clip_below_fraction": 0.0033966033966033966,
+    "clip_above_fraction": 0.001610889110889111,
+    "percentile": 99.5,
+    "finite_samples": 80080,
+    "extend": "both"
+  },
+  "F10_seed42_heldout_shot01_gathers": {
+    "vmin": -35.02087514877317,
+    "vmax": 35.02087514877317,
+    "raw_min": -96.11515045166016,
+    "raw_max": 47.600730895996094,
+    "clip_below_fraction": 0.003246753246753247,
+    "clip_above_fraction": 0.0017607392607392608,
+    "percentile": 99.5,
+    "finite_samples": 80080,
+    "extend": "both"
+  },
+  "F10_seed42_heldout_shot01_residuals": {
+    "vmin": -0.28211739569902516,
+    "vmax": 0.28211739569902516,
+    "raw_min": -0.47196853160858154,
+    "raw_max": 0.44614362716674805,
+    "clip_below_fraction": 0.0024975024975024975,
+    "clip_above_fraction": 0.0025141525141525144,
+    "percentile": 99.5,
+    "finite_samples": 60060,
+    "extend": "both"
+  },
+  "F10_seed42_heldout_shot01_presentation": {
+    "vmin": -35.02087514877317,
+    "vmax": 35.02087514877317,
+    "raw_min": -96.11515045166016,
+    "raw_max": 47.600730895996094,
+    "clip_below_fraction": 0.003246753246753247,
+    "clip_above_fraction": 0.0017607392607392608,
+    "percentile": 99.5,
+    "finite_samples": 80080,
+    "extend": "both"
+  },
+  "F10_seed142_heldout_shot01_gathers": {
+    "vmin": -35.032166652679436,
+    "vmax": 35.032166652679436,
+    "raw_min": -96.12915802001953,
+    "raw_max": 47.614925384521484,
+    "clip_below_fraction": 0.003246753246753247,
+    "clip_above_fraction": 0.0017607392607392608,
+    "percentile": 99.5,
+    "finite_samples": 80080,
+    "extend": "both"
+  },
+  "F10_seed142_heldout_shot01_residuals": {
+    "vmin": -0.2528671121597293,
+    "vmax": 0.2528671121597293,
+    "raw_min": -0.4089990258216858,
+    "raw_max": 0.5894457101821899,
+    "clip_below_fraction": 0.0024142524142524145,
+    "clip_above_fraction": 0.0025974025974025974,
+    "percentile": 99.5,
+    "finite_samples": 60060,
+    "extend": "both"
+  },
+  "F07_wavefield_h_div_3_sequence": {
+    "vmin": -11.937840662002536,
+    "vmax": 11.937840662002536,
+    "raw_min": -2275.72607421875,
+    "raw_max": 29.86012077331543,
+    "clip_below_fraction": 0.0014390399320305862,
+    "clip_above_fraction": 0.0035630841121495325,
+    "percentile": 99.5,
+    "finite_samples": 188320,
+    "extend": "both"
+  },
+  "F07_wavefield_h_sequence": {
+    "vmin": -20.86708723068237,
+    "vmax": 20.86708723068237,
+    "raw_min": -753.5324096679688,
+    "raw_max": 148.0039520263672,
+    "clip_below_fraction": 0.0033783783783783786,
+    "clip_above_fraction": 0.0016422672672672673,
+    "percentile": 99.5,
+    "finite_samples": 21312,
+    "extend": "both"
+  },
+  "F07_wavefield_h_overlay": {
+    "vmin": -20.86708723068237,
+    "vmax": 20.86708723068237,
+    "raw_min": -753.5324096679688,
+    "raw_max": 148.0039520263672,
+    "clip_below_fraction": 0.0033783783783783786,
+    "clip_above_fraction": 0.0016422672672672673,
+    "percentile": 99.5,
+    "finite_samples": 21312,
+    "extend": "both"
+  },
+  "F07_wavefield_h_3d": {
+    "vmin": -19.463761663436934,
+    "vmax": 19.463761663436934,
+    "raw_min": -753.5324096679688,
+    "raw_max": 148.0039520263672,
+    "clip_below_fraction": 0.0027304292929292927,
+    "clip_above_fraction": 0.0022727272727272726,
+    "percentile": 99.5,
+    "finite_samples": 63360,
+    "extend": "both"
+  },
+  "F07_wavefield_h_shot_gather": {
+    "vmin": -36.24300798416136,
+    "vmax": 36.24300798416136,
+    "raw_min": -105.48402404785156,
+    "raw_max": 49.21488571166992,
+    "clip_below_fraction": 0.0034965034965034965,
+    "clip_above_fraction": 0.0015484515484515485,
+    "percentile": 99.5,
+    "finite_samples": 20020,
+    "extend": "both"
+  },
+  "F12_observed_poststack": {
+    "vmin": -0.11642165521854736,
+    "vmax": 0.11642165521854736,
+    "raw_min": -0.17667159064046659,
+    "raw_max": 0.18181795585345556,
+    "clip_below_fraction": 0.0033984375,
+    "clip_above_fraction": 0.0008203125,
+    "percentile": 99.5,
+    "finite_samples": 25600,
+    "extend": "both"
+  },
+  "F12_frontend_impedance": {
+    "vmin": 0.0004165,
+    "vmax": 19.5,
+    "raw_min": 0.0004165,
+    "raw_max": 19.5,
+    "clip_below_fraction": 0.0,
+    "clip_above_fraction": 0.0,
+    "percentile": 100.0,
+    "finite_samples": 524288,
+    "extend": "neither"
+  },
+  "F12_final_flow_impedance": {
+    "vmin": 0.0004165,
+    "vmax": 19.5,
+    "raw_min": 0.0004165,
+    "raw_max": 19.5,
+    "clip_below_fraction": 0.0,
+    "clip_above_fraction": 0.0,
+    "percentile": 100.0,
+    "finite_samples": 786432,
+    "extend": "neither"
+  },
+  "F03_flow_trajectory_features": [
+    -2.0915238404273997,
+    2.0915238404273997
+  ],
+  "F08_R1_continuation_seed42_Vp": [
+    2500.0,
+    6500.0
+  ],
+  "F08_R1_continuation_seed142_Vp": [
+    2500.0,
+    6500.0
+  ],
+  "F10_seed42_train_shot00_receiver_plane": {
+    "vmin": -2.909250603914261,
+    "vmax": 2.909250603914261,
+    "raw_min": -2.61759352684021,
+    "raw_max": 3.0584545135498047,
+    "clip_below_fraction": 0.0,
+    "clip_above_fraction": 0.005113636363636364,
+    "percentile": 99.5,
+    "finite_samples": 1760,
+    "extend": "max"
+  },
+  "F10_seed42_heldout_shot01_receiver_plane": {
+    "vmin": -2.867212748527527,
+    "vmax": 2.867212748527527,
+    "raw_min": -2.5321836471557617,
+    "raw_max": 3.1025543212890625,
+    "clip_below_fraction": 0.0,
+    "clip_above_fraction": 0.005113636363636364,
+    "percentile": 99.5,
+    "finite_samples": 1760,
+    "extend": "max"
+  },
+  "F10_seed142_heldout_shot01_receiver_plane": {
+    "vmin": -2.832288092374801,
+    "vmax": 2.832288092374801,
+    "raw_min": -2.585756540298462,
+    "raw_max": 2.863912343978882,
+    "clip_below_fraction": 0.0,
+    "clip_above_fraction": 0.005113636363636364,
+    "percentile": 99.5,
+    "finite_samples": 1760,
+    "extend": "max"
+  },
+  "F07_wavefield_h_div_3_3d": {
+    "vmin": -8.529330167770395,
+    "vmax": 8.529330167770395,
+    "raw_min": -2275.72607421875,
+    "raw_max": 29.86012077331543,
+    "clip_below_fraction": 0.0020560033153276744,
+    "clip_above_fraction": 0.0029455686072765727,
+    "percentile": 99.5,
+    "finite_samples": 559824,
+    "extend": "both"
+  },
+  "F07_wavefield_h_late": {
+    "vmin": -0.4261592909693717,
+    "vmax": 0.4261592909693717,
+    "raw_min": -0.6607428193092346,
+    "raw_max": 0.6132559776306152,
+    "clip_below_fraction": 0.004598348348348348,
+    "clip_above_fraction": 0.0004222972972972973,
+    "percentile": 99.5,
+    "finite_samples": 21312,
+    "extend": "both"
+  }
+}

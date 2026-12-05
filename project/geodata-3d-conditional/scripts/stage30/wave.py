@@ -147,18 +147,20 @@ class Acoustic:
         self.last_info = None
         self.calls = 0
 
-    def forward(self, vp, shot, *, final_field=False):
+    def forward(self, vp, shot, *, final_field=False, callback=None, callback_frequency=1):
         import deepwave
 
         s, cfg = self.settings, self.config
         velocity = extended_velocity(vp, s["top_cover"], s["edge_padding"], s["bottom_padding"], self.cover)
         self.calls += 1
+        capture = {} if callback is None else {"forward_callback": callback, "callback_frequency": callback_frequency}
         output = deepwave.scalar(
             velocity, s["spacing_xyz"][::-1], s["solver_dt_s"], source_amplitudes=self.source,
             source_locations=self.source_locations[shot:shot + 1], receiver_locations=self.receiver_locations,
             accuracy=cfg["space_accuracy_order"], pml_width=cfg["pml_width_cells_each_face"],
             pml_freq=cfg["pml_freq_hz"], max_vel=cfg["max_vel_m_s"], model_gradient_sampling_interval=1,
             storage_mode="device" if vp.requires_grad else "none", storage_compression=False, backend="compiled",
+            **capture,
         )
         self.last_info = output.info
         if output.info.step_ratio != 1 or output.info.backend != "compiled":

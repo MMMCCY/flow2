@@ -1,0 +1,70 @@
+# 缺失、身份限制与未完成项
+
+- Stage30 非最终选中的中间候选和 R1 代表候选缺少逐文件历史哈希时保留 SAVED_UNVERIFIED。
+- 原 h 网格 R1 留出炮来自历史 R1 评价导出。训练炮同时有模型封印预测可核对，原 A/B30 留出炮可与 Stage30 独立记录核对。
+- F01 使用五个历史基准真值，训练集成员身份无可用注册依据。
+- R2 正式优化仍是 PARTIAL_RESOURCE_LIMIT。其历史 h/3 参考波场可单独用于展示。
+- Stage28 Strength 的历史缺失项沿用原 MISSING_ASSETS.md。F12 使用 Stage28 Selective 主案例。
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/PREDICTIONS_FROZEN.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/142/A/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/142/A/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/142/Stage28/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/142/Stage28/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/142/Strong/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/142/Strong/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/142/Strong-prior/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/142/Strong-prior/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/242/A/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/242/A/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/242/Stage28/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/242/Stage28/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/242/Strong/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/242/Strong/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/242/Strong-prior/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/242/Strong-prior/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/42/Stage28/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/42/Stage28/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/42/Strong/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/42/Strong/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/42/Strong-prior/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/predictions/42/Strong-prior/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case02/historical prior_exact (no registered file)
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/142/Stage28/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/142/Stage28/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/142/Strong/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/142/Strong/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/142/Strong-prior/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/142/Strong-prior/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/242/Stage28/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/242/Stage28/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/242/Strong/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/242/Strong/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/242/Strong-prior/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/242/Strong-prior/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/42/Stage28/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/42/Stage28/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/42/Strong/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/42/Strong/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/42/Strong-prior/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/predictions/42/Strong-prior/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/fullgeo_case03/historical prior_exact (no registered file)
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/142/A/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/142/A/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/142/Stage28/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/142/Stage28/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/142/Strong/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/142/Strong/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/142/Strong-prior/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/142/Strong-prior/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/242/A/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/242/A/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/242/Stage28/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/242/Stage28/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/242/Strong/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/242/Strong/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/242/Strong-prior/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/242/Strong-prior/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/42/Strong/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/42/Strong/receipt.json
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/42/Strong-prior/labels.pt
+- MISSING · /home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage28_strength/run_20261111_v1/laccolith/predictions/42/Strong-prior/receipt.json

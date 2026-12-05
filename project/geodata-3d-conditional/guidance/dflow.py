@@ -116,12 +116,15 @@ def differentiable_flow_solve(
     use_gradient_checkpointing: bool = True,
     condition_values: torch.Tensor | None = None,
     collect_step_diagnostics: bool = False,
+    state_callback=None,
 ) -> tuple[torch.Tensor, dict[str, object]]:
     """Integrate the authoritative projected midpoint-grid fixed Euler Flow.
 
     No ``torch.no_grad`` context is used around ``model.net``.  Freezing model
     parameters removes weight gradients while preserving the full derivative
     of every velocity evaluation with respect to the evolving state.
+    An optional observer receives the projected state index and a detached
+    view at k=0 and after each update. Observers must not mutate it.
     """
     if solver not in DFLOW_SOLVERS:
         raise ValueError(f"solver must be one of {DFLOW_SOLVERS}")
@@ -152,6 +155,8 @@ def differentiable_flow_solve(
         raise ValueError("conditioning must broadcast to the full state shape")
 
     dt = 1.0 / int(n_steps)
+    if state_callback is not None:
+        state_callback(0, state.detach())
     step_rows: list[dict[str, object]] = []
     for step in range(int(n_steps)):
         t_value = (step + 0.5) / int(n_steps)
@@ -204,6 +209,8 @@ def differentiable_flow_solve(
                 }
             )
         state = next_state
+        if state_callback is not None:
+            state_callback(step + 1, state.detach())
 
     decoded_violations: int | None = None
     if condition_values is not None:

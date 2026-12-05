@@ -1,0 +1,1034 @@
+{
+  "42/A": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "42/B30": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "42/R1": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "F05_xyz_and_extended_velocity": true,
+  "F06_survey_coordinates": {
+    "units": "m",
+    "source_ids_train": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15
+    ],
+    "source_ids_heldout": [
+      1,
+      7,
+      8,
+      14
+    ],
+    "receivers_per_shot": 441,
+    "plane_elevation_m": 883.8095238095239,
+    "solver_index_axes": "depth, Y, X",
+    "physical_axes": "X, Y, Z-up",
+    "checked_by": "Stage30.survey"
+  },
+  "42/G-L_step08": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "42/G-M_step06": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "42/G-M_step12": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "42/R1-a": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "42/R1-b": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "42/R1-c": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "F08_seed42": {
+    "timeline": [
+      {
+        "candidate": "A",
+        "display": "A",
+        "stage30_updates": 0,
+        "selected_stage30": false
+      },
+      {
+        "candidate": "G-L_step08",
+        "display": "G-L · 08",
+        "stage30_updates": 8,
+        "selected_stage30": false
+      },
+      {
+        "candidate": "G-M_step06",
+        "display": "G-M · 06",
+        "stage30_updates": 14,
+        "selected_stage30": false
+      },
+      {
+        "candidate": "G-M_step12",
+        "display": "G-M · 12",
+        "stage30_updates": 20,
+        "selected_stage30": false
+      },
+      {
+        "candidate": "G-H_step04",
+        "display": "B30",
+        "stage30_updates": 24,
+        "selected_stage30": true
+      },
+      {
+        "candidate": "R1-c",
+        "display": "R1",
+        "r1_added_attempts": 52,
+        "r1_added_acceptances": 33,
+        "selected_r1": true,
+        "cumulative_attempts": 76
+      }
+    ],
+    "continuation": [
+      {
+        "phase": "B30",
+        "cumulative_attempts": 24,
+        "r1_accepted": 0
+      },
+      {
+        "phase": "R1-a",
+        "phase_status": "CONSECUTIVE_REJECTIONS",
+        "cumulative_attempts": 32,
+        "r1_accepted": 1,
+        "selected": false
+      },
+      {
+        "phase": "R1-b",
+        "phase_status": "ATTEMPT_CAP",
+        "cumulative_attempts": 56,
+        "r1_accepted": 19,
+        "selected": false
+      },
+      {
+        "phase": "R1-c",
+        "phase_status": "CONSECUTIVE_REJECTIONS",
+        "cumulative_attempts": 76,
+        "r1_accepted": 33,
+        "selected": true
+      }
+    ]
+  },
+  "142/A": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "142/G-L_step08": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "142/G-M_step06": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 2,
+    "raw_effective_difference": 2,
+    "vp_lookup_exact": true
+  },
+  "142/G-M_step12": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 1,
+    "raw_effective_difference": 1,
+    "vp_lookup_exact": true
+  },
+  "142/B30": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "142/R1": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 1,
+    "raw_effective_difference": 1,
+    "vp_lookup_exact": true
+  },
+  "142/R1-a": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "142/R1-b": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "142/R1-c": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 1,
+    "raw_effective_difference": 1,
+    "vp_lookup_exact": true
+  },
+  "F08_seed142": {
+    "timeline": [
+      {
+        "candidate": "A",
+        "display": "A",
+        "stage30_updates": 0,
+        "selected_stage30": false
+      },
+      {
+        "candidate": "G-L_step08",
+        "display": "G-L · 08",
+        "stage30_updates": 8,
+        "selected_stage30": false
+      },
+      {
+        "candidate": "G-M_step06",
+        "display": "G-M · 06",
+        "stage30_updates": 14,
+        "selected_stage30": false
+      },
+      {
+        "candidate": "G-M_step12",
+        "display": "G-M · 12",
+        "stage30_updates": 20,
+        "selected_stage30": false
+      },
+      {
+        "candidate": "G-H_step04",
+        "display": "B30",
+        "stage30_updates": 24,
+        "selected_stage30": true
+      },
+      {
+        "candidate": "R1-c",
+        "display": "R1",
+        "r1_added_attempts": 72,
+        "r1_added_acceptances": 69,
+        "selected_r1": true,
+        "cumulative_attempts": 96
+      }
+    ],
+    "continuation": [
+      {
+        "phase": "B30",
+        "cumulative_attempts": 24,
+        "r1_accepted": 0
+      },
+      {
+        "phase": "R1-a",
+        "phase_status": "ATTEMPT_CAP",
+        "cumulative_attempts": 48,
+        "r1_accepted": 24,
+        "selected": false
+      },
+      {
+        "phase": "R1-b",
+        "phase_status": "ATTEMPT_CAP",
+        "cumulative_attempts": 72,
+        "r1_accepted": 48,
+        "selected": false
+      },
+      {
+        "phase": "R1-c",
+        "phase_status": "ATTEMPT_CAP",
+        "cumulative_attempts": 96,
+        "r1_accepted": 69,
+        "selected": true
+      }
+    ]
+  },
+  "F02_conditions": {
+    "well_count": 8,
+    "air_condition_voxels": 81920,
+    "surface_rock_conditions_off_well": 4088,
+    "unknown_underground_voxels": 175784
+  },
+  "F10_seed42_train_shot00": {
+    "seed": 42,
+    "split": "train",
+    "shot_id": 0,
+    "band": "F",
+    "band_corners_hz": [
+      0.5,
+      1,
+      4,
+      5
+    ],
+    "observation_matches_original_seal": true,
+    "prediction_checks": "Stage30 h archive and sealed train/held-out records",
+    "valid_receivers": 440,
+    "full_shot_relative_l2_vs_noisy_F": {
+      "A": 0.02164789321323354,
+      "B30": 0.004837519849248642,
+      "R1": 0.0023966126908701625
+    }
+  },
+  "F10_seed42_heldout_shot01": {
+    "seed": 42,
+    "split": "heldout",
+    "shot_id": 1,
+    "band": "F",
+    "band_corners_hz": [
+      0.5,
+      1,
+      4,
+      5
+    ],
+    "observation_matches_original_seal": true,
+    "prediction_checks": "Stage30 h archive and sealed train/held-out records",
+    "valid_receivers": 440,
+    "full_shot_relative_l2_vs_noisy_F": {
+      "A": 0.02453665656657432,
+      "B30": 0.005086569078457603,
+      "R1": 0.0028122639630284783
+    }
+  },
+  "F10_seed142_heldout_shot01": {
+    "seed": 142,
+    "split": "heldout",
+    "shot_id": 1,
+    "band": "F",
+    "band_corners_hz": [
+      0.5,
+      1,
+      4,
+      5
+    ],
+    "observation_matches_original_seal": true,
+    "prediction_checks": "Stage30 h archive and sealed train/held-out records",
+    "valid_receivers": 440,
+    "full_shot_relative_l2_vs_noisy_F": {
+      "A": 0.022007230814662306,
+      "B30": 0.010199205275839627,
+      "R1": 0.002815490156050584
+    }
+  },
+  "F07_h_div_3": {
+    "archived": true,
+    "source_xyz_m": [
+      -1432.3809523809525,
+      -1432.3809523809525,
+      883.8095238095234
+    ],
+    "solver_dt_s": 0.0008888888888888889,
+    "shape_depth_y_x": [
+      220,
+      214,
+      214
+    ]
+  },
+  "wavefield_h": {
+    "inputs": [
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/RUN_CONFIG.json",
+        "source_experiment": "Stage30",
+        "sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "bytes": 11999,
+        "expected_sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/private/observations.npz",
+        "source_experiment": "Stage30",
+        "sha256": "c24e06dfe1a6f437ee56e4623c4dbfb4357d63976803ab125a51b675ff098709",
+        "bytes": 110074724,
+        "expected_sha256": "c24e06dfe1a6f437ee56e4623c4dbfb4357d63976803ab125a51b675ff098709",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/private/truth.npz",
+        "source_experiment": "Stage30",
+        "sha256": "418bc10456b93e0c3b1c39baebfc26c10a99373bfc9538a8db28242473c38aaf",
+        "bytes": 13122,
+        "expected_sha256": "418bc10456b93e0c3b1c39baebfc26c10a99373bfc9538a8db28242473c38aaf",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/survey.json",
+        "source_experiment": "Stage30",
+        "sha256": "7234d0b411870229a7c759a93afc5d2896b46a95455a891b6e6f294af52134fe",
+        "bytes": 1216,
+        "expected_sha256": "7234d0b411870229a7c759a93afc5d2896b46a95455a891b6e6f294af52134fe",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/survey.npz",
+        "source_experiment": "Stage30",
+        "sha256": "4362f2ea82a203b732ba1c3672d623272bcaf99a60e272d0a268205ad9f8957c",
+        "bytes": 596483,
+        "expected_sha256": "4362f2ea82a203b732ba1c3672d623272bcaf99a60e272d0a268205ad9f8957c",
+        "status": "SAVED_VERIFIED"
+      }
+    ],
+    "callback_vs_no_callback": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0
+    },
+    "callback_vs_archived_clean": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0
+    },
+    "config": {
+      "engine": "Deepwave compiled CUDA 3D scalar",
+      "solver_axes": [
+        "depth",
+        "Y",
+        "X"
+      ],
+      "space_accuracy_order": 8,
+      "max_vel_m_s": 6500,
+      "pml_freq_hz": 3,
+      "pml_width_cells_each_face": 16,
+      "min_top_cover_cells": 6,
+      "lateral_extension_cells_each_face": 4,
+      "bottom_extension_cells": 4,
+      "min_points_per_shortest_wavelength": 8,
+      "dt_record_s": 0.008,
+      "nominal_duration_s": 8,
+      "nominal_record_samples": 1001,
+      "dt_solver_rule": "dt_record/k using the smallest positive integer k satisfying the CFL limit with 10% margin; verify internal step_ratio=1",
+      "model_gradient_sampling_interval": 1,
+      "wave_dtype": "float32",
+      "preferred_model_gradient_storage": "device",
+      "storage_compression": false,
+      "wavelet": {
+        "half_cosine_corner_frequencies_hz": [
+          0.5,
+          1,
+          4,
+          5
+        ],
+        "nominal_delay_s": 2,
+        "nominal_end_taper_s": 0.25,
+        "peak_amplitude": 1
+      }
+    },
+    "survey": {
+      "fft_n": 65536,
+      "duration_s": 8,
+      "solver_dt_s": 0.0026666666666666666,
+      "nt_solver": 3001,
+      "delay_s": 2,
+      "end_taper_s": 0.25,
+      "peak_amplitude": 1.0,
+      "significant_frequency_hz": 4.9381256103515625,
+      "frequency_0p1_percent_hz": 5.7163238525390625,
+      "grid_frequency_limit_hz": 5.126953125,
+      "points_per_wavelength": 8.30590961761298,
+      "energy_fraction_above_grid_limit": 6.201135941194992e-07,
+      "accepted": true,
+      "record_dt_s": 0.008,
+      "stride": 3,
+      "cfl_limit_s": 0.0032483883277482236,
+      "internal_step_ratio": 1,
+      "train_shots": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15
+      ],
+      "train_groups": [
+        [
+          0,
+          4,
+          9,
+          12
+        ],
+        [
+          2,
+          5,
+          10,
+          13
+        ],
+        [
+          3,
+          6,
+          11,
+          15
+        ]
+      ],
+      "top_cover": 6,
+      "edge_padding": 4,
+      "bottom_padding": 4,
+      "plane_z_m": 883.8095238095239,
+      "plane_depth_index": 23,
+      "expected_conservative_travel_plus_delay_s": 6.647038183393158,
+      "origin_xyz": [
+        -1920.0,
+        -1920.0,
+        -1920.0
+      ],
+      "spacing_xyz": [
+        60.95238095238095,
+        60.95238095238095,
+        60.95238095238095
+      ],
+      "pml_width_cells": 16,
+      "record_count": 1001
+    },
+    "shot": 0,
+    "units": "Deepwave scalar code units",
+    "field_axes": "time, depth, Y, X",
+    "callback_view": "inner, expanded velocity domain, no PML",
+    "forward_calls": 2,
+    "resources": {
+      "elapsed_s": 0.7761670799809508,
+      "peak_allocated_bytes": 80030720,
+      "peak_reserved_bytes": 109051904,
+      "device": "NVIDIA GeForce RTX 4090 D"
+    },
+    "passed": true,
+    "sha256": "b1ca5f469d38f544b265aab23590574f7f62e337a1bfaee3008fb8675a9d1b85",
+    "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/research_presentation_visualization/run_20261205_v1/derived/wavefield_h.npz"
+  },
+  "Flow k=0": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 11807,
+    "raw_effective_difference": 11807,
+    "vp_lookup_exact": true
+  },
+  "Flow k=4": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 12056,
+    "raw_effective_difference": 12056,
+    "vp_lookup_exact": true
+  },
+  "Flow k=8": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 12299,
+    "raw_effective_difference": 12299,
+    "vp_lookup_exact": true
+  },
+  "Flow k=12": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 12296,
+    "raw_effective_difference": 12296,
+    "vp_lookup_exact": true
+  },
+  "Flow k=16": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 11741,
+    "raw_effective_difference": 11741,
+    "vp_lookup_exact": true
+  },
+  "Flow k=24": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 3296,
+    "raw_effective_difference": 3296,
+    "vp_lookup_exact": true
+  },
+  "Flow k=32": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 0,
+    "raw_effective_difference": 0,
+    "vp_lookup_exact": true
+  },
+  "flow_trajectory": {
+    "inputs": [
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/demo_model/conditional-weights.ckpt",
+        "source_experiment": "Stage30",
+        "sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+        "bytes": 849415038,
+        "expected_sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage25_laccolith_shape/run_20261019_v3/source/seed42.pt",
+        "source_experiment": "Stage30",
+        "sha256": "cb210b3b23c73670822bdd1e30a51bf78054f75932e5a04bde6c48f18457717a",
+        "bytes": 15730146,
+        "expected_sha256": "cb210b3b23c73670822bdd1e30a51bf78054f75932e5a04bde6c48f18457717a",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/RUN_CONFIG.json",
+        "source_experiment": "Stage30",
+        "sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "bytes": 11999,
+        "expected_sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/baseline/A.pt",
+        "source_experiment": "Stage30",
+        "sha256": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+        "bytes": 36702617,
+        "expected_sha256": "1e5ce7b7ee46e60f4016bfe3f506c261ddba9fcddb907343d12cb487a1cab165",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/baseline/BASELINE_SEALED.json",
+        "source_experiment": "Stage30",
+        "sha256": "bf521b47e45741305a69db298b99ba622b9a262c87a97d71b9dba26161a1c1e9",
+        "bytes": 96657,
+        "status": "SAVED_UNVERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/manifests/INPUTS_PUBLIC.json",
+        "source_experiment": "Stage30",
+        "sha256": "a714c395ac4272b7b18cf9ec9eaad0109b702525d0f9b99bf1fee275fed20ae4",
+        "bytes": 357,
+        "status": "SAVED_UNVERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/conditions.npz",
+        "source_experiment": "Stage30",
+        "sha256": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "bytes": 5470,
+        "expected_sha256": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "status": "SAVED_VERIFIED"
+      }
+    ],
+    "endpoint_error": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0
+    },
+    "vp_error": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0
+    },
+    "label_agreement": {
+      "raw": 1.0,
+      "effective": 1.0
+    },
+    "state_axes": "time, B, E, X, Y, Z",
+    "projected_steps": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      24,
+      32
+    ],
+    "stage_checks": {
+      "k=0": {
+        "raw_violations": 0,
+        "effective_violations": 0,
+        "raw_air_in_S": 11807,
+        "raw_effective_difference": 11807,
+        "vp_lookup_exact": true
+      },
+      "k=4": {
+        "raw_violations": 0,
+        "effective_violations": 0,
+        "raw_air_in_S": 12056,
+        "raw_effective_difference": 12056,
+        "vp_lookup_exact": true
+      },
+      "k=8": {
+        "raw_violations": 0,
+        "effective_violations": 0,
+        "raw_air_in_S": 12299,
+        "raw_effective_difference": 12299,
+        "vp_lookup_exact": true
+      },
+      "k=12": {
+        "raw_violations": 0,
+        "effective_violations": 0,
+        "raw_air_in_S": 12296,
+        "raw_effective_difference": 12296,
+        "vp_lookup_exact": true
+      },
+      "k=16": {
+        "raw_violations": 0,
+        "effective_violations": 0,
+        "raw_air_in_S": 11741,
+        "raw_effective_difference": 11741,
+        "vp_lookup_exact": true
+      },
+      "k=24": {
+        "raw_violations": 0,
+        "effective_violations": 0,
+        "raw_air_in_S": 3296,
+        "raw_effective_difference": 3296,
+        "vp_lookup_exact": true
+      },
+      "k=32": {
+        "raw_violations": 0,
+        "effective_violations": 0,
+        "raw_air_in_S": 0,
+        "raw_effective_difference": 0,
+        "vp_lookup_exact": true
+      }
+    },
+    "state_time": "k/N",
+    "velocity_evaluation_time": "(k+0.5)/N",
+    "seed": 42,
+    "flow": {
+      "steps": 32,
+      "solver": "fixed_euler",
+      "integrator_semantics": "fixed_euler_midpoint_v1",
+      "gradient_checkpointing": true,
+      "weight_policy": "ema",
+      "embedding_channels": 15,
+      "dtype": "float32",
+      "tf32": false,
+      "autocast": false,
+      "primary_source_seed": 42,
+      "optional_source_seed": 142,
+      "source_optimizer": "Adam",
+      "source_regularization_weight": 0.01,
+      "max_free_source_rms_displacement": 0.35,
+      "hard_candidate_relative_tie_tolerance": 1e-08,
+      "stages": [
+        {
+          "name": "G-L",
+          "band": "L",
+          "decode": "soft",
+          "temperature": 0.12,
+          "learning_rate": 0.02,
+          "updates": 8,
+          "minimum_updates": 3
+        },
+        {
+          "name": "G-M",
+          "band": "F",
+          "decode": "soft",
+          "temperature": 0.1,
+          "learning_rate": 0.02,
+          "updates": 12,
+          "minimum_updates": 3
+        },
+        {
+          "name": "G-H",
+          "band": "F",
+          "decode": "hard_ste",
+          "temperature": 0.1,
+          "learning_rate": 0.01,
+          "updates": 4,
+          "minimum_updates": 1
+        }
+      ]
+    },
+    "weight_sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+    "checkpoint_weight_policy": "ema",
+    "model_state_before": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+    "model_state_after": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+    "nfe": 32,
+    "resources": {
+      "elapsed_s": 21.900926554983016,
+      "peak_allocated_bytes": 1708723200,
+      "peak_reserved_bytes": 1801453568,
+      "device": "NVIDIA GeForce RTX 4090 D"
+    },
+    "passed": true,
+    "sha256": "a55aaaa4e32b72ac526d9a7d373a4eb6d9c50547f557cfb786c22d46f65ef0b2",
+    "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/research_presentation_visualization/run_20261205_v1/derived/flow_trajectory.npz"
+  },
+  "realization 2026": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 2,
+    "raw_effective_difference": 2,
+    "vp_lookup_exact": true
+  },
+  "realization_seed2026": {
+    "inputs": [
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/demo_model/conditional-weights.ckpt",
+        "source_experiment": "Stage30",
+        "sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+        "bytes": 849415038,
+        "expected_sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/RUN_CONFIG.json",
+        "source_experiment": "Stage30",
+        "sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "bytes": 11999,
+        "expected_sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/baseline/BASELINE_SEALED.json",
+        "source_experiment": "Stage30",
+        "sha256": "bf521b47e45741305a69db298b99ba622b9a262c87a97d71b9dba26161a1c1e9",
+        "bytes": 96657,
+        "status": "SAVED_UNVERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/manifests/INPUTS_PUBLIC.json",
+        "source_experiment": "Stage30",
+        "sha256": "a714c395ac4272b7b18cf9ec9eaad0109b702525d0f9b99bf1fee275fed20ae4",
+        "bytes": 357,
+        "status": "SAVED_UNVERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/conditions.npz",
+        "source_experiment": "Stage30",
+        "sha256": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "bytes": 5470,
+        "expected_sha256": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "status": "SAVED_VERIFIED"
+      }
+    ],
+    "source": {
+      "seed": 2026,
+      "generator": "CPU torch.Generator"
+    },
+    "checks": {
+      "raw_violations": 0,
+      "effective_violations": 0,
+      "raw_air_in_S": 2,
+      "raw_effective_difference": 2,
+      "vp_lookup_exact": true
+    },
+    "seed": 2026,
+    "flow": {
+      "steps": 32,
+      "solver": "fixed_euler",
+      "integrator_semantics": "fixed_euler_midpoint_v1",
+      "gradient_checkpointing": true,
+      "weight_policy": "ema",
+      "embedding_channels": 15,
+      "dtype": "float32",
+      "tf32": false,
+      "autocast": false,
+      "primary_source_seed": 42,
+      "optional_source_seed": 142,
+      "source_optimizer": "Adam",
+      "source_regularization_weight": 0.01,
+      "max_free_source_rms_displacement": 0.35,
+      "hard_candidate_relative_tie_tolerance": 1e-08,
+      "stages": [
+        {
+          "name": "G-L",
+          "band": "L",
+          "decode": "soft",
+          "temperature": 0.12,
+          "learning_rate": 0.02,
+          "updates": 8,
+          "minimum_updates": 3
+        },
+        {
+          "name": "G-M",
+          "band": "F",
+          "decode": "soft",
+          "temperature": 0.1,
+          "learning_rate": 0.02,
+          "updates": 12,
+          "minimum_updates": 3
+        },
+        {
+          "name": "G-H",
+          "band": "F",
+          "decode": "hard_ste",
+          "temperature": 0.1,
+          "learning_rate": 0.01,
+          "updates": 4,
+          "minimum_updates": 1
+        }
+      ]
+    },
+    "weight_sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+    "checkpoint_weight_policy": "ema",
+    "model_state_before": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+    "model_state_after": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+    "nfe": 32,
+    "resources": {
+      "elapsed_s": 21.438512555032503,
+      "peak_allocated_bytes": 1708723200,
+      "peak_reserved_bytes": 1801453568,
+      "device": "NVIDIA GeForce RTX 4090 D"
+    },
+    "passed": true,
+    "sha256": "ae02cff812343f8f97aeb20758c649892411e2271631f6a9383edd03e20c2ee5",
+    "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/research_presentation_visualization/run_20261205_v1/derived/realization_seed2026.npz"
+  },
+  "realization 2027": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 1,
+    "raw_effective_difference": 1,
+    "vp_lookup_exact": true
+  },
+  "realization_seed2027": {
+    "inputs": [
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/demo_model/conditional-weights.ckpt",
+        "source_experiment": "Stage30",
+        "sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+        "bytes": 849415038,
+        "expected_sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/RUN_CONFIG.json",
+        "source_experiment": "Stage30",
+        "sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "bytes": 11999,
+        "expected_sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+        "status": "SAVED_VERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/baseline/BASELINE_SEALED.json",
+        "source_experiment": "Stage30",
+        "sha256": "bf521b47e45741305a69db298b99ba622b9a262c87a97d71b9dba26161a1c1e9",
+        "bytes": 96657,
+        "status": "SAVED_UNVERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/manifests/INPUTS_PUBLIC.json",
+        "source_experiment": "Stage30",
+        "sha256": "a714c395ac4272b7b18cf9ec9eaad0109b702525d0f9b99bf1fee275fed20ae4",
+        "bytes": 357,
+        "status": "SAVED_UNVERIFIED"
+      },
+      {
+        "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/conditions.npz",
+        "source_experiment": "Stage30",
+        "sha256": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "bytes": 5470,
+        "expected_sha256": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+        "status": "SAVED_VERIFIED"
+      }
+    ],
+    "source": {
+      "seed": 2027,
+      "generator": "CPU torch.Generator"
+    },
+    "checks": {
+      "raw_violations": 0,
+      "effective_violations": 0,
+      "raw_air_in_S": 1,
+      "raw_effective_difference": 1,
+      "vp_lookup_exact": true
+    },
+    "seed": 2027,
+    "flow": {
+      "steps": 32,
+      "solver": "fixed_euler",
+      "integrator_semantics": "fixed_euler_midpoint_v1",
+      "gradient_checkpointing": true,
+      "weight_policy": "ema",
+      "embedding_channels": 15,
+      "dtype": "float32",
+      "tf32": false,
+      "autocast": false,
+      "primary_source_seed": 42,
+      "optional_source_seed": 142,
+      "source_optimizer": "Adam",
+      "source_regularization_weight": 0.01,
+      "max_free_source_rms_displacement": 0.35,
+      "hard_candidate_relative_tie_tolerance": 1e-08,
+      "stages": [
+        {
+          "name": "G-L",
+          "band": "L",
+          "decode": "soft",
+          "temperature": 0.12,
+          "learning_rate": 0.02,
+          "updates": 8,
+          "minimum_updates": 3
+        },
+        {
+          "name": "G-M",
+          "band": "F",
+          "decode": "soft",
+          "temperature": 0.1,
+          "learning_rate": 0.02,
+          "updates": 12,
+          "minimum_updates": 3
+        },
+        {
+          "name": "G-H",
+          "band": "F",
+          "decode": "hard_ste",
+          "temperature": 0.1,
+          "learning_rate": 0.01,
+          "updates": 4,
+          "minimum_updates": 1
+        }
+      ]
+    },
+    "weight_sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+    "checkpoint_weight_policy": "ema",
+    "model_state_before": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+    "model_state_after": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+    "nfe": 32,
+    "resources": {
+      "elapsed_s": 10.155186119955033,
+      "peak_allocated_bytes": 1953645056,
+      "peak_reserved_bytes": 1994391552,
+      "device": "NVIDIA GeForce RTX 4090 D"
+    },
+    "passed": true,
+    "sha256": "5140b04c217995b8396afbdf81faef3c9d2137122648cc0187a9e9132af58062",
+    "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/research_presentation_visualization/run_20261205_v1/derived/realization_seed2027.npz"
+  }
+}

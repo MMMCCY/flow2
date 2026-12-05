@@ -1,0 +1,114 @@
+{
+  "inputs": [
+    {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/demo_model/conditional-weights.ckpt",
+      "source_experiment": "Stage30",
+      "sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+      "bytes": 849415038,
+      "expected_sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+      "status": "SAVED_VERIFIED"
+    },
+    {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/RUN_CONFIG.json",
+      "source_experiment": "Stage30",
+      "sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+      "bytes": 11999,
+      "expected_sha256": "bb146df726a4592d3cb54480cc84ddba6e367995595d5285840f8c05f7b06a68",
+      "status": "SAVED_VERIFIED"
+    },
+    {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/baseline/BASELINE_SEALED.json",
+      "source_experiment": "Stage30",
+      "sha256": "bf521b47e45741305a69db298b99ba622b9a262c87a97d71b9dba26161a1c1e9",
+      "bytes": 96657,
+      "status": "SAVED_UNVERIFIED"
+    },
+    {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/manifests/INPUTS_PUBLIC.json",
+      "source_experiment": "Stage30",
+      "sha256": "a714c395ac4272b7b18cf9ec9eaad0109b702525d0f9b99bf1fee275fed20ae4",
+      "bytes": 357,
+      "status": "SAVED_UNVERIFIED"
+    },
+    {
+      "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/stage30_wave_physics_generation/runs/run_20261202_v2/public/conditions.npz",
+      "source_experiment": "Stage30",
+      "sha256": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+      "bytes": 5470,
+      "expected_sha256": "654cb3040b0c0854c9ac8e9630d7764b29f76b418972a5647b7015e3ce000282",
+      "status": "SAVED_VERIFIED"
+    }
+  ],
+  "source": {
+    "seed": 2027,
+    "generator": "CPU torch.Generator"
+  },
+  "checks": {
+    "raw_violations": 0,
+    "effective_violations": 0,
+    "raw_air_in_S": 1,
+    "raw_effective_difference": 1,
+    "vp_lookup_exact": true
+  },
+  "seed": 2027,
+  "flow": {
+    "steps": 32,
+    "solver": "fixed_euler",
+    "integrator_semantics": "fixed_euler_midpoint_v1",
+    "gradient_checkpointing": true,
+    "weight_policy": "ema",
+    "embedding_channels": 15,
+    "dtype": "float32",
+    "tf32": false,
+    "autocast": false,
+    "primary_source_seed": 42,
+    "optional_source_seed": 142,
+    "source_optimizer": "Adam",
+    "source_regularization_weight": 0.01,
+    "max_free_source_rms_displacement": 0.35,
+    "hard_candidate_relative_tie_tolerance": 1e-08,
+    "stages": [
+      {
+        "name": "G-L",
+        "band": "L",
+        "decode": "soft",
+        "temperature": 0.12,
+        "learning_rate": 0.02,
+        "updates": 8,
+        "minimum_updates": 3
+      },
+      {
+        "name": "G-M",
+        "band": "F",
+        "decode": "soft",
+        "temperature": 0.1,
+        "learning_rate": 0.02,
+        "updates": 12,
+        "minimum_updates": 3
+      },
+      {
+        "name": "G-H",
+        "band": "F",
+        "decode": "hard_ste",
+        "temperature": 0.1,
+        "learning_rate": 0.01,
+        "updates": 4,
+        "minimum_updates": 1
+      }
+    ]
+  },
+  "weight_sha256": "561e94bfda770ec41fc4cbed43436a7e2130eef5dfb7e5d666fcefc0724ff94c",
+  "checkpoint_weight_policy": "ema",
+  "model_state_before": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+  "model_state_after": "10d2181fe3eeeb406afc3da5e78ded64e9f92abfb2b3c352ee57e60e06da9b68",
+  "nfe": 32,
+  "resources": {
+    "elapsed_s": 10.155186119955033,
+    "peak_allocated_bytes": 1953645056,
+    "peak_reserved_bytes": 1994391552,
+    "device": "NVIDIA GeForce RTX 4090 D"
+  },
+  "passed": true,
+  "sha256": "5140b04c217995b8396afbdf81faef3c9d2137122648cc0187a9e9132af58062",
+  "path": "/home/xmj/mcy/flowtrain_stochastic_interpolation-main/project/geodata-3d-conditional/experiments/research_presentation_visualization/run_20261205_v1/derived/realization_seed2027.npz"
+}

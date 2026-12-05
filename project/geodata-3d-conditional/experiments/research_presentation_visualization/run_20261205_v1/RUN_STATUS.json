@@ -1,0 +1,198 @@
+{
+  "tasks": {
+    "conditions": {
+      "status": "COMPLETED",
+      "figures": [
+        "F02_conditions_3d",
+        "F02_well_layout",
+        "F02_well_logs"
+      ]
+    },
+    "property_mapping": {
+      "status": "COMPLETED",
+      "figures": [
+        "F05_lithology_to_vp_3d",
+        "F05_lithology_to_vp_sections",
+        "F05_codebook",
+        "F05_extended_physical_domain"
+      ]
+    },
+    "acquisition": {
+      "status": "COMPLETED",
+      "figures": [
+        "F06_acquisition_3d",
+        "F06_single_shot_geometry",
+        "F06_acquisition_top",
+        "F06_computational_domain"
+      ]
+    },
+    "guidance_trajectory": {
+      "status": "COMPLETED",
+      "figures": [
+        "F08_guidance_trajectory_seed42_sections",
+        "F08_guidance_trajectory_seed42_Vp",
+        "F08_guidance_trajectory_seed42_3d",
+        "F08_guidance_trajectory_seed42_target",
+        "F08_R1_continuation_seed42",
+        "F08_R1_continuation_seed42_Vp",
+        "F08_R1_continuation_seed42_3d",
+        "F08_guidance_trajectory_seed142_sections",
+        "F08_guidance_trajectory_seed142_Vp",
+        "F08_R1_continuation_seed142",
+        "F08_R1_continuation_seed142_Vp",
+        "F08_R1_continuation_seed142_3d"
+      ]
+    },
+    "geology_comparison": {
+      "status": "COMPLETED",
+      "figures": [
+        "F09_seed42_geology_3d",
+        "F09_seed42_geology_cutaway",
+        "F09_seed42_sections",
+        "F09_seed42_target_3d",
+        "F09_seed42_presentation",
+        "F09_seed42_interface_overlay",
+        "F09_seed42_error_map",
+        "F09_seed142_geology_3d",
+        "F09_seed142_geology_cutaway",
+        "F09_seed142_sections",
+        "F09_seed142_target_3d"
+      ]
+    },
+    "seismic_comparison": {
+      "status": "COMPLETED",
+      "figures": [
+        "F10_seed42_train_shot00_gathers",
+        "F10_seed42_train_shot00_receiver_plane",
+        "F10_seed42_train_shot00_residuals",
+        "F10_seed42_train_shot00_traces",
+        "F10_seed42_train_shot00_presentation",
+        "F10_seed42_heldout_shot01_gathers",
+        "F10_seed42_heldout_shot01_receiver_plane",
+        "F10_seed42_heldout_shot01_residuals",
+        "F10_seed42_heldout_shot01_traces",
+        "F10_seed42_heldout_shot01_presentation",
+        "F10_seed142_heldout_shot01_gathers",
+        "F10_seed142_heldout_shot01_receiver_plane",
+        "F10_seed142_heldout_shot01_residuals",
+        "F10_seed142_heldout_shot01_traces"
+      ]
+    },
+    "fwi_comparison": {
+      "status": "COMPLETED",
+      "figures": [
+        "F11_fwi_velocity_comparison",
+        "F11_dflow_velocity_comparison",
+        "F11_fwi_vs_dflow"
+      ]
+    },
+    "flow_trajectory": {
+      "status": "COMPLETED",
+      "figures": [
+        "F03_flow_trajectory_sections",
+        "F03_flow_trajectory_3d",
+        "F03_step00_section",
+        "F03_step04_section",
+        "F03_step08_section",
+        "F03_step12_section",
+        "F03_step16_section",
+        "F03_step24_section",
+        "F03_step32_section",
+        "F03_flow_trajectory_sections_raw",
+        "F03_flow_trajectory_3d_raw",
+        "F03_step00_raw_section",
+        "F03_step04_raw_section",
+        "F03_step08_raw_section",
+        "F03_step12_raw_section",
+        "F03_step16_raw_section",
+        "F03_step24_raw_section",
+        "F03_step32_raw_section",
+        "F03_flow_trajectory_features"
+      ]
+    },
+    "wavefield": {
+      "status": "COMPLETED",
+      "figures": [
+        "F07_wavefield_h_div_3_sequence",
+        "F07_wavefield_h_div_3_3d",
+        "F07_wavefield_h_sequence",
+        "F07_wavefield_h_overlay",
+        "F07_wavefield_h_3d",
+        "F07_wavefield_h_late",
+        "F07_wavefield_h_shot_gather"
+      ]
+    },
+    "samples": {
+      "status": "COMPLETED",
+      "figures": [
+        "F01_geological_samples"
+      ]
+    },
+    "realizations": {
+      "status": "COMPLETED",
+      "figures": [
+        "F04_realizations_sections",
+        "F04_realizations_3d"
+      ]
+    },
+    "stage28": {
+      "status": "COMPLETED",
+      "figures": [
+        "F12_observed_poststack",
+        "F12_frontend_impedance",
+        "F12_flow_comparison",
+        "F12_final_flow_impedance",
+        "F12_classification",
+        "F12_pseudo_wells_3d",
+        "F12_selected_conditions"
+      ]
+    }
+  },
+  "commands": [
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task conditions --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task property_mapping --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task acquisition --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task guidance_trajectory --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task geology_comparison --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task seismic_comparison --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task fwi_comparison --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task conditions --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task seismic_comparison --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task flow_trajectory --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task wavefield --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task samples --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task realizations --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task flow_trajectory --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task wavefield --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task realizations --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task stage28 --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task flow_trajectory --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task realizations --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task property_mapping --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task guidance_trajectory --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task seismic_comparison --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task wavefield --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task conditions --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task acquisition --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task guidance_trajectory --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task geology_comparison --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task fwi_comparison --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task flow_trajectory --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task wavefield --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task realizations --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task samples --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task stage28 --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task conditions --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task property_mapping --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task acquisition --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task guidance_trajectory --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task geology_comparison --render-only --out experiments/research_presentation_visualization/run_20261205_v1",
+    "/tmp/stage30_demo_final_v1.gzVRCHVT/bin/python -m scripts.research_presentation_viz.run --task seismic_comparison --render-only --out experiments/research_presentation_visualization/run_20261205_v1"
+  ],
+  "verification": {
+    "status": "PASSED",
+    "manifest": "manifests/VERIFICATION.json",
+    "figures": 87,
+    "independent_panels": 611
+  }
+}
